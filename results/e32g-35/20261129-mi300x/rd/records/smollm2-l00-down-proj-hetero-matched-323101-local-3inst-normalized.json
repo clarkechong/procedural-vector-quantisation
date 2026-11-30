@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "hetero-matched",
+  "seed": 323101,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l00-down-proj-hetero-matched-323101-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "bad1859a62c58adea163f870685e111bcf918c54ee961c4e06ae9ab880c858fb",
+  "payload_sha256": "41a3fcc996931f0f30642039e654d4ba986e2b09c91c6123048f0cc846912f6a",
+  "decoded_sha256": "2a5b870b20ddac074f8ea42301eee29365be5796e66d1ad0531c8783315c2256",
+  "relative_rms": 0.2608419589913374,
+  "mean_error": 5.777993076450421e-05,
+  "seconds": 5.14881633999903,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-hetero-matched-323101-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2222.237653943407,
+  "energy": 32661.460106448976,
+  "nmse": 0.06803852757043855,
+  "mse": 0.0025117522672790608,
+  "centered_variance_nmse": 0.06803890233215852,
+  "max_abs_error": 0.4442828893661499,
+  "p99_abs_error": 0.15313675329089174,
+  "row_nmse_median": 0.06802961681131561,
+  "row_nmse_p95": 0.06925088166549459,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

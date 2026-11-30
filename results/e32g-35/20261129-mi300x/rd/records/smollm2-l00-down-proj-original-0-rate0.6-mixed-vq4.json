@@ -1,0 +1,165 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate0.6-mixed-vq4",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate0.6-mixed-vq4.bin",
+  "total_bytes": 66355,
+  "total_bpw": 0.5999981915509259,
+  "bytes_by_field": {
+    "header": 115,
+    "section0": 32,
+    "section1": 64,
+    "section2": 3456,
+    "section3": 62688
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 66355,
+    "bytes_by_field": {
+      "header": 115,
+      "low_dictionary": 32,
+      "high_dictionary": 64,
+      "modes": 3456,
+      "payload": 62688
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "575891d2d6ff82ef3caa18b3472fac7fdbba27c496effbcfd9242f638bb5b9d6",
+  "decoded_sha256": "8e52ffafa549f98bcfdc513e708e2bfd2fc5f10bb094c38f44481ab2dd470ebb",
+  "relative_rms": 0.772812605308776,
+  "mean_error": -0.00022661531944742115,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate0.6-mixed-vq4.npz",
+  "metadata": {
+    "codec": "mixed-vq-tiles",
+    "d": 4,
+    "high_bits": 3,
+    "low_bits": 2,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 19568.15743593483,
+  "energy": 32764.348703845135,
+  "nmse": 0.5972393229241381,
+  "mse": 0.022117510122720032,
+  "centered_variance_nmse": 0.5972396155158943,
+  "max_abs_error": 2.666015625,
+  "p99_abs_error": 0.448486328125,
+  "row_nmse_median": 0.6535043995208076,
+  "row_nmse_p95": 0.7162585782883615,
+  "allocation": {
+    "mode": "mixed-vq",
+    "low_bits": 2,
+    "high_bits": 3,
+    "mode_counts": {
+      "2": 2532,
+      "3": 924
+    },
+    "assignment": "exact within fixed adjacent encoded-width pair; minimum over testedpairs andfixedformats",
+    "table_bytes": 96,
+    "training": {
+      "0": {
+        "d": 4,
+        "k": 1,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 4851.798950858794,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 4851.798950858794,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "1": {
+        "d": 4,
+        "k": 2,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 4168.331855760229,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 4150.656265149437,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "2": {
+        "d": 4,
+        "k": 4,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 3330.6136174944777,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 3328.0718570455274,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "3": {
+        "d": 4,
+        "k": 8,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 2530.692922961831,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 2534.967967642464,
+            "dead_centroids": 0
+          }
+        ]
+      }
+    }
+  },
+  "cap": 0.6,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

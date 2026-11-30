@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l00-down-proj-global-323103-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "d44bbafba4ff42708e8be92f2f3adfe1aafcf17d120b68cbfda346f2d219d477",
+  "payload_sha256": "bcc94ac243c3efac593c96dad8251208284f5aba73f103f6d7e00e9ad918236d",
+  "decoded_sha256": "6dbd0fd67c7dc01ca89e1bcf6063ce70b175d5d85ed62fe46d936350821ca342",
+  "relative_rms": 0.27539997347519407,
+  "mean_error": -6.003189273355529e-05,
+  "seconds": 5.147892289998708,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323103-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2485.0167910563005,
+  "energy": 32764.34870384513,
+  "nmse": 0.0758451453901376,
+  "mse": 0.0028087664467776833,
+  "centered_variance_nmse": 0.0758451825472092,
+  "max_abs_error": 1.0537109375,
+  "p99_abs_error": 0.1375732421875,
+  "row_nmse_median": 0.07453204970468753,
+  "row_nmse_p95": 0.08588998787370777,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

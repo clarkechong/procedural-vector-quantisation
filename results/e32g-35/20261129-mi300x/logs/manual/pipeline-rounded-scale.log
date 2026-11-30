@@ -1,0 +1,26 @@
+WAIT existing exclusive global pilot
+RESUME rates
+RESUME global-confirmation
+RESUME rate-confirmation
+RESUME projection
+START hardware 2026-11-29T23:41:16.249593+00:00
+COMPLETE hardware
+START streaming 2026-11-29T23:59:32.163472+00:00
+COMPLETE streaming
+START hardware-payload 2026-11-30T00:06:59.780540+00:00
+COMPLETE hardware-payload
+START native-int4 2026-11-30T00:08:49.097754+00:00
+COMPLETE native-int4
+START profiler 2026-11-30T00:09:37.580858+00:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 82, in <module>
+    run(a.out,a.wait_global)
+    ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 64, in run
+    execute(out,name,args)
+    ~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 35, in execute
+    raise RuntimeError(f"{name} failed: inspect{logfile}")
+RuntimeError: profiler failed: inspectresults/e32g-35/20261129-mi300x/logs/profiler.log

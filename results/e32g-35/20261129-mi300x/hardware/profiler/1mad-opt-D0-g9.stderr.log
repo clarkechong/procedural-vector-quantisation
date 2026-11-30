@@ -1,0 +1,14 @@
+W1130 00:11:37.223353 4134242 simple_timer.cpp:55] [rocprofv3] tool initialization ::     0.278064 sec
+W1130 00:11:37.223952 4134242 simple_timer.cpp:55] [rocprofv3] '/root/work/procedural-vector-quantisation/.venv/bin/python -m experiments.global_rate.profile --out results/e32g-35/20261129-mi300x --workload --path 0 --map 1mad-opt' ::     0.000000 sec
+W1130 00:11:39.722544 4134242 tool.cpp:3671] HSA version 7.19.2 initialized (instance=0)
+F1130 00:11:45.300415 4134242 tool.cpp:1578]  :: [/__w/rockrel/rockrel/rocm-systems/projects/rocprofiler-sdk/source/lib/rocprofiler-sdk-tool/tool.cpp:1578]
+	rocprofiler_create_counter_config( agent_id, counters_v.data(), counters_v.size(), &profile_v)
+
+Could not construct profile cfg failed with error code 38: Request exceeds the capabilities of the hardware to collect
+*** Check failure stack trace: ***
+W1130 00:11:45.300528 4135912 tool.cpp:4559] [PPID=3814676][PID=4134242][TID=4135912][signal_finalization_worker] rocprofv3 finalizing after signal 6...
+W1130 00:11:45.300586 4135912 pool.hpp:195] Pool object at index 1 is still in use during pool clear
+W1130 00:11:45.301017 4135912 correlation_id.cpp:254] retiring dangling correlation ID 2 from thread 4134242 :: remaining reference count: 2
+W1130 00:11:45.301945 4135912 simple_timer.cpp:55] [rocprofv3] output generation ::     0.000832 sec
+W1130 00:11:45.301987 4135912 simple_timer.cpp:55] [rocprofv3] tool finalization ::     0.000879 sec
+W1130 00:11:45.303602 4135912 tool.cpp:4484] [PPID=3814676][PID=4134242][TID=4135912][signal_finalization_worker] rocprofv3 waiting for 0 children to exit

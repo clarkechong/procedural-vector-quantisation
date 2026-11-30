@@ -1,0 +1,71 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "scalar-group1024",
+  "stream": "streams/smollm2-l00-down-proj-global-323103-scalar-group1024.bin",
+  "total_bytes": 223066,
+  "total_bpw": 2.017017505787037,
+  "bytes_by_field": {
+    "header": 146,
+    "section0": 8,
+    "section1": 1728,
+    "section2": 221184
+  },
+  "source_sha256": "d44bbafba4ff42708e8be92f2f3adfe1aafcf17d120b68cbfda346f2d219d477",
+  "payload_sha256": "94d79c51282d747a770900bad5cb9fe88941262b04dde1a1c38a4917b5ba5d2e",
+  "decoded_sha256": "ea5e300ec50e1a68c2751e998a0f023ee23147da8f3326fbc64e54667671ddd3",
+  "relative_rms": 0.4091774463319836,
+  "mean_error": -0.00011865744140085558,
+  "seconds": 0.10347159600132727,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323103-scalar-group1024.npz",
+  "metadata": {
+    "bits": 2,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 1024,
+    "learned": true,
+    "shape": [
+      576,
+      1536
+    ],
+    "symmetric": false
+  },
+  "sse": 5485.609828426357,
+  "energy": 32764.34870384513,
+  "nmse": 0.1674261825867633,
+  "mse": 0.0062002787593433036,
+  "centered_variance_nmse": 0.16742626461003088,
+  "max_abs_error": 2.5546875,
+  "p99_abs_error": 0.26806640625,
+  "row_nmse_median": 0.16541366644009972,
+  "row_nmse_p95": 0.19420285224473272,
+  "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator",
+  "recursive_byte_ledger": {
+    "total_bytes": 223066,
+    "bytes_by_field": {
+      "header": 146,
+      "dictionary": 8,
+      "scale": 1728,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

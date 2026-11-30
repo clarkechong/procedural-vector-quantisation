@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l15-down-proj",
+  "model": "smollm2",
+  "layer": 15,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "5ab68318125db304fa958095d736c56cea453a18598c47d8fe64c96fc47afbff",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l15-down-proj-original-0-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "5ab68318125db304fa958095d736c56cea453a18598c47d8fe64c96fc47afbff",
+  "payload_sha256": "106f3fdb88b9285056d549cd88cdbf46ee79ec2c0b603f9049211003d5331d87",
+  "decoded_sha256": "6e6028c70fb6d1976e90d7538e9dca953f7b486a0bd13bae98c31ce3f35abce1",
+  "relative_rms": 0.26580787803726613,
+  "mean_error": 0.00016315635784070327,
+  "seconds": 5.138813064000715,
+  "row_artifact": "rd/rows/smollm2-l15-down-proj-original-0-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2122.1344296898915,
+  "energy": 30035.661038616563,
+  "nmse": 0.07065382802667414,
+  "mse": 0.0023986075277708735,
+  "centered_variance_nmse": 0.07065382837084232,
+  "max_abs_error": 0.939453125,
+  "p99_abs_error": 0.12919082641601598,
+  "row_nmse_median": 0.06929053790083159,
+  "row_nmse_p95": 0.08954475150080332,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

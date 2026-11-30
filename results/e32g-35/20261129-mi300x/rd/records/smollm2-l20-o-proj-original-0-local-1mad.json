@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l20-o-proj",
+  "model": "smollm2",
+  "layer": 20,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l20-o-proj-original-0-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "payload_sha256": "2a8116070875906863d03f9d8d8bc0fc44fc5404d90d920d162c1bc80dc6ddbc",
+  "decoded_sha256": "0d6539b3214a03e78d70b89948c73ae59792b9bf61f0c95db46edd87c392b8c5",
+  "relative_rms": 0.26741030276968486,
+  "mean_error": 2.5771810888491692e-06,
+  "seconds": 1.9258136079952237,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l20-o-proj-original-0-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 839.3230917429164,
+  "energy": 11737.426893723063,
+  "nmse": 0.07150827002737452,
+  "mse": 0.0025297884468524438,
+  "centered_variance_nmse": 0.07150867301073836,
+  "max_abs_error": 0.595703125,
+  "p99_abs_error": 0.140625,
+  "row_nmse_median": 0.07047033116770876,
+  "row_nmse_p95": 0.09173119316388625
+}

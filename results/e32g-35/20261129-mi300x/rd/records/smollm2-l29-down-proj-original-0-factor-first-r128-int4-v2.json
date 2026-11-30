@@ -1,0 +1,89 @@
+{
+  "id": "smollm2-l29-down-proj",
+  "model": "smollm2",
+  "layer": 29,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "0bcaaaf6269919d96454259a9be9f83c252f9c0ac67bee642b71f1ca3000b0c7",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "factor-first-r128-int4-v2",
+  "stream": "streams/smollm2-l29-down-proj-original-0-factor-first-r128-int4-v2.bin",
+  "total_bytes": 229846,
+  "total_bpw": 2.0783239293981484,
+  "bytes_by_field": {
+    "header": 77,
+    "section0": 136344,
+    "section1": 93425
+  },
+  "source_sha256": "0bcaaaf6269919d96454259a9be9f83c252f9c0ac67bee642b71f1ca3000b0c7",
+  "payload_sha256": "44b0cb26b3452c098a4a76254bc1ba57fac9739c5182011f0d470f0b09368246",
+  "decoded_sha256": "31c7b5fd56c6d2078284cca9b5dfdf29be6d0da7c1200b44a0e694acc6ca8de5",
+  "relative_rms": 0.46811978400575516,
+  "mean_error": -0.00010557646554700652,
+  "seconds": 0.020474009001191007,
+  "row_artifact": "rd/rows/smollm2-l29-down-proj-original-0-factor-first-r128-int4-v2.npz",
+  "metadata": {
+    "codec": "global-hybrid",
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 6429.160462662994,
+  "energy": 29338.65994062814,
+  "nmse": 0.21913613217759484,
+  "mse": 0.007266755803610336,
+  "centered_variance_nmse": 0.2191361397473549,
+  "max_abs_error": 0.964599609375,
+  "p99_abs_error": 0.2540283203125,
+  "row_nmse_median": 0.21314563974573209,
+  "row_nmse_p95": 0.3478083768628305,
+  "rank": 128,
+  "precision": "int4",
+  "allocation": {
+    "modes": {
+      "0": 874,
+      "1": 2582
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 93425
+  },
+  "factor_bytes": 136344,
+  "residual_bytes": 93425,
+  "budget_bytes": 229862,
+  "decoded_factor_residual_energy": 15144.662746566471,
+  "factor_stream": "streams/smollm2-l29-down-proj-original-0-rank128-int4.bin",
+  "encoder_work": {
+    "0": 0.005129304998263251,
+    "1": 0.014909189001627965
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 229846,
+    "bytes_by_field": {
+      "header": 77,
+      "factor.header": 152,
+      "factor.factor_a_scales": 512,
+      "factor.factor_a_codes": 36864,
+      "factor.factor_b_scales": 512,
+      "factor.factor_b_codes": 98304,
+      "residual.header": 433,
+      "residual.scales": 6912,
+      "residual.modes": 3456,
+      "residual.payload": 82624
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

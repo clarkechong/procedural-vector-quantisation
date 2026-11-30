@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l05-down-proj",
+  "model": "smollm2",
+  "layer": 5,
+  "projection": "down_proj",
+  "split": "projection-control",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "0ab62fc913b8500293f537cea52b75717cb88765e1b7dac1fec8cb67dcf44b65",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l05-down-proj-original-0-local-1mad.bin",
+  "total_bytes": 228210,
+  "total_bpw": 2.0635308159722223,
+  "bytes_by_field": {
+    "header": 114,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 228210,
+    "bytes_by_field": {
+      "header": 114,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "0ab62fc913b8500293f537cea52b75717cb88765e1b7dac1fec8cb67dcf44b65",
+  "payload_sha256": "17377459dc7a3ea309e466fabde42790e73c4517b32e805882290aafce1e78eb",
+  "decoded_sha256": "b6e847f642d5b3909a080bf81994d54ca77d26b42ae81f5bed9fc68dbc2a607d",
+  "relative_rms": 0.2620364018635363,
+  "mean_error": 7.27254700392008e-06,
+  "seconds": 5.1294425839951145,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l05-down-proj-original-0-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 1995.582479121735,
+  "energy": 29063.400567459328,
+  "nmse": 0.06866307590158867,
+  "mse": 0.002255568304128842,
+  "centered_variance_nmse": 0.06866307697664138,
+  "max_abs_error": 0.9482421875,
+  "p99_abs_error": 0.123291015625,
+  "row_nmse_median": 0.06830519669237228,
+  "row_nmse_p95": 0.07098566232540843
+}

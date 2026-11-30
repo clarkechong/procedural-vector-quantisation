@@ -1,0 +1,32 @@
+GPU:0
+Name:gfx942
+Counter_Name        :	FETCH_SIZE
+Description         :	The total kilobytes fetched from the video memory. This is measured with all extra fetches and any cache or memory effects taken into account.
+Expression          :	(TCC_BUBBLE_sum*128 + (TCC_EA0_RDREQ_sum-TCC_BUBBLE_sum-TCC_EA0_RDREQ_32B_sum)*64 + TCC_EA0_RDREQ_32B_sum*32)/1024
+SPM                 :	Not Supported
+Dimensions          :	DIMENSION_INSTANCE[0:0]
+Counter_Name        :	WRITE_SIZE
+Description         :	The total kilobytes written to the video memory. This is measured with all extra fetches and any cache or memory effects taken into account.
+Expression          :	((TCC_EA0_WRREQ_sum-TCC_EA0_WRREQ_64B_sum)*32+TCC_EA0_WRREQ_64B_sum*64)/1024
+SPM                 :	Not Supported
+Dimensions          :	DIMENSION_INSTANCE[0:0]
+Counter_Name        :	TCC_EA0_RDREQ_DRAM
+Description         :	Number of TCC/EA read requests (either 32-byte or 64-byte) destined for DRAM (MC).
+Block               :	TCC
+SPM                 :	Supported
+Dimensions          :	DIMENSION_INSTANCE[0:15] DIMENSION_XCC[0:7]
+Counter_Name        :	TCC_EA0_RDREQ_32B
+Description         :	Number of 32-byte TCC/EA read requests
+Block               :	TCC
+SPM                 :	Supported
+Dimensions          :	DIMENSION_INSTANCE[0:15] DIMENSION_XCC[0:7]
+Counter_Name        :	MeanOccupancyPerCU
+Description         :	Mean occupancy per compute unit.
+Expression          :	reduce(accumulate(SQ_LEVEL_WAVES, HIGH_RES),sum)/reduce(GRBM_GUI_ACTIVE,max)/CU_NUM
+SPM                 :	Not Supported
+Dimensions          :	DIMENSION_INSTANCE[0:0]
+Counter_Name        :	OccupancyPercent
+Description         :	GPU Occupancy as % of maximum.
+Expression          :	400*reduce(SQ_WAVE_CYCLES,sum)/reduce(GRBM_GUI_ACTIVE,max)/CU_NUM/32
+SPM                 :	Not Supported
+Dimensions          :	DIMENSION_INSTANCE[0:0]

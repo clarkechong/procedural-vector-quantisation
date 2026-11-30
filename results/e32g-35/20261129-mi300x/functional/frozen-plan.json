@@ -1,0 +1,35 @@
+{
+  "status": "frozen-before-functional-evaluation",
+  "model": "SmolLM2-135M",
+  "projection": "o_proj",
+  "layers": [
+    0,
+    5,
+    10,
+    20,
+    25
+  ],
+  "calibration_validation_token_range": [
+    2048,
+    3072
+  ],
+  "heldout_validation_token_range": [
+    3072,
+    4096
+  ],
+  "test_token_range": [
+    16384,
+    24576
+  ],
+  "context": 512,
+  "bos": false,
+  "mask": "all valid; no padding",
+  "model_dtype": "FP16",
+  "source_dtype": "BF16 promotedFP32",
+  "fine_tuning": false,
+  "text_exposure": "public WikiText2 previously exposed; new offsets for this locked calibration, no blind data claim",
+  "map_noninferiority_nll": 0.02,
+  "family": "single original projection replacement; other weights dense; reconstructed dense diagnostic forward, no compressed-inference claim",
+  "choice": "all frozen maps at layer0 plus scalar/INT8 anchors; locked best-local vs RHT/DCT at confirmation layers; selection by weight error only",
+  "native_reference": "portable mathematical component parity separately logged; complete sequential native pipeline NOT VALIDATED"
+}

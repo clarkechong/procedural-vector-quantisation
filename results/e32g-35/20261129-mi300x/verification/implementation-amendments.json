@@ -1,0 +1,59 @@
+{
+  "status": "recorded before confirmation/timing/functional",
+  "sources": {
+    "experiments/global_rate/profile.py": "70f08314dc7b85054ad611b4d65fc35da6e955ac679ccb111e70edb06de8ea73",
+    "experiments/global_rate/search.py": "2aa702fa54c7ff9197344d40ad2e695ad2dba2026f76b0c44c72e2ec98d6c1d1",
+    "experiments/global_rate/codecs.py": "e364de13acf43ee72eaaebf4d0ec34e01c8211b11d118da367a08cb80ee8c841",
+    "experiments/global_rate/hadamard.py": "cfaf52cc8b6a39e5bcf92f04b6d9f83571fa16ff3516e3e07dddfd6a81228c8b",
+    "experiments/global_rate/hardware_payload.py": "54db6e080a7adef46738453073750f432c30ef6fc7f988cf97407f26d3fa6b87",
+    "experiments/global_rate/analyze.py": "95a0d20fc9ce3a4e1e0445ebfa496bde054b2982e49a3c09371f90568abdc0dd",
+    "experiments/global_rate/streaming.py": "37865a9867a1b4b6aa59234f0e4765016dd7c95ee3cfb3537f5bc41126bb035e",
+    "experiments/global_rate/conditional.py": "2910da65db059ed1f81b7b20d261ce3378701699bfda19a655450a179839f661",
+    "experiments/global_rate/hardware.py": "9c25bde77972be0d8d119266ef6cb099707cc81044714797ae10d49e77a5c9d9",
+    "experiments/global_rate/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/global_rate/reference.py": "ea7e746c330752623b31ac313dae383102012546ff6dad54f6a7e92c0c83a258",
+    "experiments/global_rate/common.py": "590c9dd9e348156923976850314ae0bc5231c92d0311c15c874677a149ac4f2b",
+    "experiments/global_rate/study.py": "63aa4405af8bc03b7e2b990a0f6b5d0007e74243f1ffc3a35a30ab301f7a26f6",
+    "experiments/global_rate/functional.py": "5767731e05ac63e021fe6d7dc25f11ea192c7315ee19e0483ad45f6f0135f800",
+    "experiments/global_rate/decoder.py": "e966d0a1935a1085aadf3a01baf8116e1778fe5d3286075a88ef6b20896381a9",
+    "tests/test_global_rate.py": "de9d84824a440c180d918e8bfa401b4f82b1a1a8895a1d0584749f671857c0f0"
+  },
+  "changes": [
+    "initial tiny allocator oracle omitted2/3 and3/4 pairs; oracle corrected, all six tests pass",
+    "reference class spelling corrected fromBitshiftCodebook tobitshift_codebook; first failure log preserved; portable reference now passes",
+    "mixed allocation optimizes FP16 combined reconstruction vs FP32 residual-plus-factor target; final reported SSE always against original FP32source accumulatedFP64; no global optimality claim",
+    "encoder-cache only reuses exact fixed-map/scale-policy per-source/factor bytes; never available to byte-only decoder",
+    "supporting-rate local envelope includes charged matrix-adapted4DVQ4/16/256/4096entry tables plus mixed scalar/trellis; no fake interpolation",
+    "optional V2 half-bit trellis deferred; real0.5payload4DVQ and zero/one mixed controls retained",
+    "hardware steady-state vendor and fused outputs bothFP16 withFP32 accumulation; FP32-output mathematical cancellation fixtures remain separate"
+  ],
+  "functional_contract": {
+    "validation_calibration": [
+      2048,
+      3072
+    ],
+    "validation_heldout": [
+      3072,
+      4096
+    ],
+    "test": [
+      16384,
+      24576
+    ],
+    "context": 512,
+    "bos": false,
+    "noninferiority_delta_nll": 0.02
+  },
+  "hardware_contract": {
+    "tuning": 24,
+    "blocks": 5,
+    "cache": "warm plus>=1GiBdistinctpacked-ring and cache envelope",
+    "maps": [
+      "1mad",
+      "3inst-raw",
+      "e28b"
+    ],
+    "precision": "FP16 operands FP32 accumulation",
+    "no_clock_changes": true
+  }
+}

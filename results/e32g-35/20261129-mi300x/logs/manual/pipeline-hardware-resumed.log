@@ -1,0 +1,18 @@
+WAIT existing exclusive global pilot
+RESUME rates
+RESUME global-confirmation
+RESUME rate-confirmation
+RESUME projection
+START hardware 2026-11-29T23:07:00.796084+00:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 82, in <module>
+    run(a.out,a.wait_global)
+    ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 64, in run
+    execute(out,name,args)
+    ~~~~~~~^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/run_all.py", line 35, in execute
+    raise RuntimeError(f"{name} failed: inspect{logfile}")
+RuntimeError: hardware failed: inspectresults/e32g-35/20261129-mi300x/logs/hardware.log

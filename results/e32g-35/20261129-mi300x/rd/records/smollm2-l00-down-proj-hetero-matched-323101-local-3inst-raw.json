@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "hetero-matched",
+  "seed": 323101,
+  "method": "local-3inst-raw",
+  "stream": "streams/smollm2-l00-down-proj-hetero-matched-323101-local-3inst-raw.bin",
+  "total_bytes": 228215,
+  "total_bpw": 2.063576027199074,
+  "bytes_by_field": {
+    "header": 119,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "bad1859a62c58adea163f870685e111bcf918c54ee961c4e06ae9ab880c858fb",
+  "payload_sha256": "355a5a37504de65e3df0a1ee74922a10a8dcab39bd2f8af9239d5cc3a09355fa",
+  "decoded_sha256": "0174f698edb1e28fc0309b9146b4016ed63bf47c647310353cf679023f2abfb8",
+  "relative_rms": 0.26139978158374255,
+  "mean_error": 7.740395350342604e-05,
+  "seconds": 5.123705532998429,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-hetero-matched-323101-local-3inst-raw.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-raw",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2231.7525330693725,
+  "energy": 32661.460106448976,
+  "nmse": 0.06832984581202832,
+  "mse": 0.00252250675124486,
+  "centered_variance_nmse": 0.06833022217835276,
+  "max_abs_error": 0.4153761863708496,
+  "p99_abs_error": 0.1526860136538744,
+  "row_nmse_median": 0.06830394427947345,
+  "row_nmse_p95": 0.06950844467866618,
+  "recursive_byte_ledger": {
+    "total_bytes": 228215,
+    "bytes_by_field": {
+      "header": 119,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

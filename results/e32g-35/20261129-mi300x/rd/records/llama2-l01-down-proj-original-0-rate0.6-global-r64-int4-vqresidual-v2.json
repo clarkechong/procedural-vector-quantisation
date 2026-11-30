@@ -1,0 +1,164 @@
+{
+  "id": "llama2-l01-down-proj",
+  "model": "llama2",
+  "layer": 1,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    4096,
+    11008
+  ],
+  "source_fp32_sha256": "b6195a7c268f7c9e2a45ec3ec590bddd83a65040e55dbc57222ea59f07a4ddfd",
+  "source_dtype": "F16",
+  "cap_bytes": {
+    "0.6": 3381657,
+    "1.1": 6199705,
+    "2.1": 11835801,
+    "3.1": 17471897
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate0.6-global-r64-int4-vqresidual-v2",
+  "stream": "streams/llama2-l01-down-proj-original-0-rate0.6-global-r64-int4-vqresidual-v2.bin",
+  "total_bytes": 3302234,
+  "total_bpw": 0.5859080469885538,
+  "bytes_by_field": {
+    "header": 81,
+    "section0": 483995,
+    "section1": 2818158
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 3302234,
+    "bytes_by_field": {
+      "header": 81,
+      "factor.header": 155,
+      "factor.factor_a_scales": 256,
+      "factor.factor_a_codes": 131072,
+      "factor.factor_b_scales": 256,
+      "factor.factor_b_codes": 352256,
+      "residual.header": 78,
+      "residual.dictionary": 32,
+      "residual.payload": 2818048
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "b6195a7c268f7c9e2a45ec3ec590bddd83a65040e55dbc57222ea59f07a4ddfd",
+  "payload_sha256": "586d0f0f75b932ddf720800ca05a1693138e36e2201f59cc6d1b93122001fb2a",
+  "decoded_sha256": "b062f016ff1e760be6cfeca564ea61c0ab841ccc4065b218a238138f79aa0ab0",
+  "relative_rms": 0.7841346492722001,
+  "mean_error": 2.781180391070319e-05,
+  "seconds": 5.768029862992989,
+  "row_artifact": "rd/rows/llama2-l01-down-proj-original-0-rate0.6-global-r64-int4-vqresidual-v2.npz",
+  "metadata": {
+    "codec": "global-hybrid",
+    "shape": [
+      4096,
+      11008
+    ]
+  },
+  "sse": 8396.022331351549,
+  "energy": 13655.01857771644,
+  "nmse": 0.6148671481892363,
+  "mse": 0.0001862109501717046,
+  "centered_variance_nmse": 0.6148671514059193,
+  "max_abs_error": 0.33544921875,
+  "p99_abs_error": 0.03667449951171875,
+  "row_nmse_median": 0.6200281548567249,
+  "row_nmse_p95": 0.6330140059542596,
+  "rank": 64,
+  "precision": "int4",
+  "allocation": {
+    "mode": "fixed-vq",
+    "bits_per_vector": 2,
+    "table_bytes": 32,
+    "training": {
+      "0": {
+        "d": 4,
+        "k": 1,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 37.85136846589033,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 37.85136846589033,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "1": {
+        "d": 4,
+        "k": 2,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 31.7773973654004,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 31.80245039185576,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "2": {
+        "d": 4,
+        "k": 4,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 24.517845366245673,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 24.451844216536024,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "3": {
+        "d": 4,
+        "k": 8,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 17.654508619551372,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 17.635099419433086,
+            "dead_centroids": 0
+          }
+        ]
+      }
+    }
+  },
+  "factor_bytes": 483995,
+  "residual_bytes": 2818158,
+  "budget_bytes": 3381657,
+  "decoded_factor_residual_energy": 12963.502781286687,
+  "factor_stream": "streams/llama2-l01-down-proj-original-0-rank64-int4.bin",
+  "encoder_work": {}
+}

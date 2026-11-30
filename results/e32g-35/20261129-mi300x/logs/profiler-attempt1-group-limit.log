@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/profile.py", line 150, in <module>
+    workload(a.out,a.path,a.map,streaming=a.streaming) if a.workload else collect(a.out)
+                                                                          ~~~~~~~^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/profile.py", line 100, in collect
+    p=profile_process(command,min(120,remaining))
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/profile.py", line 24, in profile_process
+    stdout,stderr=process.communicate(timeout=timeout)
+                  ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/subprocess.py", line 1223, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/subprocess.py", line 2155, in _communicate
+    ready = selector.select(timeout)
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

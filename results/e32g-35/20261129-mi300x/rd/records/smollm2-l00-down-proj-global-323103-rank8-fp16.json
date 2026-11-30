@@ -1,0 +1,84 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "rank8-fp16",
+  "stream": "streams/smollm2-l00-down-proj-global-323103-rank8-fp16.bin",
+  "total_bytes": 33933,
+  "total_bpw": 0.3068305121527778,
+  "bytes_by_field": {
+    "header": 141,
+    "section0": 9216,
+    "section1": 24576
+  },
+  "source_sha256": "d44bbafba4ff42708e8be92f2f3adfe1aafcf17d120b68cbfda346f2d219d477",
+  "payload_sha256": "ccc725fa2d20b78c32ac4f96130d15a1d40db5677bed35a8bb38e589332b374a",
+  "decoded_sha256": "adb571eb0a2fafca578d10b8e7b5063312a9be6315b706b9bb0ee707d9d71518",
+  "relative_rms": 0.9825754985973063,
+  "mean_error": -0.00011489146152209594,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323103-rank8-fp16.npz",
+  "metadata": {
+    "codec": "global-factors",
+    "precision": "fp16",
+    "product": "fp64-accumulated-to-fp32",
+    "rank": 8,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 31632.491514313828,
+  "energy": 32764.34870384513,
+  "nmse": 0.9654546104437451,
+  "mse": 0.03575359374357303,
+  "centered_variance_nmse": 0.9654550834267673,
+  "max_abs_error": 2.798828125,
+  "p99_abs_error": 0.5752716064453125,
+  "row_nmse_median": 0.9692853256057022,
+  "row_nmse_p95": 0.9883018882906853,
+  "rank": 8,
+  "precision": "fp16",
+  "balanced": false,
+  "factor_product_sse": 31632.492269698927,
+  "residual_energy_fraction": 0.965454633498838,
+  "continuous_rank_tail_estimate": 31632.49217305998,
+  "energy_heuristic": 1.4772780558783662,
+  "gauge_trials": [
+    {
+      "sse": 31632.492269698927,
+      "balanced": false
+    },
+    {
+      "sse": 31632.49227110047,
+      "balanced": true
+    }
+  ],
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained",
+  "recursive_byte_ledger": {
+    "total_bytes": 33933,
+    "bytes_by_field": {
+      "header": 141,
+      "factor_a": 9216,
+      "factor_b": 24576
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

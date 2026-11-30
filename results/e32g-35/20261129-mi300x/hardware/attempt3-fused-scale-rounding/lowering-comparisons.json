@@ -1,0 +1,388 @@
+[
+  {
+    "map": "1mad",
+    "strict_program": {
+      "label": "qtip-1mad",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            34038481,
+            76625530
+          ]
+        },
+        {
+          "code": "BYTESUM",
+          "args": [
+            "r0"
+          ]
+        },
+        {
+          "code": "UTOF",
+          "args": [
+            "r1"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r2",
+            510.0
+          ]
+        },
+        {
+          "code": "FDIV",
+          "args": [
+            "r3",
+            147.800537109375
+          ]
+        }
+      ]
+    },
+    "fast_effective_program": {
+      "label": "qtip-1mad-verified-fast",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            34038481,
+            76625530
+          ]
+        },
+        {
+          "code": "BYTESUM",
+          "args": [
+            "r0"
+          ]
+        },
+        {
+          "code": "UTOF",
+          "args": [
+            "r1"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r2",
+            510.0
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r3",
+            0.0067658754996955395
+          ]
+        }
+      ]
+    },
+    "exact_fp32_states": 40894,
+    "exact_fp16_states": 65536,
+    "max_abs_fp32_difference": 2.384185791015625e-07,
+    "fast_ir_json_bytes": 240,
+    "interpretation": "separately serialized effective map, not silently substituted strict semantics; real archived bits quality checked separately"
+  },
+  {
+    "map": "3inst-raw",
+    "strict_program": {
+      "label": "qtip-3inst",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            89226354,
+            64248484
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2415890431
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            996162400
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        }
+      ]
+    },
+    "fast_effective_program": {
+      "label": "qtip-3inst-verified-fast",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            89226354,
+            64248484
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2415890431
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            996162400
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        }
+      ]
+    },
+    "exact_fp32_states": 65536,
+    "exact_fp16_states": 65536,
+    "max_abs_fp32_difference": 0.0,
+    "fast_ir_json_bytes": 238,
+    "interpretation": "separately serialized effective map, not silently substituted strict semantics; real archived bits quality checked separately"
+  },
+  {
+    "map": "e28b",
+    "strict_program": {
+      "label": "float-fields",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2414579700
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            719203459
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r5",
+            13.010785908999052
+          ]
+        }
+      ]
+    },
+    "fast_effective_program": {
+      "label": "float-fields-verified-fast",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2414579700
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            719203459
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r5",
+            13.010785908999052
+          ]
+        }
+      ]
+    },
+    "exact_fp32_states": 65536,
+    "exact_fp16_states": 65536,
+    "max_abs_fp32_difference": 0.0,
+    "fast_ir_json_bytes": 345,
+    "interpretation": "separately serialized effective map, not silently substituted strict semantics; real archived bits quality checked separately"
+  },
+  {
+    "map": "3inst-normalized",
+    "strict_program": {
+      "label": "qtip-3inst-rms-normalized",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            89226354,
+            64248484
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2415890431
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            996162400
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        },
+        {
+          "code": "FDIV",
+          "args": [
+            "r4",
+            1.2437108755111694
+          ]
+        }
+      ]
+    },
+    "fast_effective_program": {
+      "label": "qtip-3inst-rms-normalized-verified-fast",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            89226354,
+            64248484
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2415890431
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            996162400
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r4",
+            0.8040453791618347
+          ]
+        }
+      ]
+    },
+    "exact_fp32_states": 51523,
+    "exact_fp16_states": 65536,
+    "max_abs_fp32_difference": 2.384185791015625e-07,
+    "fast_ir_json_bytes": 302,
+    "interpretation": "separately serialized effective map, not silently substituted strict semantics; real archived bits quality checked separately"
+  }
+]

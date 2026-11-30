@@ -1,0 +1,86 @@
+{
+  "id": "smollm2-l05-o-proj",
+  "model": "smollm2",
+  "layer": 5,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323101,
+  "method": "vq4-adapted",
+  "stream": "streams/smollm2-l05-o-proj-within-row-323101-vq4-adapted.bin",
+  "total_bytes": 85069,
+  "total_bpw": 2.051239390432099,
+  "bytes_by_field": {
+    "header": 77,
+    "section0": 2048,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85069,
+    "bytes_by_field": {
+      "header": 77,
+      "dictionary": 2048,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+  "payload_sha256": "5880df5648f9f997e14e49aeed1523d52b8d186713ff2272edd833a02893413d",
+  "decoded_sha256": "4361d20806a3763e05b2f899c9500337d41de858af50016cf19202ac046856d1",
+  "relative_rms": 0.32846828771178077,
+  "mean_error": 0.0001391143649768456,
+  "seconds": 0.03290372600167757,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-vq4-adapted.npz",
+  "metadata": {
+    "codec": "vq",
+    "d": 4,
+    "k": 256,
+    "shape": [
+      576,
+      576
+    ]
+  },
+  "sse": 853.6140432138316,
+  "energy": 7911.788301658847,
+  "nmse": 0.10789141603230919,
+  "mse": 0.0025728625434444674,
+  "centered_variance_nmse": 0.10789141662539938,
+  "max_abs_error": 1.027587890625,
+  "p99_abs_error": 0.145751953125,
+  "row_nmse_median": 0.10569352427523582,
+  "row_nmse_p95": 0.1310698826316526,
+  "training": {
+    "d": 4,
+    "k": 256,
+    "seed": 323400,
+    "iterations": 15,
+    "initializations": 2,
+    "training_vectors": 32768,
+    "trials": [
+      {
+        "init": 0,
+        "training_sse": 318.26899005980755,
+        "dead_centroids": 0
+      },
+      {
+        "init": 1,
+        "training_sse": 318.5199390372578,
+        "dead_centroids": 0
+      }
+    ]
+  }
+}

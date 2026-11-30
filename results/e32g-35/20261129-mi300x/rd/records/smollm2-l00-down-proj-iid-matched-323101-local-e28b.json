@@ -1,0 +1,118 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "iid-matched",
+  "seed": 323101,
+  "method": "local-e28b",
+  "stream": "streams/smollm2-l00-down-proj-iid-matched-323101-local-e28b.bin",
+  "total_bytes": 228535,
+  "total_bpw": 2.0664695457175926,
+  "bytes_by_field": {
+    "header": 439,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "75b913314e7a091831172afdbc582a6c60e8ffc79a9a9665ef0beeeb00ac635e",
+  "payload_sha256": "c4a15f50f1f8e3ef1ec040d0b36d6a96453a947d0369ab5e1546b347fa4faf0e",
+  "decoded_sha256": "9d64c3e5960baa2e1393774bffd9ce35819ce83ecdce419ae60cd439cf11975a",
+  "relative_rms": 0.25959332075043984,
+  "mean_error": 4.439842101560996e-05,
+  "seconds": 5.144474954999168,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-iid-matched-323101-local-e28b.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": {
+      "label": "float-fields",
+      "ops": [
+        {
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ],
+          "code": "MAD"
+        },
+        {
+          "args": [
+            "r0",
+            2414579700
+          ],
+          "code": "AND"
+        },
+        {
+          "args": [
+            "r1",
+            719203459
+          ],
+          "code": "XOR"
+        },
+        {
+          "args": [
+            "r2"
+          ],
+          "code": "BITCAST_F16X2"
+        },
+        {
+          "args": [
+            "r3"
+          ],
+          "code": "HADD"
+        },
+        {
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ],
+          "code": "FSUB"
+        },
+        {
+          "args": [
+            "r5",
+            13.010785908999052
+          ],
+          "code": "FMUL"
+        }
+      ]
+    },
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2204.162214835407,
+  "energy": 32708.19099746698,
+  "nmse": 0.06738869217824074,
+  "mse": 0.002491321947830095,
+  "centered_variance_nmse": 0.06738904847916753,
+  "max_abs_error": 0.3234447240829468,
+  "p99_abs_error": 0.12773441821336748,
+  "row_nmse_median": 0.06737933722787148,
+  "row_nmse_p95": 0.06850253825995237,
+  "recursive_byte_ledger": {
+    "total_bytes": 228535,
+    "bytes_by_field": {
+      "header": 439,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

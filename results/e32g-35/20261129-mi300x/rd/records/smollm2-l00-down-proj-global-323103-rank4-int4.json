@@ -1,0 +1,88 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "rank4-int4",
+  "stream": "streams/smollm2-l00-down-proj-global-323103-rank4-int4.bin",
+  "total_bytes": 4402,
+  "total_bpw": 0.03980396412037037,
+  "bytes_by_field": {
+    "header": 146,
+    "section0": 16,
+    "section1": 1152,
+    "section2": 16,
+    "section3": 3072
+  },
+  "source_sha256": "d44bbafba4ff42708e8be92f2f3adfe1aafcf17d120b68cbfda346f2d219d477",
+  "payload_sha256": "d34f4feb22cf1d5cfea292f93f3e877eb531ede4ecb887f041b5780aa2b1176d",
+  "decoded_sha256": "359efcc7edf9975362c8a1d2cf255def27f348a287d7e15b6e20023f2321c730",
+  "relative_rms": 0.9915927035536867,
+  "mean_error": -0.00011384078097238844,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323103-rank4-int4.npz",
+  "metadata": {
+    "codec": "global-factors",
+    "precision": "int4",
+    "product": "fp64-accumulated-to-fp32",
+    "rank": 4,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 32215.7453894504,
+  "energy": 32764.34870384513,
+  "nmse": 0.9832560897409095,
+  "mse": 0.03641283432509856,
+  "centered_variance_nmse": 0.9832565714450019,
+  "max_abs_error": 2.8045654296875,
+  "p99_abs_error": 0.583932876586915,
+  "row_nmse_median": 0.9862192043362119,
+  "row_nmse_p95": 0.9975682690744042,
+  "rank": 4,
+  "precision": "int4",
+  "balanced": false,
+  "factor_product_sse": 32215.748769347287,
+  "residual_energy_fraction": 0.9832561928986715,
+  "continuous_rank_tail_estimate": 32190.651429790127,
+  "energy_heuristic": 1.039037123717565,
+  "gauge_trials": [
+    {
+      "sse": 32215.748769347287,
+      "balanced": false
+    },
+    {
+      "sse": 32215.748769795933,
+      "balanced": true
+    }
+  ],
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained",
+  "recursive_byte_ledger": {
+    "total_bytes": 4402,
+    "bytes_by_field": {
+      "header": 146,
+      "factor_a_scales": 16,
+      "factor_a_codes": 1152,
+      "factor_b_scales": 16,
+      "factor_b_codes": 3072
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

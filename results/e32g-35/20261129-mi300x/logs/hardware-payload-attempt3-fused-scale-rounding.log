@@ -1,0 +1,40 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+LEGACY REPLAY 1mad PASS
+LEGACY REPLAY e28b PASS
+llama2-l01-down-proj-hardware-lowering original 1mad D=0.0692255 R=2.062559
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware_payload.py", line 113, in <module>
+    run(a.out)
+    ~~~^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware_payload.py", line 56, in run
+    np.testing.assert_array_equal(materialized.cpu().numpy(),direct)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1128, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 632 / 45088768 (0.0014%)
+First 5 mismatches are at indices:
+ [13, 9748]: -0.0196685791015625 (ACTUAL), -0.0196533203125 (DESIRED)
+ [13, 9853]: 0.0196685791015625 (ACTUAL), 0.0196533203125 (DESIRED)
+ [30, 4128]: -0.0196685791015625 (ACTUAL), -0.0196533203125 (DESIRED)
+ [33, 5002]: -0.0196685791015625 (ACTUAL), -0.0196533203125 (DESIRED)
+ [34, 10687]: 0.0196685791015625 (ACTUAL), 0.0196533203125 (DESIRED)
+Max absolute difference among violations: 6.104e-05
+Max relative difference among violations: 0.0007763
+ ACTUAL: array([[ 0.0093  ,  0.004993,  0.04572 , ..., -0.00952 ,  0.000614,
+        -0.011154],
+       [ 0.001215,  0.00389 , -0.03354 , ...,  0.00271 , -0.01396 ,...
+ DESIRED: array([[ 0.0093  ,  0.004993,  0.04572 , ..., -0.00952 ,  0.000614,
+        -0.011154],
+       [ 0.001215,  0.00389 , -0.03354 , ...,  0.00271 , -0.01396 ,...

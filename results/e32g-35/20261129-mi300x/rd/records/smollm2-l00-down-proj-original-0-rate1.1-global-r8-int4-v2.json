@@ -1,0 +1,89 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate1.1-global-r8-int4-v2",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate1.1-global-r8-int4-v2.bin",
+  "total_bytes": 121648,
+  "total_bpw": 1.0999710648148149,
+  "bytes_by_field": {
+    "header": 76,
+    "section0": 8658,
+    "section1": 112914
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 121648,
+    "bytes_by_field": {
+      "header": 76,
+      "factor.header": 146,
+      "factor.factor_a_scales": 32,
+      "factor.factor_a_codes": 2304,
+      "factor.factor_b_scales": 32,
+      "factor.factor_b_codes": 6144,
+      "residual.header": 434,
+      "residual.scales": 6912,
+      "residual.modes": 3456,
+      "residual.payload": 102112
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "e7e0819094c87c2ffc81299f46f13d6243b3eadd0e32143e61cd36c28ba57182",
+  "decoded_sha256": "8dde1e003c17d1c63826e0a87c8f0c50d7a519dcf02c590007d4dc1d5a4a8963",
+  "relative_rms": 0.5198458272184436,
+  "mean_error": -0.0002396131380968227,
+  "seconds": 0.02636112600157503,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate1.1-global-r8-int4-v2.npz",
+  "metadata": {
+    "codec": "global-hybrid",
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 8854.22724269703,
+  "energy": 32764.348703845135,
+  "nmse": 0.27023968407642796,
+  "mse": 0.010007761911685554,
+  "centered_variance_nmse": 0.27023981646875495,
+  "max_abs_error": 1.30224609375,
+  "p99_abs_error": 0.29296875,
+  "row_nmse_median": 0.2639699422990245,
+  "row_nmse_p95": 0.6845813043801341,
+  "rank": 8,
+  "precision": "int4",
+  "allocation": {
+    "modes": {
+      "0": 265,
+      "1": 3191
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 112914
+  },
+  "factor_bytes": 8658,
+  "residual_bytes": 112914,
+  "budget_bytes": 121651,
+  "decoded_factor_residual_energy": 30767.082061595596,
+  "factor_stream": "streams/smollm2-l00-down-proj-original-0-rank8-int4.bin",
+  "encoder_work": {
+    "0": 0.007019035998382606,
+    "1": 0.0187996100030432
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "instruction_mnemonics": {
+    "s_load_dwordx2": 2,
+    "s_load_dwordx4": 1,
+    "s_waitcnt": 5,
+    "s_branch": 1,
+    "v_lshl_or_b32": 1,
+    "s_movk_i32": 1,
+    "v_cmp_gt_i32_e32": 1,
+    "s_and_saveexec_b64": 1,
+    "s_cbranch_execz": 1,
+    "v_ashrrev_i32_e32": 1,
+    "v_lshl_add_u64": 2,
+    "v_add_co_u32_e32": 3,
+    "s_nop": 3,
+    "v_addc_co_u32_e32": 3,
+    "global_load_dword": 4,
+    "v_add_f32_e32": 4,
+    "v_cvt_f16_f32_e32": 1,
+    "global_store_short": 1
+  },
+  "static_instruction_count": 36,
+  "vector_instruction_count": 16,
+  "vgpr": 14,
+  "spills": 0,
+  "shared_bytes": 0,
+  "metadata": {
+    "allow_flush_denorm": false,
+    "allowed_dot_input_precisions": [
+      "ieee",
+      "tf32"
+    ],
+    "arch": "gfx942",
+    "backend_name": "hip",
+    "cluster_dims": [
+      1,
+      1,
+      1
+    ],
+    "debug": false,
+    "default_dot_input_precision": "ieee",
+    "deprecated_fp8_dot_operand_dtypes": [],
+    "enable_fp_fusion": true,
+    "extern_libs": [
+      [
+        "ocml",
+        "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/triton/backends/amd/lib/ocml.bc"
+      ],
+      [
+        "ockl",
+        "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/triton/backends/amd/lib/ockl.bc"
+      ]
+    ],
+    "hash": "2aa796dcc53cdcc16281857e1d5f5ab3b058ab321abea60a6357287cc7bcf13b",
+    "instrumentation_mode": "",
+    "kpack": 1,
+    "launch_cooperative_grid": false,
+    "matrix_instr_nonkdim": 0,
+    "max_num_imprecise_acc_default": 0,
+    "name": "reduce",
+    "num_ctas": 1,
+    "num_stages": 2,
+    "num_warps": 4,
+    "profile_scratch_align": 1,
+    "profile_scratch_size": 0,
+    "sanitize_overflow": true,
+    "schedule_hint": "none",
+    "shared": 0,
+    "supported_fp8_dtypes": [
+      "fp8e4b8",
+      "fp8e4nv",
+      "fp8e5",
+      "fp8e5b16"
+    ],
+    "target": {
+      "backend": "hip",
+      "arch": "gfx942",
+      "warp_size": 64
+    },
+    "triton_version": "3.5.1",
+    "warp_size": 64,
+    "waves_per_eu": 1
+  },
+  "note": "static kernel assembly, includes addressing and loop/control; not dynamic instructions per weight"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "llama2-l30-o-proj",
+  "model": "llama2",
+  "layer": 30,
+  "projection": "o_proj",
+  "split": "exploratory-external-original",
+  "shape": [
+    4096,
+    4096
+  ],
+  "source_fp32_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "source_dtype": "F16",
+  "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint",
+  "source": "original",
+  "seed": 0,
+  "method": "dct16-1mad",
+  "stream": "streams/llama2-l30-o-proj-original-0-dct16-1mad.bin",
+  "total_bytes": 4325493,
+  "total_bpw": 2.0625557899475098,
+  "bytes_by_field": {
+    "header": 117,
+    "section0": 131072,
+    "section1": 4194304
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 4325493,
+    "bytes_by_field": {
+      "header": 117,
+      "scale": 131072,
+      "payload": 4194304
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "payload_sha256": "53f053db5ecb5467032d52b003e1aa60cb4a73f64f0acccb0b0446e302078ba7",
+  "decoded_sha256": "9a3a7cf11f51d57e854aaf025f07edf2f5412514ae33decddfc633a75d823435",
+  "relative_rms": 0.2614611759123314,
+  "mean_error": 5.148098480844965e-07,
+  "seconds": 97.87143320500036,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/llama2-l30-o-proj-original-0-dct16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "dct16",
+    "map": "1mad",
+    "shape": [
+      4096,
+      4096
+    ],
+    "stride": 2
+  },
+  "sse": 507.39689460575414,
+  "energy": 7422.212510223749,
+  "nmse": 0.0683619465094591,
+  "mse": 3.024321166311229e-05,
+  "centered_variance_nmse": 0.06836195779696436,
+  "max_abs_error": 0.104248046875,
+  "p99_abs_error": 0.0142822265625,
+  "row_nmse_median": 0.06846138512091889,
+  "row_nmse_p95": 0.07270222419096546
+}

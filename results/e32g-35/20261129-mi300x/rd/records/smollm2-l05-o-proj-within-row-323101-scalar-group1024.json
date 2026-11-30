@@ -1,0 +1,72 @@
+{
+  "id": "smollm2-l05-o-proj",
+  "model": "smollm2",
+  "layer": 5,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323101,
+  "method": "scalar-group1024",
+  "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-group1024.bin",
+  "total_bytes": 83743,
+  "total_bpw": 2.019266010802469,
+  "bytes_by_field": {
+    "header": 143,
+    "section0": 8,
+    "section1": 648,
+    "section2": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 83743,
+    "bytes_by_field": {
+      "header": 143,
+      "dictionary": 8,
+      "scale": 648,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+  "payload_sha256": "bc3bcdd07e89a2bdef3c2cc0b153a0b341c27a3a07ed8b4d3dffae722380d89b",
+  "decoded_sha256": "bca1fc7da319c875043f5e39de8cce7da8b84fa71604dbae90feef4cff321984",
+  "relative_rms": 0.37398073267491033,
+  "mean_error": 5.187522536985336e-05,
+  "seconds": 0.035776812001131475,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-group1024.npz",
+  "metadata": {
+    "bits": 2,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 1024,
+    "learned": true,
+    "shape": [
+      576,
+      576
+    ],
+    "symmetric": false
+  },
+  "sse": 1106.5552790499823,
+  "energy": 7911.788301658847,
+  "nmse": 0.13986158841206273,
+  "mse": 0.003335248116349532,
+  "centered_variance_nmse": 0.13986158918089622,
+  "max_abs_error": 1.755126953125,
+  "p99_abs_error": 0.1846923828125,
+  "row_nmse_median": 0.13560405397538242,
+  "row_nmse_p95": 0.18219714237065396,
+  "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l05-o-proj",
+  "model": "smollm2",
+  "layer": 5,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l05-o-proj-original-0-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+  "payload_sha256": "66396575bff64c30ffa94b43d329c64c80a88592ead97aaa380731f9dc08388f",
+  "decoded_sha256": "609f3276764f2e8029fdd9fbce70185a1a44ba2f59b4709e0a1a4e2a107abc15",
+  "relative_rms": 0.2711461562207707,
+  "mean_error": 2.8692311237440055e-05,
+  "seconds": 1.9281699610000942,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l05-o-proj-original-0-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 581.6765592070255,
+  "energy": 7911.788301658847,
+  "nmse": 0.07352023803329859,
+  "mse": 0.0017532207248475646,
+  "centered_variance_nmse": 0.07352023843744687,
+  "max_abs_error": 0.634765625,
+  "p99_abs_error": 0.11572265625,
+  "row_nmse_median": 0.07247307150271753,
+  "row_nmse_p95": 0.08701828748632003
+}

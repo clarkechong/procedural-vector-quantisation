@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/reference.py", line 127, in <module>
+    if __name__=="__main__":run()
+                            ~~~^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/reference.py", line 81, in run
+    cb=next(n for n in ast.parse(cbpath.read_text()).body if isinstance(n,ast.ClassDef) and n.name=="BitshiftCodebook")
+StopIteration

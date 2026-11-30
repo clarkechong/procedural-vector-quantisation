@@ -1,0 +1,101 @@
+{
+  "id": "scale-down_proj",
+  "source": "development",
+  "seed": 0,
+  "method": "e28b-old",
+  "stream": "streams/scale-down_proj-development-0-e28b-old.bin",
+  "total_bytes": 17332,
+  "total_bpw": 2.11572265625,
+  "bytes_by_field": {
+    "header": 436,
+    "section0": 512,
+    "section1": 16384
+  },
+  "source_sha256": "4f8813bf795201a6b87239b227e0b21b5c2039cfb1839b92d6a9dc223d731d6a",
+  "payload_sha256": "82c07b63d4d529f30f79bbfeac8ed100d8ad02c95d081e37553f4f9fe7cb7fcf",
+  "decoded_sha256": "ff8c23e8ce1060286e2de48aaa3695fd100130dbaa3557e42a11ab323af35ade",
+  "relative_rms": 0.26337371932288994,
+  "mean_error": -8.102076252214374e-05,
+  "seconds": 0.05906202899859636,
+  "row_artifact": "rd/rows/scale-down_proj-development-0-e28b-old.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": {
+      "label": "float-fields",
+      "ops": [
+        {
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ],
+          "code": "MAD"
+        },
+        {
+          "args": [
+            "r0",
+            2414579700
+          ],
+          "code": "AND"
+        },
+        {
+          "args": [
+            "r1",
+            719203459
+          ],
+          "code": "XOR"
+        },
+        {
+          "args": [
+            "r2"
+          ],
+          "code": "BITCAST_F16X2"
+        },
+        {
+          "args": [
+            "r3"
+          ],
+          "code": "HADD"
+        },
+        {
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ],
+          "code": "FSUB"
+        },
+        {
+          "args": [
+            "r5",
+            13.010785908999052
+          ],
+          "code": "FMUL"
+        }
+      ]
+    },
+    "shape": [
+      256,
+      256
+    ],
+    "stride": 2
+  },
+  "sse": 177.47042151432112,
+  "energy": 2558.474584730553,
+  "nmse": 0.06936571602997241,
+  "mse": 0.0027079837267199878,
+  "centered_variance_nmse": 0.06936604036658066,
+  "max_abs_error": 0.8447265625,
+  "p99_abs_error": 0.15925903320312518,
+  "row_nmse_median": 0.0678248646111348,
+  "row_nmse_p95": 0.07223490372094603,
+  "recursive_byte_ledger": {
+    "total_bytes": 17332,
+    "bytes_by_field": {
+      "header": 436,
+      "scale": 512,
+      "payload": 16384
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

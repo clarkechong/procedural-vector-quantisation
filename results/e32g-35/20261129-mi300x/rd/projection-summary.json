@@ -1,0 +1,262 @@
+{
+  "status": "COMPLETE",
+  "cohorts": [
+    {
+      "model": "smollm2",
+      "method": "rht16-1mad",
+      "layers": [
+        5,
+        10,
+        20,
+        25
+      ],
+      "median_relative_gain": 0.01450795026090234,
+      "above10_percent": 0,
+      "count": 4,
+      "scope": "locked exposed-checkpoint full-projection re-evaluation"
+    },
+    {
+      "model": "smollm2",
+      "method": "dct16-1mad",
+      "layers": [
+        5,
+        10,
+        20,
+        25
+      ],
+      "median_relative_gain": 0.014446260484669616,
+      "above10_percent": 0,
+      "count": 4,
+      "scope": "locked exposed-checkpoint full-projection re-evaluation"
+    },
+    {
+      "model": "llama2",
+      "method": "rht16-1mad",
+      "layers": [
+        1,
+        16,
+        30
+      ],
+      "median_relative_gain": -0.008364508916706846,
+      "above10_percent": 0,
+      "count": 3,
+      "scope": "exploratory full original matrices; no Llama shuffle interaction"
+    },
+    {
+      "model": "llama2",
+      "method": "dct16-1mad",
+      "layers": [
+        1,
+        16,
+        30
+      ],
+      "median_relative_gain": -0.008259205842656199,
+      "above10_percent": 0,
+      "count": 3,
+      "scope": "exploratory full original matrices; no Llama shuffle interaction"
+    }
+  ],
+  "interactions": [
+    {
+      "matrix": "smollm2-l00-o-proj",
+      "method": "rht16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.014808898426188696
+    },
+    {
+      "matrix": "smollm2-l00-o-proj",
+      "method": "rht16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.003458367423808971
+    },
+    {
+      "matrix": "smollm2-l00-o-proj",
+      "method": "dct16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.014599048657395891
+    },
+    {
+      "matrix": "smollm2-l00-o-proj",
+      "method": "dct16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.003430369863065552
+    },
+    {
+      "matrix": "smollm2-l05-o-proj",
+      "method": "rht16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0019672236903846285
+    },
+    {
+      "matrix": "smollm2-l05-o-proj",
+      "method": "rht16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0006872124049461942
+    },
+    {
+      "matrix": "smollm2-l05-o-proj",
+      "method": "dct16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.001984040791893016
+    },
+    {
+      "matrix": "smollm2-l05-o-proj",
+      "method": "dct16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0007611051615421249
+    },
+    {
+      "matrix": "smollm2-l10-o-proj",
+      "method": "rht16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0008821703009192147
+    },
+    {
+      "matrix": "smollm2-l10-o-proj",
+      "method": "rht16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0001741776823935906
+    },
+    {
+      "matrix": "smollm2-l10-o-proj",
+      "method": "dct16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0007886754878456623
+    },
+    {
+      "matrix": "smollm2-l10-o-proj",
+      "method": "dct16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -8.843097857252208e-05
+    },
+    {
+      "matrix": "smollm2-l20-o-proj",
+      "method": "rht16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0021286485932189986
+    },
+    {
+      "matrix": "smollm2-l20-o-proj",
+      "method": "rht16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0004605964771820653
+    },
+    {
+      "matrix": "smollm2-l20-o-proj",
+      "method": "dct16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0020067729318388183
+    },
+    {
+      "matrix": "smollm2-l20-o-proj",
+      "method": "dct16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.00036762771145831125
+    },
+    {
+      "matrix": "smollm2-l25-o-proj",
+      "method": "rht16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0017176328225192855
+    },
+    {
+      "matrix": "smollm2-l25-o-proj",
+      "method": "rht16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.000834190361151399
+    },
+    {
+      "matrix": "smollm2-l25-o-proj",
+      "method": "dct16-1mad",
+      "control": "global",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0017657192169912017
+    },
+    {
+      "matrix": "smollm2-l25-o-proj",
+      "method": "dct16-1mad",
+      "control": "within-row",
+      "seeds": [
+        323101,
+        323102
+      ],
+      "interaction": -0.0008340377384698228
+    }
+  ],
+  "interpretation": "weight-only descriptive replication; continuation requires repeated >10% weight or substantial reproducible functional gain; NLL/output calibration is separate"
+}

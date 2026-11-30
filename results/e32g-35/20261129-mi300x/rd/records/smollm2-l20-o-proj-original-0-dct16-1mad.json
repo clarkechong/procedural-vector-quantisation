@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l20-o-proj",
+  "model": "smollm2",
+  "layer": 20,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "dct16-1mad",
+  "stream": "streams/smollm2-l20-o-proj-original-0-dct16-1mad.bin",
+  "total_bytes": 85647,
+  "total_bpw": 2.0651765046296298,
+  "bytes_by_field": {
+    "header": 111,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85647,
+    "bytes_by_field": {
+      "header": 111,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "payload_sha256": "749c8af166465efc1065e0cb48aafddedbc53d09be4524e9031088a98ecf7b30",
+  "decoded_sha256": "90fceb855b11011497cc04b5d0dabf8956295924b7734110e96a39b8fc3834ed",
+  "relative_rms": 0.2634197010789853,
+  "mean_error": 2.921246039724433e-05,
+  "seconds": 1.9236837529970217,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l20-o-proj-original-0-dct16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "dct16",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 814.4593351928206,
+  "energy": 11737.426893723063,
+  "nmse": 0.069389938916542,
+  "mse": 0.0024548470510007375,
+  "centered_variance_nmse": 0.06939032996209507,
+  "max_abs_error": 0.2939453125,
+  "p99_abs_error": 0.1298828125,
+  "row_nmse_median": 0.0658220844690442,
+  "row_nmse_p95": 0.30477592268122894
+}

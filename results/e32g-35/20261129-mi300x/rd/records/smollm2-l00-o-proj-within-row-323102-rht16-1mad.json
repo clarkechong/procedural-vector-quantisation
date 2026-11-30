@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323102,
+  "method": "rht16-1mad",
+  "stream": "streams/smollm2-l00-o-proj-within-row-323102-rht16-1mad.bin",
+  "total_bytes": 85647,
+  "total_bpw": 2.0651765046296298,
+  "bytes_by_field": {
+    "header": 111,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85647,
+    "bytes_by_field": {
+      "header": 111,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "9b19fc9ed28dc563d7f00e9a9592565bb71f6e3eb7cb230a40fbdcc78495c57b",
+  "payload_sha256": "6e1fab2d42961247e86cdfff907a3778fb048201f8e191ec2254df57001bbdf7",
+  "decoded_sha256": "803fa1b5ba6c40764fd3a8dfd1a85054af683357531ee8c9357388b3645ac70b",
+  "relative_rms": 0.2616353859059085,
+  "mean_error": -1.0936592464834879e-05,
+  "seconds": 1.9279235980066005,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-within-row-323102-rht16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "rht16",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 89.46257429542223,
+  "energy": 1306.9182661079062,
+  "nmse": 0.06845307515813366,
+  "mse": 0.000269647516081399,
+  "centered_variance_nmse": 0.06845307642883833,
+  "max_abs_error": 0.2529296875,
+  "p99_abs_error": 0.043243408203125,
+  "row_nmse_median": 0.07282674267883352,
+  "row_nmse_p95": 0.11412532197618741
+}

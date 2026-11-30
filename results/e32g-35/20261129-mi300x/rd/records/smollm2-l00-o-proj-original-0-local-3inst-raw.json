@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-3inst-raw",
+  "stream": "streams/smollm2-l00-o-proj-original-0-local-3inst-raw.bin",
+  "total_bytes": 85653,
+  "total_bpw": 2.0653211805555554,
+  "bytes_by_field": {
+    "header": 117,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85653,
+    "bytes_by_field": {
+      "header": 117,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "payload_sha256": "ee773c088ea94dcfbcbb334da841449a8677b0851e442d7acfba13a19ce9a3b0",
+  "decoded_sha256": "370d4bca0a78a6fd111535f26f4dbc0e2e7c18a6c208b55979cb74b65bbb0851",
+  "relative_rms": 0.2840356943324764,
+  "mean_error": 4.057462397101102e-05,
+  "seconds": 1.9086233569978504,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-original-0-local-3inst-raw.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-raw",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 105.43729829498717,
+  "energy": 1306.9182661079062,
+  "nmse": 0.08067627565493196,
+  "mse": 0.0003177966407907358,
+  "centered_variance_nmse": 0.08067627715253774,
+  "max_abs_error": 0.828125,
+  "p99_abs_error": 0.04949951171875,
+  "row_nmse_median": 0.07551836363500158,
+  "row_nmse_p95": 0.092811998514517
+}

@@ -1,0 +1,172 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate0.6-global-r4-int4-vqresidual-v2",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate0.6-global-r4-int4-vqresidual-v2.bin",
+  "total_bytes": 66320,
+  "total_bpw": 0.5996817129629629,
+  "bytes_by_field": {
+    "header": 75,
+    "section0": 4402,
+    "section1": 61843
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 66320,
+    "bytes_by_field": {
+      "header": 75,
+      "factor.header": 146,
+      "factor.factor_a_scales": 16,
+      "factor.factor_a_codes": 1152,
+      "factor.factor_b_scales": 16,
+      "factor.factor_b_codes": 3072,
+      "residual.header": 115,
+      "residual.low_dictionary": 32,
+      "residual.high_dictionary": 64,
+      "residual.modes": 3456,
+      "residual.payload": 58176
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "d2e4a742a9b2a66f1ec451a90ccda9e50b32706b8a7ed3124aeed4b5b5098b90",
+  "decoded_sha256": "44309468e5cd25a2297dc2a5f3ded16c2801a1462fda03ff76795ae0bc3d6fbf",
+  "relative_rms": 0.783412279452724,
+  "mean_error": -0.000209041116338945,
+  "seconds": 0.22534599699793034,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate0.6-global-r4-int4-vqresidual-v2.npz",
+  "metadata": {
+    "codec": "global-hybrid",
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 20108.620985690868,
+  "energy": 32764.348703845135,
+  "nmse": 0.6137347995973128,
+  "mse": 0.022728385626549465,
+  "centered_variance_nmse": 0.6137351002703193,
+  "max_abs_error": 1.99560546875,
+  "p99_abs_error": 0.4591064453125,
+  "row_nmse_median": 0.6567307838652319,
+  "row_nmse_p95": 0.7086329133122876,
+  "rank": 4,
+  "precision": "int4",
+  "allocation": {
+    "mode": "mixed-vq",
+    "low_bits": 2,
+    "high_bits": 3,
+    "mode_counts": {
+      "2": 3096,
+      "3": 360
+    },
+    "assignment": "exact within fixed adjacent encoded-width pair; minimum over testedpairs andfixedformats",
+    "table_bytes": 96,
+    "training": {
+      "0": {
+        "d": 4,
+        "k": 1,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 4645.527384130035,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 4645.527384130035,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "1": {
+        "d": 4,
+        "k": 2,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 3988.157393229104,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 3966.6156466527336,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "2": {
+        "d": 4,
+        "k": 4,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 3169.4603540209705,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 3166.741649953078,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "3": {
+        "d": 4,
+        "k": 8,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 2396.7457553742192,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 2401.0702843713834,
+            "dead_centroids": 0
+          }
+        ]
+      }
+    }
+  },
+  "factor_bytes": 4402,
+  "residual_bytes": 61843,
+  "budget_bytes": 66355,
+  "decoded_factor_residual_energy": 31553.500452986817,
+  "factor_stream": "streams/smollm2-l00-down-proj-original-0-rank4-int4.bin",
+  "encoder_work": {}
+}

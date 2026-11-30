@@ -1,0 +1,83 @@
+{
+  "id": "llama2-l01-down-proj",
+  "model": "llama2",
+  "layer": 1,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    4096,
+    11008
+  ],
+  "source_fp32_sha256": "b6195a7c268f7c9e2a45ec3ec590bddd83a65040e55dbc57222ea59f07a4ddfd",
+  "source_dtype": "F16",
+  "cap_bytes": {
+    "0.6": 3381657,
+    "1.1": 6199705,
+    "2.1": 11835801,
+    "3.1": 17471897
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate0.6-scalar",
+  "stream": "streams/llama2-l01-down-proj-original-0-rate0.6-scalar.bin",
+  "total_bytes": 3381655,
+  "total_bpw": 0.5999995386877726,
+  "bytes_by_field": {
+    "header": 151,
+    "section0": 352256,
+    "section1": 176128,
+    "section2": 2853120
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 3381655,
+    "bytes_by_field": {
+      "header": 151,
+      "scales": 352256,
+      "modes": 176128,
+      "payload": 2853120
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "b6195a7c268f7c9e2a45ec3ec590bddd83a65040e55dbc57222ea59f07a4ddfd",
+  "payload_sha256": "5bb363661881f826b28b4d85f03c3099b8e4b0b93efd988ee1e9a515871572f1",
+  "decoded_sha256": "d8822ad0d0fdb91c43bc147efb2672feaac5fc7168784565bafcccf490b1b23d",
+  "relative_rms": 0.8073358427639619,
+  "mean_error": -6.299875007360158e-06,
+  "seconds": null,
+  "row_artifact": "rd/rows/llama2-l01-down-proj-original-0-rate0.6-scalar.npz",
+  "metadata": {
+    "codec": "mixed-tiles",
+    "kind": "scalar",
+    "levels": {
+      "1": [
+        -0.796875,
+        0.79296875
+      ]
+    },
+    "map": null,
+    "shape": [
+      4096,
+      11008
+    ]
+  },
+  "sse": 8900.220439712026,
+  "energy": 13655.01857771644,
+  "nmse": 0.6517911630113966,
+  "mse": 0.00019739329403970464,
+  "centered_variance_nmse": 0.651791166421248,
+  "max_abs_error": 1.5625,
+  "p99_abs_error": 0.0400390625,
+  "row_nmse_median": 0.6631784835692867,
+  "row_nmse_p95": 0.7850913806603679,
+  "allocation": {
+    "modes": {
+      "0": 86968,
+      "1": 89160
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 3381655
+  },
+  "cap": 0.6,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

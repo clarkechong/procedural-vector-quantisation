@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323101,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l00-down-proj-global-323101-local-1mad.bin",
+  "total_bytes": 228210,
+  "total_bpw": 2.0635308159722223,
+  "bytes_by_field": {
+    "header": 114,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "ab7486a4f7ec0bae39364e95ad48c908f0c22209489ee4eba86f31eec524b223",
+  "payload_sha256": "d94463999e63eaee4956687572ad3302c52379e6346f394e79702c4b8fe88a72",
+  "decoded_sha256": "da584adfc6d832443b09daab38497fd8746054dea81e37d59f21b2ebbd6a9b60",
+  "relative_rms": 0.27869657856242563,
+  "mean_error": 3.553970780877257e-06,
+  "seconds": 5.1482152930002485,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323101-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2544.865379463665,
+  "energy": 32764.348703845135,
+  "nmse": 0.07767178290240227,
+  "mse": 0.002876412149458895,
+  "centered_variance_nmse": 0.07767182095435649,
+  "max_abs_error": 1.2900390625,
+  "p99_abs_error": 0.13970947265625,
+  "row_nmse_median": 0.07635266492100812,
+  "row_nmse_p95": 0.08858313653389785,
+  "recursive_byte_ledger": {
+    "total_bytes": 228210,
+    "bytes_by_field": {
+      "header": 114,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

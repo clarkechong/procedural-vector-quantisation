@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l10-o-proj",
+  "model": "smollm2",
+  "layer": 10,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "87c32b48dadcd080e29ae89ffd3832cec9d1de8efb88369774aebb0a0a373e90",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323102,
+  "method": "local-3inst-raw",
+  "stream": "streams/smollm2-l10-o-proj-within-row-323102-local-3inst-raw.bin",
+  "total_bytes": 85653,
+  "total_bpw": 2.0653211805555554,
+  "bytes_by_field": {
+    "header": 117,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85653,
+    "bytes_by_field": {
+      "header": 117,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "002d0d13cc8ccde4eb3506063000b5a6b9a08662c86c5002a0ec5f5ea83865e1",
+  "payload_sha256": "4e8302309c4ccbd771c66e1d327be6ada1f9580bed064c8ba5d6183163f9a6aa",
+  "decoded_sha256": "9a3019815b532235520fa417178d4d393c9c5d734afc843f74a80d10541ba6c3",
+  "relative_rms": 0.26550033005702833,
+  "mean_error": -6.574041514548658e-05,
+  "seconds": 1.9154725059997872,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l10-o-proj-within-row-323102-local-3inst-raw.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-raw",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 615.1837635838432,
+  "energy": 8727.196088140481,
+  "nmse": 0.07049042526039098,
+  "mse": 0.0018542141793976754,
+  "centered_variance_nmse": 0.07049070919020076,
+  "max_abs_error": 0.4677734375,
+  "p99_abs_error": 0.113372802734375,
+  "row_nmse_median": 0.06946591481538356,
+  "row_nmse_p95": 0.0793796279636594
+}

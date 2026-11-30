@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "iid-matched",
+  "seed": 323101,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l00-down-proj-iid-matched-323101-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "75b913314e7a091831172afdbc582a6c60e8ffc79a9a9665ef0beeeb00ac635e",
+  "payload_sha256": "2906717772b124fc8877ef60c1f22efa86fa43a38fccc16ea48e85bd80f6dc6b",
+  "decoded_sha256": "0a63d092b3e4ec177adcb278fd6fe55275d6ff2ec64392643e00687d4de64f64",
+  "relative_rms": 0.2607382105995975,
+  "mean_error": 9.983173299151926e-06,
+  "seconds": 5.146894451998378,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-iid-matched-323101-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2223.647213227129,
+  "energy": 32708.19099746698,
+  "nmse": 0.06798441446668008,
+  "mse": 0.002513345464892498,
+  "centered_variance_nmse": 0.0679847739173401,
+  "max_abs_error": 0.29620182514190674,
+  "p99_abs_error": 0.12842710129916673,
+  "row_nmse_median": 0.06798652937820895,
+  "row_nmse_p95": 0.06923102025679392,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

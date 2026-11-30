@@ -1,0 +1,73 @@
+{
+  "id": "planted-r16-noise0.5",
+  "source": "original",
+  "seed": 323802,
+  "method": "global",
+  "stream": "streams/planted-r16-noise0.5-original-323802-global.bin",
+  "total_bytes": 68783,
+  "total_bpw": 2.099090576171875,
+  "bytes_by_field": {
+    "header": 76,
+    "section0": 20756,
+    "section1": 47951
+  },
+  "source_sha256": "657bfea28ceb5dec995ab0fd0ed7bb1ff077e425612355dce4ac73a400949ac9",
+  "payload_sha256": "b0e950be3095300aaa2716d1d014f1245d23b642cdf09be138d12c30bd9dbcd6",
+  "decoded_sha256": "acbb1f7d38ecba45555e8fdc906bb7c854a95f32f55bab9adf4f88b55b9b3f87",
+  "relative_rms": 0.21900354708727574,
+  "mean_error": 0.00023130794037525687,
+  "seconds": 0.3821410009986721,
+  "row_artifact": "rd/rows/planted-r16-noise0.5-original-323802-global.npz",
+  "metadata": {
+    "codec": "global-hybrid",
+    "shape": [
+      256,
+      1024
+    ]
+  },
+  "sse": 15872.597295825297,
+  "energy": 330937.2852834082,
+  "nmse": 0.047962553636808604,
+  "mse": 0.06054915350275153,
+  "centered_variance_nmse": 0.0479625596427435,
+  "max_abs_error": 1.6829214096069336,
+  "p99_abs_error": 0.7685320365428929,
+  "row_nmse_median": 0.0499220712822626,
+  "row_nmse_p95": 0.07998311422230928,
+  "rank": 16,
+  "precision": "int8",
+  "allocation": {
+    "modes": {
+      "1": 652,
+      "2": 372
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 47951
+  },
+  "factor_bytes": 20756,
+  "residual_bytes": 47951,
+  "budget_bytes": 68812,
+  "decoded_factor_residual_energy": 60456.82648617513,
+  "factor_stream": "streams/planted-r16-noise0.5-original-323802-factors.bin",
+  "encoder_work": {
+    "0": 0.0015321230021072552,
+    "1": 0.17503067800134886,
+    "2": 0.2047985429999244
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 68783,
+    "bytes_by_field": {
+      "header": 76,
+      "factor.header": 148,
+      "factor.factor_a_scales": 64,
+      "factor.factor_a_codes": 4096,
+      "factor.factor_b_scales": 64,
+      "factor.factor_b_codes": 16384,
+      "residual.header": 207,
+      "residual.scales": 2048,
+      "residual.modes": 1024,
+      "residual.payload": 44672
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

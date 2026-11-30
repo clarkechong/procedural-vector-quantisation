@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323101,
+  "method": "dct16-1mad",
+  "stream": "streams/smollm2-l00-o-proj-global-323101-dct16-1mad.bin",
+  "total_bytes": 85647,
+  "total_bpw": 2.0651765046296298,
+  "bytes_by_field": {
+    "header": 111,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85647,
+    "bytes_by_field": {
+      "header": 111,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "6b44d433179d874345a9b8f3024a9a5d90182feb35a2f7900d27b35eacf7ee7b",
+  "payload_sha256": "afe60f2001c4fdedf3fe856cf67848b13ec8b49c9409c5c9837db5112c60b0b0",
+  "decoded_sha256": "202485a7547e0a1a2e183bc7b59800d30d865b17ae65255d6174e7f5b6130a1a",
+  "relative_rms": 0.26370908428729145,
+  "mean_error": -4.874522562799321e-06,
+  "seconds": 1.927572020998923,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-global-323101-dct16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "dct16",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 90.88633886663473,
+  "energy": 1306.9182661079062,
+  "nmse": 0.06954248113564178,
+  "mse": 0.0002739388589489135,
+  "centered_variance_nmse": 0.06954248242656924,
+  "max_abs_error": 0.4384765625,
+  "p99_abs_error": 0.04296875,
+  "row_nmse_median": 0.06974248440141893,
+  "row_nmse_p95": 0.08768442649682506
+}

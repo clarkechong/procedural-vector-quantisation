@@ -1,0 +1,69 @@
+{
+  "id": "llama2-l30-o-proj",
+  "model": "llama2",
+  "layer": 30,
+  "projection": "o_proj",
+  "split": "exploratory-external-original",
+  "shape": [
+    4096,
+    4096
+  ],
+  "source_fp32_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "source_dtype": "F16",
+  "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint",
+  "source": "original",
+  "seed": 0,
+  "method": "scalar-fitted",
+  "stream": "streams/llama2-l30-o-proj-original-0-scalar-fitted.bin",
+  "total_bytes": 4325533,
+  "total_bpw": 2.062574863433838,
+  "bytes_by_field": {
+    "header": 149,
+    "section0": 8,
+    "section1": 131072,
+    "section2": 4194304
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 4325533,
+    "bytes_by_field": {
+      "header": 149,
+      "dictionary": 8,
+      "scale": 131072,
+      "payload": 4194304
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "payload_sha256": "fe4278bc8dfbaa063f5fe4a8c328d0d94f0755564368ea3918c96816ed8f865e",
+  "decoded_sha256": "166b327c6c30fdc7d7af0a2d19641baa2e9f0976ccf45c86b41d492885fd3b42",
+  "relative_rms": 0.34296865601341553,
+  "mean_error": 8.548762700399948e-06,
+  "seconds": 9.205184545004158,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/llama2-l30-o-proj-original-0-scalar-fitted.npz",
+  "metadata": {
+    "bits": 2,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 256,
+    "learned": true,
+    "shape": [
+      4096,
+      4096
+    ],
+    "symmetric": false
+  },
+  "sse": 873.0562946809007,
+  "energy": 7422.212510223749,
+  "nmse": 0.11762749900764856,
+  "mse": 5.2038210313373845e-05,
+  "centered_variance_nmse": 0.11762751842957961,
+  "max_abs_error": 0.33038330078125,
+  "p99_abs_error": 0.0224609375,
+  "row_nmse_median": 0.11727246014731141,
+  "row_nmse_p95": 0.12245201879908095,
+  "scale_audit": {
+    "scale_endpoint_fraction": 0.0,
+    "fraction_outside_old_range": 0.0028533935546875
+  }
+}

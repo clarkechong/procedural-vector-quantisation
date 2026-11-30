@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l25-o-proj",
+  "model": "smollm2",
+  "layer": 25,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "4c2321f8230dedea911e6f3d75bce0715d965a69bf6ad3015b974a2dcc82c2d2",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323102,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l25-o-proj-within-row-323102-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "b7e63d9fd6a085ea924c88194af64ea587858e9461615e085dd8eb158796a654",
+  "payload_sha256": "c511d8bda5e7db43662b81497444775cce98d7f0c81a765a51a26c0ea2a7b137",
+  "decoded_sha256": "90a8b7dae97243c29b0480e93de9dda93acc49754511dcfb9f0397092cc38c9e",
+  "relative_rms": 0.2639349891646942,
+  "mean_error": -0.00015314150415953782,
+  "seconds": 1.918699347996153,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l25-o-proj-within-row-323102-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 1060.4918045923562,
+  "energy": 15223.46040672345,
+  "nmse": 0.06966167850536724,
+  "mse": 0.003196409036796984,
+  "centered_variance_nmse": 0.06966181802215542,
+  "max_abs_error": 0.677734375,
+  "p99_abs_error": 0.1474609375,
+  "row_nmse_median": 0.06936290969423438,
+  "row_nmse_p95": 0.07333814678000475
+}

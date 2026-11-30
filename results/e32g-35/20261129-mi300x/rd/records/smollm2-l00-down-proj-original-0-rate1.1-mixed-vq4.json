@@ -1,0 +1,205 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate1.1-mixed-vq4",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate1.1-mixed-vq4.bin",
+  "total_bytes": 121646,
+  "total_bpw": 1.0999529803240742,
+  "bytes_by_field": {
+    "header": 118,
+    "section0": 128,
+    "section1": 256,
+    "section2": 3456,
+    "section3": 117688
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 121646,
+    "bytes_by_field": {
+      "header": 118,
+      "low_dictionary": 128,
+      "high_dictionary": 256,
+      "modes": 3456,
+      "payload": 117688
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "ec15e4f32363509e6cfd1e6501837234bc4deb596fdfce2a906d315c678fb7ea",
+  "decoded_sha256": "5e0f712aa63f6f2bf7a7a7345ac598a4a49e7f5bbafbedc49f49a47fbbfa585a",
+  "relative_rms": 0.5902996031914375,
+  "mean_error": 3.753428869915057e-05,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate1.1-mixed-vq4.npz",
+  "metadata": {
+    "codec": "mixed-vq-tiles",
+    "d": 4,
+    "high_bits": 5,
+    "low_bits": 4,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 11416.855962860041,
+  "energy": 32764.348703845135,
+  "nmse": 0.3484536215279686,
+  "mse": 0.012904251621794571,
+  "centered_variance_nmse": 0.34845379223785516,
+  "max_abs_error": 2.25,
+  "p99_abs_error": 0.34221343994140696,
+  "row_nmse_median": 0.37943066918240687,
+  "row_nmse_p95": 0.4494059887306773,
+  "allocation": {
+    "mode": "mixed-vq",
+    "low_bits": 4,
+    "high_bits": 5,
+    "mode_counts": {
+      "4": 2569,
+      "5": 887
+    },
+    "assignment": "exact within fixed adjacent encoded-width pair; minimum over testedpairs andfixedformats",
+    "table_bytes": 384,
+    "training": {
+      "0": {
+        "d": 4,
+        "k": 1,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 4851.798950858794,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 4851.798950858794,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "1": {
+        "d": 4,
+        "k": 2,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 4168.331855760229,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 4150.656265149437,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "2": {
+        "d": 4,
+        "k": 4,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 3330.6136174944777,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 3328.0718570455274,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "3": {
+        "d": 4,
+        "k": 8,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 2530.692922961831,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 2534.967967642464,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "4": {
+        "d": 4,
+        "k": 16,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 1978.9840314196103,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 1982.9608823935382,
+            "dead_centroids": 0
+          }
+        ]
+      },
+      "5": {
+        "d": 4,
+        "k": 32,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 1473.1067119074796,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 1484.6003072899225,
+            "dead_centroids": 0
+          }
+        ]
+      }
+    }
+  },
+  "cap": 1.1,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate2.1-scalar",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate2.1-scalar.bin",
+  "total_bytes": 232220,
+  "total_bpw": 2.0997902199074074,
+  "bytes_by_field": {
+    "header": 284,
+    "section0": 6912,
+    "section1": 3456,
+    "section2": 221568
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 232220,
+    "bytes_by_field": {
+      "header": 284,
+      "scales": 6912,
+      "modes": 3456,
+      "payload": 221568
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "2138f38d5abe5135d8b6ddba71e09bc5ad1c709ac741a2dc0a7aa7b5d8628ebf",
+  "decoded_sha256": "a8f077db930a59873fd17ca6bb16563f808c3f4fef6743ec5ff716a88ac5cdf8",
+  "relative_rms": 0.35119228123032686,
+  "mean_error": -3.400171983245657e-05,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate2.1-scalar.npz",
+  "metadata": {
+    "codec": "mixed-tiles",
+    "kind": "scalar",
+    "levels": {
+      "2": [
+        -1.5302734375,
+        -0.447265625,
+        0.45654296875,
+        1.533203125
+      ],
+      "3": [
+        -2.2265625,
+        -1.369140625,
+        -0.763671875,
+        -0.24609375,
+        0.242919921875,
+        0.75439453125,
+        1.357421875,
+        2.212890625
+      ]
+    },
+    "map": null,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 4041.024314462572,
+  "energy": 32764.348703845135,
+  "nmse": 0.12333601839576101,
+  "mse": 0.0045674916748754115,
+  "centered_variance_nmse": 0.12333607881894622,
+  "max_abs_error": 1.5419921875,
+  "p99_abs_error": 0.20357055664062784,
+  "row_nmse_median": 0.12064701853488155,
+  "row_nmse_p95": 0.1342716705152615,
+  "allocation": {
+    "modes": {
+      "2": 3444,
+      "3": 12
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 232220
+  },
+  "cap": 2.1,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

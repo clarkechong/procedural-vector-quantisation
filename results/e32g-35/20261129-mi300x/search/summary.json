@@ -1,0 +1,114 @@
+{
+  "status": "COMPLETE",
+  "results": [
+    {
+      "arm": "independent-random",
+      "seeds": 5,
+      "confirmation_means": [
+        0.0689925132614265,
+        0.06834955437529668,
+        0.06878849870250159,
+        0.06791596313321127,
+        0.06844284803035264
+      ],
+      "mean_confirmation": 0.06849787550055772,
+      "successes": 5,
+      "total_seconds": 35.35512519299664
+    },
+    {
+      "arm": "family-stratified",
+      "seeds": 5,
+      "confirmation_means": [
+        0.0690621376426683,
+        0.06831968115776091,
+        0.0687899960774418,
+        0.06812922947242209,
+        0.06879618693402081
+      ],
+      "mean_confirmation": 0.06861944625686278,
+      "successes": 5,
+      "total_seconds": 21.77410634599073
+    },
+    {
+      "arm": "guided-screen",
+      "seeds": 5,
+      "confirmation_means": [
+        0.06924111560738168,
+        0.06889988117069001,
+        0.06864535455290474,
+        0.06891717281611756,
+        0.06934076253944993
+      ],
+      "mean_confirmation": 0.06900885733730878,
+      "successes": 5,
+      "total_seconds": 23.228727390996937
+    },
+    {
+      "arm": "dp-evolution",
+      "seeds": 5,
+      "confirmation_means": [
+        0.06893301518960238,
+        0.06893908518671009,
+        0.06897402062716022,
+        0.06806899282813314,
+        0.06879618693402081
+      ],
+      "mean_confirmation": 0.06874226015312532,
+      "successes": 5,
+      "total_seconds": 21.4533680070017
+    }
+  ],
+  "seconds": 104.85025291499915,
+  "paired_policy_comparisons": [
+    {
+      "arm": "family-stratified",
+      "reference": "independent-random",
+      "paired_seed_differences": [
+        6.962438124180625e-05,
+        -2.9873217535766883e-05,
+        1.4973749402069636e-06,
+        0.00021326633921081584,
+        0.00035333890366817666
+      ],
+      "mean_difference": 0.00012157075630504777,
+      "descriptive_search_seed_bootstrap_ci95": [
+        2.574539210137283e-06,
+        0.00025495608503111055
+      ]
+    },
+    {
+      "arm": "guided-screen",
+      "reference": "independent-random",
+      "paired_seed_differences": [
+        0.0002486023459551817,
+        0.0005503267953933383,
+        -0.00014314414959684663,
+        0.00100120968290629,
+        0.0008979145090972918
+      ],
+      "mean_difference": 0.000510981836751051,
+      "descriptive_search_seed_bootstrap_ci95": [
+        0.0001434168812523867,
+        0.0008697150358801004
+      ]
+    },
+    {
+      "arm": "dp-evolution",
+      "reference": "independent-random",
+      "paired_seed_differences": [
+        -5.9498071824121146e-05,
+        0.0005895308114134135,
+        0.00018552192465863537,
+        0.00015302969492186902,
+        0.00035333890366817666
+      ],
+      "mean_difference": 0.0002443846525675947,
+      "descriptive_search_seed_bootstrap_ci95": [
+        6.557487662353645e-05,
+        0.0004478156667662714
+      ]
+    }
+  ],
+  "budget": "same accepted proposal pool and short/fullDPcall counts; actual wall and CPU costs separately retained, not an equal-wall-time superiority claim",
+  "caveat": "five search seeds, distinct from256 fixed-map vector samples; this small pilot cannot establish policy superiority from near ties"
+}

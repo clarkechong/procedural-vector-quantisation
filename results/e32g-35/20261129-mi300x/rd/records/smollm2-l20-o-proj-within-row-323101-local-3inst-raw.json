@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l20-o-proj",
+  "model": "smollm2",
+  "layer": 20,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323101,
+  "method": "local-3inst-raw",
+  "stream": "streams/smollm2-l20-o-proj-within-row-323101-local-3inst-raw.bin",
+  "total_bytes": 85653,
+  "total_bpw": 2.0653211805555554,
+  "bytes_by_field": {
+    "header": 117,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85653,
+    "bytes_by_field": {
+      "header": 117,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "ef822d1e57943ad25711caf1a1f2a3e4100595887019916493f6f6bd6e57b546",
+  "payload_sha256": "e436b8d817a98fcbace9ea96fa3c41abed4cc3fb5f09175c058c8dedc03351b2",
+  "decoded_sha256": "b8b721a5fcbea087372504a3bf2d86b16d9c3ca70c67a92db1272b411edb8fa4",
+  "relative_rms": 0.265204984199783,
+  "mean_error": -2.137733379663306e-05,
+  "seconds": 1.9124636449996615,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l20-o-proj-within-row-323101-local-3inst-raw.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-raw",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 825.5364699424744,
+  "energy": 11737.426893723063,
+  "nmse": 0.07033368364440715,
+  "mse": 0.0024882344411364123,
+  "centered_variance_nmse": 0.07033408000841394,
+  "max_abs_error": 0.8095703125,
+  "p99_abs_error": 0.13653564453125,
+  "row_nmse_median": 0.06936847578627922,
+  "row_nmse_p95": 0.0914068000561333
+}

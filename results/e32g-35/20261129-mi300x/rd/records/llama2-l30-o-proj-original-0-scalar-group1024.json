@@ -1,0 +1,66 @@
+{
+  "id": "llama2-l30-o-proj",
+  "model": "llama2",
+  "layer": 30,
+  "projection": "o_proj",
+  "split": "exploratory-external-original",
+  "shape": [
+    4096,
+    4096
+  ],
+  "source_fp32_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "source_dtype": "F16",
+  "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint",
+  "source": "original",
+  "seed": 0,
+  "method": "scalar-group1024",
+  "stream": "streams/llama2-l30-o-proj-original-0-scalar-group1024.bin",
+  "total_bytes": 4227229,
+  "total_bpw": 2.015699863433838,
+  "bytes_by_field": {
+    "header": 149,
+    "section0": 8,
+    "section1": 32768,
+    "section2": 4194304
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 4227229,
+    "bytes_by_field": {
+      "header": 149,
+      "dictionary": 8,
+      "scale": 32768,
+      "payload": 4194304
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+  "payload_sha256": "1a00397b40b540b2c28b1e67434f9e60a7b203392c602b8e545f983d4a346206",
+  "decoded_sha256": "706deecfcc75567f5a9527e9fc75dbb97cac1dfa141cc414f3b89cf5e9db2a86",
+  "relative_rms": 0.3465961336616214,
+  "mean_error": -7.051487571629877e-07,
+  "seconds": 3.3645817110009375,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/llama2-l30-o-proj-original-0-scalar-group1024.npz",
+  "metadata": {
+    "bits": 2,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 1024,
+    "learned": true,
+    "shape": [
+      4096,
+      4096
+    ],
+    "symmetric": false
+  },
+  "sse": 891.6220750042273,
+  "energy": 7422.212510223749,
+  "nmse": 0.12012887986918454,
+  "mse": 5.3144817054523666e-05,
+  "centered_variance_nmse": 0.12012889970412827,
+  "max_abs_error": 0.37646484375,
+  "p99_abs_error": 0.022796630859375,
+  "row_nmse_median": 0.11912985607276978,
+  "row_nmse_p95": 0.12442884648977728,
+  "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator"
+}

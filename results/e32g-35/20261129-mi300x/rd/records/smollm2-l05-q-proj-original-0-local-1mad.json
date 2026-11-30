@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l05-q-proj",
+  "model": "smollm2",
+  "layer": 5,
+  "projection": "q_proj",
+  "split": "projection-control",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "466a0713ab1f83ceefe984152b377519c9cf2984c7eae29a791cb8b7c345b90d",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l05-q-proj-original-0-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "466a0713ab1f83ceefe984152b377519c9cf2984c7eae29a791cb8b7c345b90d",
+  "payload_sha256": "81fda3167e9410e087824a68f6e91f9cdd46366431d3fed31d5406f48272670c",
+  "decoded_sha256": "052155b27922e36f43c0552f35288b5017da4ab80244fbfbd388781ae96ddbac",
+  "relative_rms": 0.2649460235309484,
+  "mean_error": 0.00013684856158188604,
+  "seconds": 1.9257618150004419,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l05-q-proj-original-0-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 1032.7026241282147,
+  "energy": 14711.619000751723,
+  "nmse": 0.07019639538486189,
+  "mse": 0.0031126501739975605,
+  "centered_variance_nmse": 0.07019639625713606,
+  "max_abs_error": 1.068359375,
+  "p99_abs_error": 0.15948486328125,
+  "row_nmse_median": 0.06908017289887208,
+  "row_nmse_p95": 0.07944377266154674
+}

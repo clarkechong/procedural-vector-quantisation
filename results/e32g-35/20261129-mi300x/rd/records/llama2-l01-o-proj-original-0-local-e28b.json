@@ -1,0 +1,113 @@
+{
+  "id": "llama2-l01-o-proj",
+  "model": "llama2",
+  "layer": 1,
+  "projection": "o_proj",
+  "split": "exploratory-external-original",
+  "shape": [
+    4096,
+    4096
+  ],
+  "source_fp32_sha256": "a998978daa6d6e71b3ea31ec746f4d881979032e06d9dc7711d41e0a0a9b3e02",
+  "source_dtype": "F16",
+  "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint",
+  "source": "original",
+  "seed": 0,
+  "method": "local-e28b",
+  "stream": "streams/llama2-l01-o-proj-original-0-local-e28b.bin",
+  "total_bytes": 4325819,
+  "total_bpw": 2.062711238861084,
+  "bytes_by_field": {
+    "header": 443,
+    "section0": 131072,
+    "section1": 4194304
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 4325819,
+    "bytes_by_field": {
+      "header": 443,
+      "scale": 131072,
+      "payload": 4194304
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "a998978daa6d6e71b3ea31ec746f4d881979032e06d9dc7711d41e0a0a9b3e02",
+  "payload_sha256": "1400777ca37480016ddd609eef27d98f18fa879db6fcd2f0d3e38976cb7478b8",
+  "decoded_sha256": "ce830e33c5527c1889e7e64e7e493bebcd5383308d667632ec94083dfbf1736b",
+  "relative_rms": 0.2767298330389419,
+  "mean_error": -9.598986636660811e-07,
+  "seconds": 97.7753432479949,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/llama2-l01-o-proj-original-0-local-e28b.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": {
+      "label": "float-fields",
+      "ops": [
+        {
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ],
+          "code": "MAD"
+        },
+        {
+          "args": [
+            "r0",
+            2414579700
+          ],
+          "code": "AND"
+        },
+        {
+          "args": [
+            "r1",
+            719203459
+          ],
+          "code": "XOR"
+        },
+        {
+          "args": [
+            "r2"
+          ],
+          "code": "BITCAST_F16X2"
+        },
+        {
+          "args": [
+            "r3"
+          ],
+          "code": "HADD"
+        },
+        {
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ],
+          "code": "FSUB"
+        },
+        {
+          "args": [
+            "r5",
+            13.010785908999052
+          ],
+          "code": "FMUL"
+        }
+      ]
+    },
+    "shape": [
+      4096,
+      4096
+    ],
+    "stride": 2
+  },
+  "sse": 87.40609315210094,
+  "energy": 1141.3786552066622,
+  "nmse": 0.07657940049376065,
+  "mse": 5.209809133535679e-06,
+  "centered_variance_nmse": 0.07657940050255674,
+  "max_abs_error": 0.18896484375,
+  "p99_abs_error": 0.00679779052734375,
+  "row_nmse_median": 0.07429571939116253,
+  "row_nmse_p95": 0.0764529094612597
+}

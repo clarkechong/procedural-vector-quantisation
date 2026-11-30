@@ -1,0 +1,50 @@
+{
+  "status": "frozen before attention scoring",
+  "matrices": [
+    {
+      "id": "llama2-l01-o-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "o_proj",
+      "split": "exploratory-external-original",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_fp32_sha256": "a998978daa6d6e71b3ea31ec746f4d881979032e06d9dc7711d41e0a0a9b3e02",
+      "source_dtype": "F16",
+      "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint"
+    },
+    {
+      "id": "llama2-l16-o-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "o_proj",
+      "split": "exploratory-external-original",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_fp32_sha256": "fe1c593f476a2a6a3c5b1dd985117d5ee25947aacb3f74490370b762cf685acf",
+      "source_dtype": "F16",
+      "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint"
+    },
+    {
+      "id": "llama2-l30-o-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "o_proj",
+      "split": "exploratory-external-original",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_fp32_sha256": "d19eead3e8aeb9b59fd3ea7dbe0541ceb5ac3fe531a1ad7407f4615d5a893d0b",
+      "source_dtype": "F16",
+      "prior_exposure": "E32 regional; unused complete projection; exposed checkpoint"
+    }
+  ],
+  "controls": "original only for Llama within onehour; Smol preserves two global/two withinrow controls",
+  "reason": "complete external projection evidence possible with local pinned weights; no extra downloads or tuning",
+  "budget_seconds": 3600
+}

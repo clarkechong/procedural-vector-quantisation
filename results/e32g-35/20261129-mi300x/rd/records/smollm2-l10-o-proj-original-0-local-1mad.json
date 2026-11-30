@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l10-o-proj",
+  "model": "smollm2",
+  "layer": 10,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "87c32b48dadcd080e29ae89ffd3832cec9d1de8efb88369774aebb0a0a373e90",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l10-o-proj-original-0-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "87c32b48dadcd080e29ae89ffd3832cec9d1de8efb88369774aebb0a0a373e90",
+  "payload_sha256": "00493b35eb6b27420b32ee9a41487c1c3c2fbaa15635381b295a461ad1fee431",
+  "decoded_sha256": "2bf9758265985b1abdffeb1f9c1c13fb6d91fd7ac420249b71ba06f236b25ed1",
+  "relative_rms": 0.2698223057454081,
+  "mean_error": -0.00016642304502864944,
+  "seconds": 1.926473437997629,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l10-o-proj-original-0-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 635.3754531829009,
+  "energy": 8727.196088140481,
+  "nmse": 0.07280407667776849,
+  "mse": 0.0019150735833300203,
+  "centered_variance_nmse": 0.0728043699267816,
+  "max_abs_error": 0.546875,
+  "p99_abs_error": 0.1199951171875,
+  "row_nmse_median": 0.0706412598739358,
+  "row_nmse_p95": 0.08782151180127401
+}

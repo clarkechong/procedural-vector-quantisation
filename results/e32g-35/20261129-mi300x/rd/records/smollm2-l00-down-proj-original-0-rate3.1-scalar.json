@@ -1,0 +1,79 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate3.1-scalar",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate3.1-scalar.bin",
+  "total_bytes": 338850,
+  "total_bpw": 3.06396484375,
+  "bytes_by_field": {
+    "header": 146,
+    "section0": 16,
+    "section1": 6912,
+    "section2": 331776
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 338850,
+    "bytes_by_field": {
+      "header": 146,
+      "dictionary": 16,
+      "scale": 6912,
+      "payload": 331776
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "cecc11b63b53bbe9abcc77cb437294859a11f5427ff34af861f6373577f38b75",
+  "decoded_sha256": "0db27cef6c8d31e29c622a41be35c09575abd798a136bd0a64cd212242dca145",
+  "relative_rms": 0.1916311897084368,
+  "mean_error": -7.158850196007536e-05,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate3.1-scalar.npz",
+  "metadata": {
+    "bits": 3,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 256,
+    "learned": true,
+    "shape": [
+      576,
+      1536
+    ],
+    "symmetric": false
+  },
+  "sse": 1203.1892169236792,
+  "energy": 32764.348703845135,
+  "nmse": 0.03672251286907089,
+  "mse": 0.0013599415158009611,
+  "centered_variance_nmse": 0.03672253085968892,
+  "max_abs_error": 1.2724609375,
+  "p99_abs_error": 0.10933914184570348,
+  "row_nmse_median": 0.034594370485928214,
+  "row_nmse_p95": 0.0412488562977881,
+  "allocation": {
+    "modes": {
+      "3": 3456
+    },
+    "assignment": "fixed-rate stream; no unnecessary mode mask",
+    "bytes": 338850
+  },
+  "cap": 3.1,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

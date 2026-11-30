@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l29-down-proj",
+  "model": "smollm2",
+  "layer": 29,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "0bcaaaf6269919d96454259a9be9f83c252f9c0ac67bee642b71f1ca3000b0c7",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l29-down-proj-original-0-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "0bcaaaf6269919d96454259a9be9f83c252f9c0ac67bee642b71f1ca3000b0c7",
+  "payload_sha256": "8597001b82b8dd0008105a325d859d4045140d86e3ae28017b0100421311f128",
+  "decoded_sha256": "4dfc21ea2a0c6d51358a283e739ae57d0566a13d8a0002ca9d711653fda661e7",
+  "relative_rms": 0.26427755875666925,
+  "mean_error": -3.72385343894166e-05,
+  "seconds": 5.129886421000265,
+  "row_artifact": "rd/rows/smollm2-l29-down-proj-original-0-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2049.089114082078,
+  "energy": 29338.65994062814,
+  "nmse": 0.06984262806238475,
+  "mse": 0.0023160458194106245,
+  "centered_variance_nmse": 0.06984263047500348,
+  "max_abs_error": 1.685546875,
+  "p99_abs_error": 0.12493896484375,
+  "row_nmse_median": 0.06843545753548562,
+  "row_nmse_p95": 0.07090790919688539,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

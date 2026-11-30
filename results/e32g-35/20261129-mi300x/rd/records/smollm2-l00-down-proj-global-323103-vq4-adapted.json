@@ -1,0 +1,85 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "vq4-adapted",
+  "stream": "streams/smollm2-l00-down-proj-global-323103-vq4-adapted.bin",
+  "total_bytes": 223311,
+  "total_bpw": 2.0192328559027777,
+  "bytes_by_field": {
+    "header": 79,
+    "section0": 2048,
+    "section1": 221184
+  },
+  "source_sha256": "d44bbafba4ff42708e8be92f2f3adfe1aafcf17d120b68cbfda346f2d219d477",
+  "payload_sha256": "a5c4ae6e018f8686af9f41a6c5e1698f2b28d2d90ca149208a405d39b0b5f4f0",
+  "decoded_sha256": "f520fe8bafcefe6d852bcb576c5d2b98a426b27894281d2f72cf95741650e62e",
+  "relative_rms": 0.32798807398443575,
+  "mean_error": 5.682423503577744e-05,
+  "seconds": 0.04932504200041876,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-global-323103-vq4-adapted.npz",
+  "metadata": {
+    "codec": "vq",
+    "d": 4,
+    "k": 256,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 3524.663364839561,
+  "energy": 32764.34870384513,
+  "nmse": 0.1075761766760197,
+  "mse": 0.003983858874104322,
+  "centered_variance_nmse": 0.1075762293783473,
+  "max_abs_error": 1.99560546875,
+  "p99_abs_error": 0.1868896484375,
+  "row_nmse_median": 0.10691945532723741,
+  "row_nmse_p95": 0.1154727755460112,
+  "training": {
+    "d": 4,
+    "k": 256,
+    "seed": 323400,
+    "iterations": 15,
+    "initializations": 2,
+    "training_vectors": 32768,
+    "trials": [
+      {
+        "init": 0,
+        "training_sse": 492.80529059470894,
+        "dead_centroids": 0
+      },
+      {
+        "init": 1,
+        "training_sse": 493.51523307256224,
+        "dead_centroids": 0
+      }
+    ]
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 223311,
+    "bytes_by_field": {
+      "header": 79,
+      "dictionary": 2048,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

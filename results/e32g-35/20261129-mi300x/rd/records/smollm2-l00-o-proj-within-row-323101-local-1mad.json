@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "within-row",
+  "seed": 323101,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l00-o-proj-within-row-323101-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "ba67fc7d1909874854177e75cf245d7fcb6a87fb3cdf7b368f1c58d813eca1ff",
+  "payload_sha256": "c2581e5e38434f7a0f1c4ad5539803dce3e255914e7632db032a564aaca19110",
+  "decoded_sha256": "474e33cee6209bdaa11286414bdfa911d37a946c8bed65a7059889de64488eda",
+  "relative_rms": 0.2876531164672002,
+  "mean_error": 9.594512322211005e-06,
+  "seconds": 1.937390441999014,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-within-row-323101-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 108.14005723022615,
+  "energy": 1306.9182661079062,
+  "nmse": 0.08274431541329266,
+  "mse": 0.0003259429772805331,
+  "centered_variance_nmse": 0.08274431694928777,
+  "max_abs_error": 0.6884765625,
+  "p99_abs_error": 0.05029296875,
+  "row_nmse_median": 0.07613359481449017,
+  "row_nmse_p95": 0.09737688058781445
+}

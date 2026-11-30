@@ -1,0 +1,19 @@
+{
+  "status": "INCONCLUSIVE",
+  "raw_counter": "TCC_EA0_RDREQ_DRAM",
+  "interpretation": "relative raw request counts are reported; absolute HBM bytes were not independently calibrated",
+  "nominal_32_64_conversion": "normalized.json retains arithmetic bounds implied by the installed textual32/64byte description, not validated physical HBM bounds",
+  "reason": "installed FETCH_SIZE formula also includes128*TCC_BUBBLE; measured SDKfetch/request ratio is near128, so do not equate either metric with an independently measured full-HBM-byte ledger",
+  "valid_uses": [
+    "compare raw request counts under the same capture scope",
+    "report SDK FETCH_SIZE units using its exact installed formula",
+    "keep profiled replay traffic separate from unprofiled timing"
+  ],
+  "sources": [
+    "hardware/profiler/counter-definitions.log",
+    "hardware/profiler/normalized.json",
+    "https://rocmdocs.amd.com/en/develop/reference/gpu-arch/mi300-mi200-performance-counters.html"
+  ],
+  "profiled_extraction": "canonical three-byte window, ALIGNED=False",
+  "unmeasured_extraction": "aligned-word dynamic counters; primary fastest timing table uses words"
+}

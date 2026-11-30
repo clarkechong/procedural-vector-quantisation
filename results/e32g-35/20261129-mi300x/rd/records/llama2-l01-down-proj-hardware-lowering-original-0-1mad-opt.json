@@ -1,0 +1,92 @@
+{
+  "id": "llama2-l01-down-proj-hardware-lowering",
+  "source": "original",
+  "seed": 0,
+  "method": "1mad-opt",
+  "stream": "streams/llama2-l01-down-proj-hardware-lowering-original-0-1mad-opt.bin",
+  "total_bytes": 11624802,
+  "total_bpw": 2.062562809434048,
+  "bytes_by_field": {
+    "header": 354,
+    "section0": 352256,
+    "section1": 11272192
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 11624802,
+    "bytes_by_field": {
+      "header": 354,
+      "scale": 352256,
+      "payload": 11272192
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "b6195a7c268f7c9e2a45ec3ec590bddd83a65040e55dbc57222ea59f07a4ddfd",
+  "payload_sha256": "813742196d6ec7768ad945b855b287859501d97f6fe2df1efb9e0bd1433ea808",
+  "decoded_sha256": "152b64a46fdb1ae0246c65f8cedf04f84c3194fef9f7e9f29386dd97b57238c9",
+  "relative_rms": 0.26310742013499117,
+  "mean_error": -2.267006245114486e-06,
+  "seconds": null,
+  "individual_encoder_timing": "NOT MEASURED; enclosing phase wall retained",
+  "row_artifact": "rd/rows/llama2-l01-down-proj-hardware-lowering-original-0-1mad-opt.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": {
+      "label": "qtip-1mad-verified-fast",
+      "ops": [
+        {
+          "args": [
+            "s",
+            34038481,
+            76625530
+          ],
+          "code": "MAD"
+        },
+        {
+          "args": [
+            "r0"
+          ],
+          "code": "BYTESUM"
+        },
+        {
+          "args": [
+            "r1"
+          ],
+          "code": "UTOF"
+        },
+        {
+          "args": [
+            "r2",
+            510.0
+          ],
+          "code": "FSUB"
+        },
+        {
+          "args": [
+            "r3",
+            0.0067658754996955395
+          ],
+          "code": "FMUL"
+        }
+      ]
+    },
+    "shape": [
+      4096,
+      11008
+    ],
+    "stride": 2
+  },
+  "sse": 945.2756869603687,
+  "energy": 13655.01857771644,
+  "nmse": 0.06922551453009076,
+  "mse": 2.096477080412507e-05,
+  "centered_variance_nmse": 0.06922551489224467,
+  "max_abs_error": 1.217041015625,
+  "p99_abs_error": 0.011676788330078125,
+  "row_nmse_median": 0.06822139861864795,
+  "row_nmse_p95": 0.06875486783392976,
+  "lowering": "verified-fast",
+  "encoding": "same archived E32 circular bits andFP16scales; no path refit",
+  "changed_fp16_weights": 1225,
+  "max_abs_weight_change": 6.103515625e-05
+}

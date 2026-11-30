@@ -1,0 +1,505 @@
+COMMAND ['/opt/rocm/bin/rocprofv3-avail', 'list', '--help']
+usage: rocprofv3-avail [options] list [-h] [--pmc [BOOL]] [--spm [BOOL]]
+                                      [--agent [BOOL]] [--pc-sampling [BOOL]]
+                                      [--spm-config [BOOL]]
+
+options:
+  -h, --help            show this help message and exit
+  --pmc [BOOL]          List counters
+  --spm [BOOL]          List counters supporting SPM
+  --agent [BOOL]        List basic info of agents
+  --pc-sampling [BOOL]  List agents supporting pc-sampling
+  --spm-config [BOOL]   List agents with SPM configuration support
+
+COMMAND ['/opt/rocm/bin/rocprofv3-avail', 'list', 'agents']
+
+COMMAND ['amd-smi', 'partition', '--json']
+{
+    "current_partition": [
+        {
+            "gpu_id": 0,
+            "memory": "NPS1",
+            "accelerator_type": "N/A",
+            "accelerator_profile_index": "N/A",
+            "partition_id": "0"
+        }
+    ],
+    "memory_partition": [
+        {
+            "gpu_id": 0,
+            "memory_partition_caps": "N/A",
+            "current_memory_partition": "NPS1"
+        }
+    ],
+    "partition_profiles": [
+        {
+            "gpu_id": 0,
+            "profile_index": "N/A",
+            "memory_partition_caps": "N/A",
+            "accelerator_type": "N/A",
+            "partition_id": "0",
+            "num_partitions": "N/A",
+            "num_resources": "N/A",
+            "resource_index": "N/A",
+            "resource_type": "N/A",
+            "resource_instances": "N/A",
+            "resources_shared": "N/A"
+        }
+    ],
+    "partition_resources": [
+        {
+            "resource_index": "N/A",
+            "resource_type": "N/A",
+            "resource_instances": "N/A",
+            "resources_shared": "N/A"
+        }
+    ]
+}
+
+COMMAND ['amd-smi', 'metric', '--json']
+{
+    "gpu_data": [
+        {
+            "gpu": 0,
+            "usage": {
+                "gfx_activity": {
+                    "value": 98,
+                    "unit": "%"
+                },
+                "umc_activity": {
+                    "value": 36,
+                    "unit": "%"
+                },
+                "mm_activity": "N/A",
+                "vcn_activity": [
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    }
+                ],
+                "jpeg_activity": [
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    },
+                    {
+                        "value": 0,
+                        "unit": "%"
+                    }
+                ],
+                "gfx_busy_inst": "N/A",
+                "jpeg_busy": "N/A",
+                "vcn_busy": "N/A"
+            },
+            "power": {
+                "socket_power": {
+                    "value": 747,
+                    "unit": "W"
+                },
+                "gfx_voltage": "N/A",
+                "soc_voltage": "N/A",
+                "mem_voltage": "N/A",
+                "throttle_status": "UNTHROTTLED",
+                "power_management": "ENABLED",
+                "ubb_power": "N/A"
+            },
+            "clock": {
+                "gfx_0": {
+                    "clk": {
+                        "value": 1228,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_1": {
+                    "clk": {
+                        "value": 1197,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_2": {
+                    "clk": {
+                        "value": 1225,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_3": {
+                    "clk": {
+                        "value": 1194,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_4": {
+                    "clk": {
+                        "value": 1223,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_5": {
+                    "clk": {
+                        "value": 1192,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_6": {
+                    "clk": {
+                        "value": 1227,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "gfx_7": {
+                    "clk": {
+                        "value": 1195,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 500,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 2100,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "DISABLED",
+                    "deep_sleep": "DISABLED"
+                },
+                "mem_0": {
+                    "clk": {
+                        "value": 1170,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 900,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1300,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "DISABLED"
+                },
+                "vclk_0": {
+                    "clk": {
+                        "value": 39,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 914,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1333,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "vclk_1": {
+                    "clk": {
+                        "value": 39,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 914,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1333,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "vclk_2": {
+                    "clk": {
+                        "value": 39,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 914,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1333,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "vclk_3": {
+                    "clk": {
+                        "value": 39,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 914,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1333,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "dclk_0": {
+                    "clk": {
+                        "value": 32,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 711,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1143,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "dclk_1": {
+                    "clk": {
+                        "value": 32,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 711,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1143,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "dclk_2": {
+                    "clk": {
+                        "value": 32,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 711,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                        "value": 1143,
+                        "unit": "MHz"
+                    },
+                    "clk_locked": "N/A",
+                    "deep_sleep": "ENABLED"
+                },
+                "dclk_3": {
+                    "clk": {
+                        "value": 32,
+                        "unit": "MHz"
+                    },
+                    "min_clk": {
+                        "value": 711,
+                        "unit": "MHz"
+                    },
+                    "max_clk": {
+                     

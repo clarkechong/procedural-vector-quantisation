@@ -1,0 +1,32 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 525, in <module>
+    if __name__=="__main__":main()
+                            ~~~~^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 522, in main
+    (fixture if args.fixture else run)(args.out,**({} if args.fixture else dict(quick=args.quick)))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 371, in run
+    fixture(out)
+    ~~~~~~~^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 301, in fixture
+    save_kernel(kernel,out/"hardware"/(name+"-allstate"))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 236, in save_kernel
+    dump(dest.with_suffix(".json"), info)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/structure/study.py", line 50, in dump
+    temporary.write_text(json.dumps(value, indent=2, default=default, allow_nan=False)+"\n")
+                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/root/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/root/work/procedural-vector-quantisation/experiments/structure/study.py", line 46, in default
+    raise TypeError(type(obj))
+TypeError: <class 'triton.backends.compiler.GPUTarget'>

@@ -1,0 +1,89 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate1.1-scalar",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate1.1-scalar.bin",
+  "total_bytes": 121649,
+  "total_bpw": 1.0999801070601851,
+  "bytes_by_field": {
+    "header": 209,
+    "section0": 6912,
+    "section1": 3456,
+    "section2": 111072
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 121649,
+    "bytes_by_field": {
+      "header": 209,
+      "scales": 6912,
+      "modes": 3456,
+      "payload": 111072
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "457eec694fa642a4f3483b8c58790fd5883b5f8c2ed1684af356e2e1a924236d",
+  "decoded_sha256": "e8432f8e4951c192cceac230c913d1b99261eb9909fe857e39b861bb1a403081",
+  "relative_rms": 0.6106627125347954,
+  "mean_error": 5.67742052817424e-05,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate1.1-scalar.npz",
+  "metadata": {
+    "codec": "mixed-tiles",
+    "kind": "scalar",
+    "levels": {
+      "1": [
+        -0.78857421875,
+        0.794921875
+      ],
+      "2": [
+        -1.5302734375,
+        -0.447265625,
+        0.45654296875,
+        1.533203125
+      ]
+    },
+    "map": null,
+    "shape": [
+      576,
+      1536
+    ]
+  },
+  "sse": 12218.118822794546,
+  "energy": 32764.348703845135,
+  "nmse": 0.3729089484803542,
+  "mse": 0.013809903545006132,
+  "centered_variance_nmse": 0.37290913117107793,
+  "max_abs_error": 2.596435546875,
+  "p99_abs_error": 0.37385864257812784,
+  "row_nmse_median": 0.37226900544648434,
+  "row_nmse_p95": 0.39269414843478273,
+  "allocation": {
+    "modes": {
+      "1": 3441,
+      "2": 15
+    },
+    "assignment": "exact within this adjacent-mode pair; minimum over feasible adjacent pairs",
+    "bytes": 121649
+  },
+  "cap": 1.1,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

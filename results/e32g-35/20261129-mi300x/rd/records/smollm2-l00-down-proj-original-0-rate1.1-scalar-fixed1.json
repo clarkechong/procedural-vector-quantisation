@@ -1,0 +1,72 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "rate1.1-scalar-fixed1",
+  "stream": "streams/smollm2-l00-down-proj-original-0-rate1.1-scalar-fixed1.bin",
+  "total_bytes": 117653,
+  "total_bpw": 1.0638472945601851,
+  "bytes_by_field": {
+    "header": 145,
+    "section0": 4,
+    "section1": 6912,
+    "section2": 110592
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 117653,
+    "bytes_by_field": {
+      "header": 145,
+      "dictionary": 4,
+      "scale": 6912,
+      "payload": 110592
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "722e6c6a6c97d47b0842c5acdef1665bad33fd8ed98e52ba44e947e785328853",
+  "decoded_sha256": "b1f831e6a98e424e45336e8e7f220e1e0ce2576bbebf91d2581b3b423993753f",
+  "relative_rms": 0.6149534617674541,
+  "mean_error": 4.700069922315543e-05,
+  "seconds": null,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-rate1.1-scalar-fixed1.npz",
+  "metadata": {
+    "bits": 1,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 256,
+    "learned": true,
+    "shape": [
+      576,
+      1536
+    ],
+    "symmetric": false
+  },
+  "sse": 12390.420361771678,
+  "energy": 32764.348703845135,
+  "nmse": 0.3781677601397757,
+  "mse": 0.01400465264414659,
+  "centered_variance_nmse": 0.3781679454068283,
+  "max_abs_error": 2.596435546875,
+  "p99_abs_error": 0.3768310546875,
+  "row_nmse_median": 0.3724069635369628,
+  "row_nmse_p95": 0.3944963393986311,
+  "cap": 1.1,
+  "individual_encoder_timing": "NOT MEASURED individually; enclosing phase wall retained"
+}

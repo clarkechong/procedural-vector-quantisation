@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323102,
+  "method": "dct16-1mad",
+  "stream": "streams/smollm2-l00-o-proj-global-323102-dct16-1mad.bin",
+  "total_bytes": 85647,
+  "total_bpw": 2.0651765046296298,
+  "bytes_by_field": {
+    "header": 111,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85647,
+    "bytes_by_field": {
+      "header": 111,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "3482fb9023445fd014841740e9228b5782e1e0fa829cfacc0471d7cc55cce898",
+  "payload_sha256": "dad01ec4811d39d6152f6a65790f20b6b9e3d13c533d1fed8bc466202cd9549a",
+  "decoded_sha256": "94dab4a8b34ba4f8a46f30f5021d4545a3fbd1ad416031d94f344eaa508aa0b0",
+  "relative_rms": 0.2638624903267764,
+  "mean_error": -4.813538208666468e-05,
+  "seconds": 1.9240200130006997,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-global-323102-dct16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "dct16",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 90.9921112459019,
+  "energy": 1306.9182661079062,
+  "nmse": 0.06962341380144815,
+  "mse": 0.0002742576655511607,
+  "centered_variance_nmse": 0.069623415093878,
+  "max_abs_error": 0.3876953125,
+  "p99_abs_error": 0.04302978515625,
+  "row_nmse_median": 0.07043602512646738,
+  "row_nmse_p95": 0.08854320702322308
+}

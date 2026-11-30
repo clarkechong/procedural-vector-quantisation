@@ -1,0 +1,23 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+HARDWARE 4096 4096 1 warm complete
+HARDWARE 4096 4096 4 warm complete
+HARDWARE 4096 4096 16 warm complete
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 534, in <module>
+    (fixture if args.fixture else run)(args.out,**({} if args.fixture else dict(quick=args.quick)))
+                        ^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 531, in main
+    p.add_argument("--quick",action="store_true")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 493, in run
+    graph_fn,dispatches=graphs[name]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/global_rate/hardware.py", line 257, in event_block
+    for _ in range(repeats):
+    ^^^^^^^^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/torch/cuda/streams.py", line 231, in synchronize
+    super().synchronize()
+    ~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt

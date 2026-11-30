@@ -1,0 +1,992 @@
+{
+  "context": {
+    "id": "smollm2-l05-o-proj",
+    "model": "smollm2",
+    "layer": 5,
+    "projection": "o_proj",
+    "split": "locked-full-projection-confirmation",
+    "shape": [
+      576,
+      576
+    ],
+    "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+    "source_dtype": "BF16",
+    "cap_bytes": {
+      "0.6": 24883,
+      "1.1": 45619,
+      "2.1": 87091,
+      "3.1": 128563
+    },
+    "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+    "source": "within-row",
+    "seed": 323101
+  },
+  "rows": [
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "local-1mad",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-local-1mad.bin",
+      "total_bytes": 85648,
+      "total_bpw": 2.0652006172839505,
+      "bytes_by_field": {
+        "header": 112,
+        "section0": 2592,
+        "section1": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85648,
+        "bytes_by_field": {
+          "header": 112,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "bf5c74a41dd20540c67b606dc0d5882fe715fd3ef6cf5834334672b05f12341e",
+      "decoded_sha256": "28601d3fd42c6b69c55d5cdd37f3559646e09a879021bea6b8d2c3c8992443ca",
+      "relative_rms": 0.26681500992584734,
+      "mean_error": 9.496163258158903e-05,
+      "seconds": 1.927954815000703,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-local-1mad.npz",
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "1mad",
+        "shape": [
+          576,
+          576
+        ],
+        "stride": 2
+      },
+      "sse": 563.2421833581977,
+      "energy": 7911.788301658847,
+      "nmse": 0.07119024952173,
+      "mse": 0.001697658008289321,
+      "centered_variance_nmse": 0.07119024991307012,
+      "max_abs_error": 0.8935546875,
+      "p99_abs_error": 0.11041259765625,
+      "row_nmse_median": 0.07037673292248242,
+      "row_nmse_p95": 0.08051489074950618
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "local-3inst-raw",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-local-3inst-raw.bin",
+      "total_bytes": 85653,
+      "total_bpw": 2.0653211805555554,
+      "bytes_by_field": {
+        "header": 117,
+        "section0": 2592,
+        "section1": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85653,
+        "bytes_by_field": {
+          "header": 117,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "de1d6ddb966e288df8a96f6dde5a6c0cb684f5090b50c67b3ab9036b03021d76",
+      "decoded_sha256": "ad79bb5738e425e1ca494b24cc979da6fbd44dacde132998e9db8ed6046a62d1",
+      "relative_rms": 0.2654854980668649,
+      "mean_error": -4.6303548981400744e-05,
+      "seconds": 1.911980033000873,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-local-3inst-raw.npz",
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-raw",
+        "shape": [
+          576,
+          576
+        ],
+        "stride": 2
+      },
+      "sse": 557.6430120594669,
+      "energy": 7911.788301658847,
+      "nmse": 0.07048254968381132,
+      "mse": 0.0016807816480380342,
+      "centered_variance_nmse": 0.07048255007126113,
+      "max_abs_error": 0.947265625,
+      "p99_abs_error": 0.10944366455078125,
+      "row_nmse_median": 0.06965524412561282,
+      "row_nmse_p95": 0.07759549929641693
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "local-3inst-normalized",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-local-3inst-normalized.bin",
+      "total_bytes": 85660,
+      "total_bpw": 2.0654899691358026,
+      "bytes_by_field": {
+        "header": 124,
+        "section0": 2592,
+        "section1": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85660,
+        "bytes_by_field": {
+          "header": 124,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "fc325117a69e116f5583daadabe2d5ff2a61214711953cc4b15924869a211f66",
+      "decoded_sha256": "6dd95efa3f22c32ea7f488b47793d0e497692916519d91f55b1cfd806290768d",
+      "relative_rms": 0.2652054102766598,
+      "mean_error": 1.6299801958621734e-05,
+      "seconds": 1.9381894649995957,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-local-3inst-normalized.npz",
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-normalized",
+        "shape": [
+          576,
+          576
+        ],
+        "stride": 2
+      },
+      "sse": 556.467003499773,
+      "energy": 7911.788301658847,
+      "nmse": 0.07033390964001145,
+      "mse": 0.0016772370620532317,
+      "centered_variance_nmse": 0.07033391002664417,
+      "max_abs_error": 0.8984375,
+      "p99_abs_error": 0.10938262939453125,
+      "row_nmse_median": 0.06938721992363449,
+      "row_nmse_p95": 0.07738101487851214
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "local-e28b",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-local-e28b.bin",
+      "total_bytes": 85973,
+      "total_bpw": 2.0730372299382718,
+      "bytes_by_field": {
+        "header": 437,
+        "section0": 2592,
+        "section1": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85973,
+        "bytes_by_field": {
+          "header": 437,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "7bb7315ebf20a54cfb14a520992fb749626d8f0cb13feaffb13265eebff46887",
+      "decoded_sha256": "3a37d8dfde86def5139b8d5e3cf32da6c8a6ab4c096535adf768ee9acbb597fc",
+      "relative_rms": 0.26405091804401487,
+      "mean_error": -5.32418344330016e-05,
+      "seconds": 1.9323768240064965,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-local-e28b.npz",
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "float-fields",
+          "ops": [
+            {
+              "args": [
+                "s",
+                2741443579,
+                324001885
+              ],
+              "code": "MAD"
+            },
+            {
+              "args": [
+                "r0",
+                2414579700
+              ],
+              "code": "AND"
+            },
+            {
+              "args": [
+                "r1",
+                719203459
+              ],
+              "code": "XOR"
+            },
+            {
+              "args": [
+                "r2"
+              ],
+              "code": "BITCAST_F16X2"
+            },
+            {
+              "args": [
+                "r3"
+              ],
+              "code": "HADD"
+            },
+            {
+              "args": [
+                "r4",
+                0.00016660615801811218
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r5",
+                13.010785908999052
+              ],
+              "code": "FMUL"
+            }
+          ]
+        },
+        "shape": [
+          576,
+          576
+        ],
+        "stride": 2
+      },
+      "sse": 551.6327242553602,
+      "energy": 7911.788301658847,
+      "nmse": 0.06972288731988704,
+      "mse": 0.0016626661490142755,
+      "centered_variance_nmse": 0.06972288770316092,
+      "max_abs_error": 0.8642578125,
+      "p99_abs_error": 0.1092829704284668,
+      "row_nmse_median": 0.06885910708996149,
+      "row_nmse_p95": 0.07760377766900181
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-gaussian",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-gaussian.bin",
+      "total_bytes": 85688,
+      "total_bpw": 2.06616512345679,
+      "bytes_by_field": {
+        "header": 144,
+        "section0": 8,
+        "section1": 2592,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85688,
+        "bytes_by_field": {
+          "header": 144,
+          "dictionary": 8,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "b258744f00a7f8a6f9be8586855542559f64775855bec4d4988a4e1e830c5a50",
+      "decoded_sha256": "f5000878e65900169d26f0ba939fb83c7389ba0370a320357d7676c593fcff72",
+      "relative_rms": 0.36948313253212084,
+      "mean_error": 8.256720227030729e-05,
+      "seconds": 0.17919892400095705,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-gaussian.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 256,
+        "learned": false,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": false
+      },
+      "sse": 1080.0998161174539,
+      "energy": 7911.788301658847,
+      "nmse": 0.13651778522574876,
+      "mse": 0.0032555091872753118,
+      "centered_variance_nmse": 0.136517785976201,
+      "max_abs_error": 1.6337890625,
+      "p99_abs_error": 0.18212890625,
+      "row_nmse_median": 0.13305464328713923,
+      "row_nmse_p95": 0.16274080910643468,
+      "scale_audit": {
+        "scale_endpoint_fraction": 0.0,
+        "fraction_outside_old_range": 0.036265432098765434
+      }
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-fitted",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-fitted.bin",
+      "total_bytes": 85687,
+      "total_bpw": 2.066141010802469,
+      "bytes_by_field": {
+        "header": 143,
+        "section0": 8,
+        "section1": 2592,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85687,
+        "bytes_by_field": {
+          "header": 143,
+          "dictionary": 8,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "ec2469db7dc31df0157b374a9835480ea72372931a74997ce7d1de99c3bdb066",
+      "decoded_sha256": "13163ad44a62aeae9f36836fc5bf53b08d38ffbac162918d44928c83766712c7",
+      "relative_rms": 0.3675362910777491,
+      "mean_error": 7.557754586315117e-05,
+      "seconds": 0.29802844199730316,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-fitted.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 256,
+        "learned": true,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": false
+      },
+      "sse": 1068.7475078194993,
+      "energy": 7911.788301658847,
+      "nmse": 0.1350829252591879,
+      "mse": 0.0032212924015585795,
+      "centered_variance_nmse": 0.13508292600175262,
+      "max_abs_error": 1.606689453125,
+      "p99_abs_error": 0.1785888671875,
+      "row_nmse_median": 0.13176268469488867,
+      "row_nmse_p95": 0.1592661024653601,
+      "scale_audit": {
+        "scale_endpoint_fraction": 0.0,
+        "fraction_outside_old_range": 0.016203703703703703
+      }
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-zero-inclusive",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-zero-inclusive.bin",
+      "total_bytes": 85687,
+      "total_bpw": 2.066141010802469,
+      "bytes_by_field": {
+        "header": 143,
+        "section0": 8,
+        "section1": 2592,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85687,
+        "bytes_by_field": {
+          "header": 143,
+          "dictionary": 8,
+          "scale": 2592,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "73246a56bf840f608100efd9980b031683e5cf2f40fd596f9a9e46a18c6b8637",
+      "decoded_sha256": "38bf0fcc764ead9673fd7cf682e706a6acb394b43156a3f5e4253625b381ca09",
+      "relative_rms": 0.46308277575372153,
+      "mean_error": 2.2103441164357787e-05,
+      "seconds": 0.16430586999922525,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-zero-inclusive.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 256,
+        "learned": false,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": true
+      },
+      "sse": 1696.6486419746957,
+      "energy": 7911.788301658847,
+      "nmse": 0.21444565719977154,
+      "mse": 0.005113837776013623,
+      "centered_variance_nmse": 0.21444565837860133,
+      "max_abs_error": 1.738525390625,
+      "p99_abs_error": 0.23046875,
+      "row_nmse_median": 0.2112169488992302,
+      "row_nmse_p95": 0.2548024811248005,
+      "scale_audit": {
+        "scale_endpoint_fraction": 0.0,
+        "fraction_outside_old_range": 0.13425925925925927
+      }
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-group64",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-group64.bin",
+      "total_bytes": 93463,
+      "total_bpw": 2.253641010802469,
+      "bytes_by_field": {
+        "header": 143,
+        "section0": 8,
+        "section1": 10368,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 93463,
+        "bytes_by_field": {
+          "header": 143,
+          "dictionary": 8,
+          "scale": 10368,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "ea91788974b4af2b0410c1f967dfbe1cb1e1421e738fedb0d69f86cf153d15ff",
+      "decoded_sha256": "ceff4a3b3e519ce776302fb5d78bb56f6132e0c0ce76f834a555495df3672f3d",
+      "relative_rms": 0.357284140934904,
+      "mean_error": 1.237376475582556e-05,
+      "seconds": 0.03758797499904176,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-group64.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 64,
+        "learned": true,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": false
+      },
+      "sse": 1009.9552629531239,
+      "energy": 7911.788301658847,
+      "nmse": 0.12765195736359236,
+      "mse": 0.0030440877669063583,
+      "centered_variance_nmse": 0.12765195806530827,
+      "max_abs_error": 1.4091796875,
+      "p99_abs_error": 0.1722412109375,
+      "row_nmse_median": 0.12508858576185536,
+      "row_nmse_p95": 0.1478571695597543,
+      "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator"
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-group512",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-group512.bin",
+      "total_bytes": 84391,
+      "total_bpw": 2.034891010802469,
+      "bytes_by_field": {
+        "header": 143,
+        "section0": 8,
+        "section1": 1296,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 84391,
+        "bytes_by_field": {
+          "header": 143,
+          "dictionary": 8,
+          "scale": 1296,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "5659e249ca061646512a7aedf0ef8f465515cc67cec995e910b97903e51a73b2",
+      "decoded_sha256": "b90cd0c6e62a5a9be96bb8d20577dd539a12309cb3f337bd62bfe0d6807f3fae",
+      "relative_rms": 0.3708785507827615,
+      "mean_error": 8.316297277063167e-05,
+      "seconds": 0.03553597300196998,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-group512.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 512,
+        "learned": true,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": false
+      },
+      "sse": 1088.2735969986338,
+      "energy": 7911.788301658847,
+      "nmse": 0.13755089943072138,
+      "mse": 0.0032801456313857357,
+      "centered_variance_nmse": 0.1375509001868528,
+      "max_abs_error": 1.6875,
+      "p99_abs_error": 0.182525634765625,
+      "row_nmse_median": 0.13398683896366725,
+      "row_nmse_p95": 0.17442949453233203,
+      "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator"
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "scalar-group1024",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-scalar-group1024.bin",
+      "total_bytes": 83743,
+      "total_bpw": 2.019266010802469,
+      "bytes_by_field": {
+        "header": 143,
+        "section0": 8,
+        "section1": 648,
+        "section2": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 83743,
+        "bytes_by_field": {
+          "header": 143,
+          "dictionary": 8,
+          "scale": 648,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "bc3bcdd07e89a2bdef3c2cc0b153a0b341c27a3a07ed8b4d3dffae722380d89b",
+      "decoded_sha256": "bca1fc7da319c875043f5e39de8cce7da8b84fa71604dbae90feef4cff321984",
+      "relative_rms": 0.37398073267491033,
+      "mean_error": 5.187522536985336e-05,
+      "seconds": 0.035776812001131475,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-scalar-group1024.npz",
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 1024,
+        "learned": true,
+        "shape": [
+          576,
+          576
+        ],
+        "symmetric": false
+      },
+      "sse": 1106.5552790499823,
+      "energy": 7911.788301658847,
+      "nmse": 0.13986158841206273,
+      "mse": 0.003335248116349532,
+      "centered_variance_nmse": 0.13986158918089622,
+      "max_abs_error": 1.755126953125,
+      "p99_abs_error": 0.1846923828125,
+      "row_nmse_median": 0.13560405397538242,
+      "row_nmse_p95": 0.18219714237065396,
+      "scale_policy": "six deterministic least-squares alternations from RMS; same E32 group-scale comparator"
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "locked-full-projection-confirmation",
+      "shape": [
+        576,
+        576
+      ],
+      "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+      "source_dtype": "BF16",
+      "cap_bytes": {
+        "0.6": 24883,
+        "1.1": 45619,
+        "2.1": 87091,
+        "3.1": 128563
+      },
+      "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+      "source": "within-row",
+      "seed": 323101,
+      "method": "vq4-adapted",
+      "stream": "streams/smollm2-l05-o-proj-within-row-323101-vq4-adapted.bin",
+      "total_bytes": 85069,
+      "total_bpw": 2.051239390432099,
+      "bytes_by_field": {
+        "header": 77,
+        "section0": 2048,
+        "section1": 82944
+      },
+      "recursive_byte_ledger": {
+        "total_bytes": 85069,
+        "bytes_by_field": {
+          "header": 77,
+          "dictionary": 2048,
+          "payload": 82944
+        },
+        "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+      },
+      "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+      "payload_sha256": "5880df5648f9f997e14e49aeed1523d52b8d186713ff2272edd833a02893413d",
+      "decoded_sha256": "4361d20806a3763e05b2f899c9500337d41de858af50016cf19202ac046856d1",
+      "relative_rms": 0.32846828771178077,
+      "mean_error": 0.0001391143649768456,
+      "seconds": 0.03290372600167757,
+      "individual_encoder_timing": "MEASURED",
+      "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-vq4-adapted.npz",
+      "metadata": {
+        "codec": "vq",
+        "d": 4,
+        "k": 256,
+        "shape": [
+          576,
+          576
+        ]
+      },
+      "sse": 853.6140432138316,
+      "energy": 7911.788301658847,
+      "nmse": 0.10789141603230919,
+      "mse": 0.0025728625434444674,
+      "centered_variance_nmse": 0.10789141662539938,
+      "max_abs_error": 1.027587890625,
+      "p99_abs_error": 0.145751953125,
+      "row_nmse_median": 0.10569352427523582,
+      "row_nmse_p95": 0.1310698826316526,
+      "training": {
+        "d": 4,
+        "k": 256,
+        "seed": 323400,
+        "iterations": 15,
+        "initializations": 2,
+        "training_vectors": 32768,
+        "trials": [
+          {
+            "init": 0,
+            "training_sse": 318.26899005980755,
+            "dead_centroids": 0
+          },
+          {
+            "init": 1,
+            "training_sse": 318.5199390372578,
+            "dead_centroids": 0
+          }
+        ]
+      }
+    }
+  ],
+  "best": {
+    "id": "smollm2-l05-o-proj",
+    "model": "smollm2",
+    "layer": 5,
+    "projection": "o_proj",
+    "split": "locked-full-projection-confirmation",
+    "shape": [
+      576,
+      576
+    ],
+    "source_fp32_sha256": "294ca80f2b1557be2cbc358e0e2c6927a7a6b00c3df6e041a0de9ad97282519c",
+    "source_dtype": "BF16",
+    "cap_bytes": {
+      "0.6": 24883,
+      "1.1": 45619,
+      "2.1": 87091,
+      "3.1": 128563
+    },
+    "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+    "source": "within-row",
+    "seed": 323101,
+    "method": "local-e28b",
+    "stream": "streams/smollm2-l05-o-proj-within-row-323101-local-e28b.bin",
+    "total_bytes": 85973,
+    "total_bpw": 2.0730372299382718,
+    "bytes_by_field": {
+      "header": 437,
+      "section0": 2592,
+      "section1": 82944
+    },
+    "recursive_byte_ledger": {
+      "total_bytes": 85973,
+      "bytes_by_field": {
+        "header": 437,
+        "scale": 2592,
+        "payload": 82944
+      },
+      "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+    },
+    "source_sha256": "f6cf9fd0b7d581f417a8e35422e5c8120b55e53501d71f49a6155b2b15c62735",
+    "payload_sha256": "7bb7315ebf20a54cfb14a520992fb749626d8f0cb13feaffb13265eebff46887",
+    "decoded_sha256": "3a37d8dfde86def5139b8d5e3cf32da6c8a6ab4c096535adf768ee9acbb597fc",
+    "relative_rms": 0.26405091804401487,
+    "mean_error": -5.32418344330016e-05,
+    "seconds": 1.9323768240064965,
+    "individual_encoder_timing": "MEASURED",
+    "row_artifact": "rd/rows/smollm2-l05-o-proj-within-row-323101-local-e28b.npz",
+    "metadata": {
+      "codec": "trellis",
+      "geometry": "native",
+      "map": {
+        "label": "float-fields",
+        "ops": [
+          {
+            "args": [
+              "s",
+              2741443579,
+              324001885
+            ],
+            "code": "MAD"
+          },
+          {
+            "args": [
+              "r0",
+              2414579700
+            ],
+            "code": "AND"
+          },
+          {
+            "args": [
+              "r1",
+              719203459
+            ],
+            "code": "XOR"
+          },
+          {
+            "args": [
+              "r2"
+            ],
+            "code": "BITCAST_F16X2"
+          },
+          {
+            "args": [
+              "r3"
+            ],
+            "code": "HADD"
+          },
+          {
+            "args": [
+              "r4",
+              0.00016660615801811218
+            ],
+            "code": "FSUB"
+          },
+          {
+            "args": [
+              "r5",
+              13.010785908999052
+            ],
+            "code": "FMUL"
+          }
+        ]
+      },
+      "shape": [
+        576,
+        576
+      ],
+      "stride": 2
+    },
+    "sse": 551.6327242553602,
+    "energy": 7911.788301658847,
+    "nmse": 0.06972288731988704,
+    "mse": 0.0016626661490142755,
+    "centered_variance_nmse": 0.06972288770316092,
+    "max_abs_error": 0.8642578125,
+    "p99_abs_error": 0.1092829704284668,
+    "row_nmse_median": 0.06885910708996149,
+    "row_nmse_p95": 0.07760377766900181
+  }
+}

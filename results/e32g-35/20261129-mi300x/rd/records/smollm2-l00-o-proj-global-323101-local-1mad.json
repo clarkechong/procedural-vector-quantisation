@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323101,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l00-o-proj-global-323101-local-1mad.bin",
+  "total_bytes": 85648,
+  "total_bpw": 2.0652006172839505,
+  "bytes_by_field": {
+    "header": 112,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85648,
+    "bytes_by_field": {
+      "header": 112,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "6b44d433179d874345a9b8f3024a9a5d90182feb35a2f7900d27b35eacf7ee7b",
+  "payload_sha256": "f5249f7b2e7dbb65f71242d06aae02d273f6c2d201a0b9b5a18a54deda7afbb3",
+  "decoded_sha256": "b54b3cb8e60b6a41cc875aef6a1a4e2b1153666c6395835bad7391dbadcb720c",
+  "relative_rms": 0.3090536882631417,
+  "mean_error": 1.1548841004898552e-05,
+  "seconds": 1.9230576190020656,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-global-323101-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 124.82922942750614,
+  "energy": 1306.9182661079062,
+  "nmse": 0.09551418222905117,
+  "mse": 0.0003762455072925894,
+  "centered_variance_nmse": 0.0955141840020952,
+  "max_abs_error": 1.09375,
+  "p99_abs_error": 0.05126953125,
+  "row_nmse_median": 0.0816982736084117,
+  "row_nmse_p95": 0.13789935007444865
+}

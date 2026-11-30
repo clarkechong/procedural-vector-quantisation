@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "iid-matched",
+  "seed": 323101,
+  "method": "local-1mad",
+  "stream": "streams/smollm2-l00-down-proj-iid-matched-323101-local-1mad.bin",
+  "total_bytes": 228210,
+  "total_bpw": 2.0635308159722223,
+  "bytes_by_field": {
+    "header": 114,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "75b913314e7a091831172afdbc582a6c60e8ffc79a9a9665ef0beeeb00ac635e",
+  "payload_sha256": "72740877e9f1c5b786c43ec5cdbc7aa878766377d2ad8b31f292bc8f59525bec",
+  "decoded_sha256": "7b4aeb65a3f289de52a40a79684662e572eb8ea4f18df24798a425c70b87237d",
+  "relative_rms": 0.26073189149620285,
+  "mean_error": -9.030452917241451e-06,
+  "seconds": 5.143731837000814,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-iid-matched-323101-local-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "1mad",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2223.539432427761,
+  "energy": 32708.19099746698,
+  "nmse": 0.06798111924318768,
+  "mse": 0.0025132236423382353,
+  "centered_variance_nmse": 0.06798147867642505,
+  "max_abs_error": 0.36650609970092773,
+  "p99_abs_error": 0.12843075171113014,
+  "row_nmse_median": 0.06794509337996377,
+  "row_nmse_p95": 0.06922197543716535,
+  "recursive_byte_ledger": {
+    "total_bytes": 228210,
+    "bytes_by_field": {
+      "header": 114,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

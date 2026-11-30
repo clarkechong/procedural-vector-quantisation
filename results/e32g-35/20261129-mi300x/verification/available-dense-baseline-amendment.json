@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-29T23:09:52.799998+00:00",
+  "status": "conservative interpretation amendment before streaming results",
+  "observation": "development warm D0 dense template is faster than production PyTorch vendor call at M1; vendor dispatch alone is not the strongest measured dense baseline",
+  "decision": "report both vendor-only and faster observed matched vendor/D0 envelope; practical and generic-engineering gates use the stronger envelope",
+  "thresholds": "unchanged >=10% paired streaming improvement; perblock measured envelope is conservative and labelled, not a new kernel sweep or optimal-vendor claim",
+  "raw_measurements": "all original timings retained; no changes to encoded weights or timed functions",
+  "streaming_extension_utc": "2026-11-29T23:15:48.467598+00:00",
+  "streaming_extension": "add mathematically equivalent vendor transpose call X.T @ W.T into output.T, with numerical check and all library work inside capture; strengthen streaming dense envelope before any streaming result; already running warm phase has only original vendor orientation and D0"
+}

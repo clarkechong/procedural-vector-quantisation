@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l29-down-proj",
+  "model": "smollm2",
+  "layer": 29,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "0bcaaaf6269919d96454259a9be9f83c252f9c0ac67bee642b71f1ca3000b0c7",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323103,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l29-down-proj-global-323103-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "a7069f42410948a9dc871386878089f423914f192006283de39e88b8c6e0477e",
+  "payload_sha256": "248d0b6162b053a764b03d823ea5d3cdf1dccac409da74bb54b2a9f5ffc26ad4",
+  "decoded_sha256": "960ffdc061bd63a0e74b81855189d65ebd68d3e89cbf21413745e663f4323d53",
+  "relative_rms": 0.2682275064151843,
+  "mean_error": 1.5641120687295943e-05,
+  "seconds": 5.147345255998516,
+  "row_artifact": "rd/rows/smollm2-l29-down-proj-global-323103-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2110.7990871956117,
+  "energy": 29338.659940628135,
+  "nmse": 0.07194599519770772,
+  "mse": 0.0023857954092470655,
+  "centered_variance_nmse": 0.0719459976829844,
+  "max_abs_error": 1.71484375,
+  "p99_abs_error": 0.125244140625,
+  "row_nmse_median": 0.06954796477587145,
+  "row_nmse_p95": 0.08017082292163183,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

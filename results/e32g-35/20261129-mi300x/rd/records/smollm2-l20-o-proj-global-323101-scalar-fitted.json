@@ -1,0 +1,75 @@
+{
+  "id": "smollm2-l20-o-proj",
+  "model": "smollm2",
+  "layer": 20,
+  "projection": "o_proj",
+  "split": "locked-full-projection-confirmation",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "693c06f98319a3f730ccdb3ffcb5ae3c9f3dd2eeb2b21250fa1ad40b8595cced",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323101,
+  "method": "scalar-fitted",
+  "stream": "streams/smollm2-l20-o-proj-global-323101-scalar-fitted.bin",
+  "total_bytes": 85687,
+  "total_bpw": 2.066141010802469,
+  "bytes_by_field": {
+    "header": 143,
+    "section0": 8,
+    "section1": 2592,
+    "section2": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85687,
+    "bytes_by_field": {
+      "header": 143,
+      "dictionary": 8,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "a43f5d6f8985d9e91680c9432f16b774354b7c418ead49d6815431579367dc85",
+  "payload_sha256": "5e8ddc5146ff1f549c26f92827c343b7147e4fcd99015c6f9d19dc13941cfd24",
+  "decoded_sha256": "63f342d558a5c3e30d964e30618d7c31956ba9fa0d850833281ae045651e727b",
+  "relative_rms": 0.37835127909553545,
+  "mean_error": 1.5590810843279518e-05,
+  "seconds": 0.28561159799573943,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l20-o-proj-global-323101-scalar-fitted.npz",
+  "metadata": {
+    "bits": 2,
+    "codec": "scalar",
+    "geometry": "native",
+    "group": 256,
+    "learned": true,
+    "shape": [
+      576,
+      576
+    ],
+    "symmetric": false
+  },
+  "sse": 1680.2090258496016,
+  "energy": 11737.426893723063,
+  "nmse": 0.14314969039322778,
+  "mse": 0.005064287428414357,
+  "centered_variance_nmse": 0.1431504971103214,
+  "max_abs_error": 1.899658203125,
+  "p99_abs_error": 0.22705078125,
+  "row_nmse_median": 0.14042234626539252,
+  "row_nmse_p95": 0.16883435317832723,
+  "scale_audit": {
+    "scale_endpoint_fraction": 0.0,
+    "fraction_outside_old_range": 0.011574074074074073
+  }
+}

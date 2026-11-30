@@ -1,0 +1,20 @@
+test_direct_two_term (tests.test_global_rate.GlobalRateTests.test_direct_two_term) ... ok
+test_malformed_and_deterministic (tests.test_global_rate.GlobalRateTests.test_malformed_and_deterministic) ... ok
+test_mixed_assignment_exhaustive (tests.test_global_rate.GlobalRateTests.test_mixed_assignment_exhaustive) ... ok
+test_rank_zero_and_zero_residual (tests.test_global_rate.GlobalRateTests.test_rank_zero_and_zero_residual) ... FAIL
+test_svd_tail_and_quantization_bound (tests.test_global_rate.GlobalRateTests.test_svd_tail_and_quantization_bound) ... ok
+test_zero_energy_signed_zero_and_odd_padding (tests.test_global_rate.GlobalRateTests.test_zero_energy_signed_zero_and_odd_padding) ... ok
+
+======================================================================
+FAIL: test_rank_zero_and_zero_residual (tests.test_global_rate.GlobalRateTests.test_rank_zero_and_zero_residual)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/work/procedural-vector-quantisation/tests/test_global_rate.py", line 38, in test_rank_zero_and_zero_residual
+    self.assertEqual(decode(hybrid(zero,identity)).tobytes(),signed.tobytes())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'\x00\x00\x00\x80\x00\x00\x00\x80\x00\x00\x00\x8[65485 chars]\x80' != b'\x00\x80\x00\x80\x00\x80\x00\x80\x00\x80\x00\x8[32717 chars]\x80'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.032s
+
+FAILED (failures=1)

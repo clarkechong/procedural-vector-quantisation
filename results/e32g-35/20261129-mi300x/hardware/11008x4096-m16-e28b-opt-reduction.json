@@ -1,0 +1,88 @@
+{
+  "instruction_mnemonics": {
+    "s_load_dwordx2": 2,
+    "s_load_dwordx4": 1,
+    "s_waitcnt": 8,
+    "s_branch": 1,
+    "v_lshl_or_b32": 1,
+    "s_mov_b32": 5,
+    "v_ashrrev_i32_e32": 1,
+    "v_cmp_gt_i32_e64": 1,
+    "v_lshl_add_u64": 2,
+    "v_mov_b32_e32": 26,
+    "s_and_saveexec_b64": 29,
+    "s_cbranch_execz": 26,
+    "global_load_dword": 32,
+    "s_or_b64": 28,
+    "v_add_co_u32_e32": 31,
+    "s_nop": 31,
+    "v_addc_co_u32_e32": 31,
+    "s_cbranch_execnz": 3,
+    "v_add_f32_e32": 32,
+    "v_cvt_f16_f32_e32": 1,
+    "global_store_short": 1
+  },
+  "static_instruction_count": 293,
+  "vector_instruction_count": 126,
+  "vgpr": 46,
+  "spills": 0,
+  "shared_bytes": 0,
+  "metadata": {
+    "allow_flush_denorm": false,
+    "allowed_dot_input_precisions": [
+      "ieee",
+      "tf32"
+    ],
+    "arch": "gfx942",
+    "backend_name": "hip",
+    "cluster_dims": [
+      1,
+      1,
+      1
+    ],
+    "debug": false,
+    "default_dot_input_precision": "ieee",
+    "deprecated_fp8_dot_operand_dtypes": [],
+    "enable_fp_fusion": true,
+    "extern_libs": [
+      [
+        "ocml",
+        "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/triton/backends/amd/lib/ocml.bc"
+      ],
+      [
+        "ockl",
+        "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/triton/backends/amd/lib/ockl.bc"
+      ]
+    ],
+    "hash": "d035cd266a890584d62b26afbc8e3a141622d22f606ba51dfbafe89df7d4ffdd",
+    "instrumentation_mode": "",
+    "kpack": 1,
+    "launch_cooperative_grid": false,
+    "matrix_instr_nonkdim": 0,
+    "max_num_imprecise_acc_default": 0,
+    "name": "reduce",
+    "num_ctas": 1,
+    "num_stages": 2,
+    "num_warps": 4,
+    "profile_scratch_align": 1,
+    "profile_scratch_size": 0,
+    "sanitize_overflow": true,
+    "schedule_hint": "none",
+    "shared": 0,
+    "supported_fp8_dtypes": [
+      "fp8e4b8",
+      "fp8e4nv",
+      "fp8e5",
+      "fp8e5b16"
+    ],
+    "target": {
+      "backend": "hip",
+      "arch": "gfx942",
+      "warp_size": 64
+    },
+    "triton_version": "3.5.1",
+    "warp_size": 64,
+    "waves_per_eu": 1
+  },
+  "note": "static kernel assembly, includes addressing and loop/control; not dynamic instructions per weight"
+}

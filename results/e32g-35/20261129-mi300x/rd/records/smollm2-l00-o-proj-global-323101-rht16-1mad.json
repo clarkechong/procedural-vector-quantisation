@@ -1,0 +1,67 @@
+{
+  "id": "smollm2-l00-o-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "o_proj",
+  "split": "development",
+  "shape": [
+    576,
+    576
+  ],
+  "source_fp32_sha256": "9238536641843d46c3228918f9e9d1653388cdadd75af512ed9d20744677714b",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 24883,
+    "1.1": 45619,
+    "2.1": 87091,
+    "3.1": 128563
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "global",
+  "seed": 323101,
+  "method": "rht16-1mad",
+  "stream": "streams/smollm2-l00-o-proj-global-323101-rht16-1mad.bin",
+  "total_bytes": 85647,
+  "total_bpw": 2.0651765046296298,
+  "bytes_by_field": {
+    "header": 111,
+    "section0": 2592,
+    "section1": 82944
+  },
+  "recursive_byte_ledger": {
+    "total_bytes": 85647,
+    "bytes_by_field": {
+      "header": 111,
+      "scale": 2592,
+      "payload": 82944
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  },
+  "source_sha256": "6b44d433179d874345a9b8f3024a9a5d90182feb35a2f7900d27b35eacf7ee7b",
+  "payload_sha256": "9fa295e6a079009cdd0d5b416d4bdf3d9e768609975d92adbbe46648a28f678c",
+  "decoded_sha256": "35b32c09b3d842ba75dc9c44ab9c01bbbd3b63f8edf4c378d64f246b463052cc",
+  "relative_rms": 0.26275058911303495,
+  "mean_error": 1.99524498850538e-05,
+  "seconds": 1.9238665220036637,
+  "individual_encoder_timing": "MEASURED",
+  "row_artifact": "rd/rows/smollm2-l00-o-proj-global-323101-rht16-1mad.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "rht16",
+    "map": "1mad",
+    "shape": [
+      576,
+      576
+    ],
+    "stride": 2
+  },
+  "sse": 90.22685607358882,
+  "energy": 1306.9182661079062,
+  "nmse": 0.06903787207924693,
+  "mse": 0.0002719511238714941,
+  "centered_variance_nmse": 0.06903787336080726,
+  "max_abs_error": 0.4140625,
+  "p99_abs_error": 0.0428466796875,
+  "row_nmse_median": 0.06970841164372871,
+  "row_nmse_p95": 0.086909733480633
+}

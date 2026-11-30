@@ -1,0 +1,66 @@
+{
+  "id": "smollm2-l00-down-proj",
+  "model": "smollm2",
+  "layer": 0,
+  "projection": "down_proj",
+  "split": "development",
+  "shape": [
+    576,
+    1536
+  ],
+  "source_fp32_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "source_dtype": "BF16",
+  "cap_bytes": {
+    "0.6": 66355,
+    "1.1": 121651,
+    "2.1": 232243,
+    "3.1": 342835
+  },
+  "prior_exposure": "E32 full down / regional o,q; exposed checkpoint; no blind claim",
+  "source": "original",
+  "seed": 0,
+  "method": "local-3inst-normalized",
+  "stream": "streams/smollm2-l00-down-proj-original-0-local-3inst-normalized.bin",
+  "total_bytes": 228222,
+  "total_bpw": 2.0636393229166665,
+  "bytes_by_field": {
+    "header": 126,
+    "section0": 6912,
+    "section1": 221184
+  },
+  "source_sha256": "8d31efcdcbaff9a0827f8b1428c063939d5b65f88d9f84f444921c1c46219277",
+  "payload_sha256": "9a5a1de95ef99d37da12ee958e94951a42acd2fc2f689f000c02cf3d3adbd1da",
+  "decoded_sha256": "8a673997c2130b19012f75c2ecdcbe64b05af92f3740dd17994863fc1733fab0",
+  "relative_rms": 0.2628175827821898,
+  "mean_error": 3.878579618872609e-05,
+  "seconds": 5.113821258997632,
+  "row_artifact": "rd/rows/smollm2-l00-down-proj-original-0-local-3inst-normalized.npz",
+  "metadata": {
+    "codec": "trellis",
+    "geometry": "native",
+    "map": "3inst-normalized",
+    "shape": [
+      576,
+      1536
+    ],
+    "stride": 2
+  },
+  "sse": 2263.134538782445,
+  "energy": 32764.348703845135,
+  "nmse": 0.06907308181947318,
+  "mse": 0.0025579772257288557,
+  "centered_variance_nmse": 0.06907311565886308,
+  "max_abs_error": 1.1884765625,
+  "p99_abs_error": 0.15478515625,
+  "row_nmse_median": 0.06832443611205119,
+  "row_nmse_p95": 0.07062319896458134,
+  "recursive_byte_ledger": {
+    "total_bytes": 228222,
+    "bytes_by_field": {
+      "header": 126,
+      "scale": 6912,
+      "payload": 221184
+    },
+    "header_policy": "includes canonical metadata/IR/literals; no separately uncharged model-specific parameters"
+  }
+}

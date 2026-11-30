@@ -1,0 +1,9 @@
+{
+  "status": "correctness/optimization fix before final branch decisions",
+  "found": "mixed-only residual container charged an avoidable1byte-per256weights mode mask even when a uniform fixed-rate stream fit the budget; this could force avoidable1bitdowngrades",
+  "fix": "allocator takes minimum SSE over feasible fixed-rate streams and exact adjacent-mode allocations, using actual bytes and rounded combined reconstruction",
+  "preservation": "v1 full-matrix resultJSON retained withv1prefix; old streams retained; correctedv2streams have distinct method suffix; E32 remains unchanged",
+  "recompute": "reuse identical cached paths/scales for all factor-first tuples, reallocate bytes; redo correction initialization/iterations where the chosen competitive residual changes",
+  "scope": "previous negative pilot values provisional; interpret only correctedv2 decisions; applies equally to supporting-rate local/global methods",
+  "extra_gpu": "two corrected large correction passes if factors change; within shared pilot cap; no new candidate grammar or relaxed scientific gate"
+}

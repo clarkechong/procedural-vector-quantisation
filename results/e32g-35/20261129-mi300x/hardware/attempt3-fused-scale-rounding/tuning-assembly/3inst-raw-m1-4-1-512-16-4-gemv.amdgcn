@@ -1,0 +1,1693 @@
+	.amdgcn_target "amdgcn-amd-amdhsa--gfx942"
+	.amdhsa_code_object_version 5
+	.text
+	.globl	gemv                            ; -- Begin function gemv
+	.p2align	8
+	.type	gemv,@function
+gemv:                                   ; @gemv
+.Lfunc_begin0:
+	.cfi_sections .debug_frame
+	.cfi_startproc
+; %bb.75:
+	.file	1 "/root/work/procedural-vector-quantisation/runs/e32g-35/generated" "e34_1bad9ba2c9a04acd0.py"
+	.loc	1 81 0 prologue_end             ; e34_1bad9ba2c9a04acd0.py:81:0
+	s_load_dwordx2 s[2:3], s[0:1], 0x0
+	s_load_dwordx8 s[4:11], s[0:1], 0x8
+	s_load_dwordx4 s[12:15], s[0:1], 0x28
+	s_waitcnt lgkmcnt(0)
+	s_branch .LBB0_0
+	.loc	1 0 0 is_stmt 0                 ; :0:0
+.Ltmp0:
+	.p2align	8
+; %bb.76:
+.LBB0_0:
+.Ltmp1:
+	.loc	1 83 42 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:83:42
+	v_and_b32_e32 v1, 3, v0
+	.loc	1 83 30 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:83:30
+	v_lshl_or_b32 v2, s16, 2, v1
+	.loc	1 84 26 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:26
+	s_lshl_b32 s16, s17, 9
+	.loc	1 84 41 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:84:41
+	v_lshrrev_b32_e32 v3, 2, v0
+	.loc	1 84 29                         ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v18, s16, v3
+	.loc	1 88 45 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:45
+	v_lshlrev_b32_e32 v19, 12, v2
+	.loc	1 88 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v3, v19, v18
+.Ltmp2:
+	.loc	1 37 22 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v36, 31, v3
+	v_add_u32_sdwa v4, v3, v36 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v4, 8, v4
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v5, 0x100, v4
+	v_sub_u32_e32 v5, v3, v5
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v6, 15, v5
+	v_lshrrev_b16_e32 v6, 14, v6
+	s_movk_i32 s6, 0x1000
+	v_add_u16_e32 v5, v5, v6
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v6, 6, v4
+.Ltmp3:
+	.loc	1 88 68                         ; e34_1bad9ba2c9a04acd0.py:88:68
+	v_cmp_gt_i32_e32 vcc, s6, v2
+	.loc	1 88 82 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s6, v18
+.Ltmp4:
+	.loc	1 49 26 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v7, 31, v6
+.Ltmp5:
+	.loc	1 88 72                         ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[4:5], vcc, s[0:1]
+.Ltmp6:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v5, 2, v5
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[20:21], s[2:3], 0, v[6:7]
+	v_mov_b32_e32 v40, 0
+	v_mov_b32_e32 v41, 0
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[4:5]
+	s_cbranch_execz .LBB0_2
+; %bb.1:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	v_bfe_i32 v6, v5, 0, 16
+	v_ashrrev_i32_e32 v7, 31, v6
+	v_lshl_add_u64 v[6:7], v[20:21], 0, v[6:7]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v41, v[6:7], off
+.Ltmp7:
+.LBB0_2:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v6, 64, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v37, v6, v19
+.Ltmp8:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v38, 31, v37
+.Ltmp9:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s6, v6
+.Ltmp10:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v6, v37, v38 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v6, 8, v6
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v7, 0x100, v6
+	v_sub_u32_e32 v7, v37, v7
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v8, 15, v7
+	v_lshrrev_b16_e32 v8, 14, v8
+	v_add_u16_e32 v7, v7, v8
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v8, 6, v6
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v9, 31, v8
+.Ltmp11:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[6:7], vcc, s[0:1]
+.Ltmp12:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v7, 2, v7
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[22:23], s[2:3], 0, v[8:9]
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[6:7]
+	s_cbranch_execz .LBB0_4
+; %bb.3:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v8, v7, 0, 16
+	v_ashrrev_i32_e32 v9, 31, v8
+	v_lshl_add_u64 v[8:9], v[22:23], 0, v[8:9]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v40, v[8:9], off
+.Ltmp13:
+.LBB0_4:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v8, 0x80, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v39, v8, v19
+	s_movk_i32 s18, 0x1000
+.Ltmp14:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v42, 31, v39
+.Ltmp15:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s18, v8
+.Ltmp16:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v8, v39, v42 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v8, 8, v8
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v9, 0x100, v8
+	v_sub_u32_e32 v9, v39, v9
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v10, 15, v9
+	v_lshrrev_b16_e32 v10, 14, v10
+	v_add_u16_e32 v9, v9, v10
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v10, 6, v8
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v11, 31, v10
+.Ltmp17:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[14:15], vcc, s[0:1]
+.Ltmp18:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v9, 2, v9
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[24:25], s[2:3], 0, v[10:11]
+	v_mov_b32_e32 v47, 0
+	v_mov_b32_e32 v48, 0
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[14:15]
+	s_cbranch_execz .LBB0_6
+; %bb.5:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v10, v9, 0, 16
+	v_ashrrev_i32_e32 v11, 31, v10
+	v_lshl_add_u64 v[10:11], v[24:25], 0, v[10:11]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v48, v[10:11], off
+.Ltmp19:
+.LBB0_6:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v10, 0xc0, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v43, v19, v10
+.Ltmp20:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v44, 31, v43
+.Ltmp21:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s18, v10
+.Ltmp22:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v10, v43, v44 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v10, 8, v10
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v11, 0x100, v10
+	v_sub_u32_e32 v11, v43, v11
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v12, 15, v11
+	v_lshrrev_b16_e32 v12, 14, v12
+	v_add_u16_e32 v11, v11, v12
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v12, 6, v10
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v13, 31, v12
+.Ltmp23:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[18:19], vcc, s[0:1]
+.Ltmp24:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v11, 2, v11
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[26:27], s[2:3], 0, v[12:13]
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[18:19]
+	s_cbranch_execz .LBB0_8
+; %bb.7:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v12, v11, 0, 16
+	v_ashrrev_i32_e32 v13, 31, v12
+	v_lshl_add_u64 v[12:13], v[26:27], 0, v[12:13]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v47, v[12:13], off
+.Ltmp25:
+.LBB0_8:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v12, 0x100, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v45, v12, v19
+	s_movk_i32 s22, 0x1000
+.Ltmp26:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v46, 31, v45
+.Ltmp27:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s22, v12
+.Ltmp28:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v12, v45, v46 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v12, 8, v12
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v13, 0x100, v12
+	v_sub_u32_e32 v13, v45, v13
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v14, 15, v13
+	v_lshrrev_b16_e32 v14, 14, v14
+	v_add_u16_e32 v13, v13, v14
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v14, 6, v12
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v15, 31, v14
+.Ltmp29:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[20:21], vcc, s[0:1]
+.Ltmp30:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v13, 2, v13
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[28:29], s[2:3], 0, v[14:15]
+	v_mov_b32_e32 v53, 0
+	v_mov_b32_e32 v54, 0
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[20:21]
+	s_cbranch_execz .LBB0_10
+; %bb.9:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v14, v13, 0, 16
+	v_ashrrev_i32_e32 v15, 31, v14
+	v_lshl_add_u64 v[14:15], v[28:29], 0, v[14:15]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v54, v[14:15], off
+.Ltmp31:
+.LBB0_10:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v14, 0x140, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v49, v14, v19
+.Ltmp32:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v50, 31, v49
+.Ltmp33:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s22, v14
+.Ltmp34:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v14, v49, v50 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v14, 8, v14
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v15, 0x100, v14
+	v_sub_u32_e32 v15, v49, v15
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v16, 15, v15
+	v_lshrrev_b16_e32 v16, 14, v16
+	v_add_u16_e32 v15, v15, v16
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v16, 6, v14
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v17, 31, v16
+.Ltmp35:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[22:23], vcc, s[0:1]
+.Ltmp36:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v15, 2, v15
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[30:31], s[2:3], 0, v[16:17]
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[22:23]
+	s_cbranch_execz .LBB0_12
+; %bb.11:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v16, v15, 0, 16
+	v_ashrrev_i32_e32 v17, 31, v16
+	v_lshl_add_u64 v[16:17], v[30:31], 0, v[16:17]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v53, v[16:17], off
+.Ltmp37:
+.LBB0_12:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v16, 0x180, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v51, v16, v19
+	s_movk_i32 s26, 0x1000
+.Ltmp38:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v52, 31, v51
+.Ltmp39:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s26, v16
+.Ltmp40:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v16, v51, v52 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v16, 8, v16
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v17, 0x100, v16
+	v_sub_u32_e32 v17, v51, v17
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v32, 15, v17
+	v_lshrrev_b16_e32 v32, 14, v32
+	v_add_u16_e32 v17, v17, v32
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v32, 6, v16
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v33, 31, v32
+.Ltmp41:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[24:25], vcc, s[0:1]
+.Ltmp42:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v17, 2, v17
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[32:33], s[2:3], 0, v[32:33]
+	v_mov_b32_e32 v57, 0
+	v_mov_b32_e32 v58, 0
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[0:1], s[24:25]
+	s_cbranch_execz .LBB0_14
+; %bb.13:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v34, v17, 0, 16
+	v_ashrrev_i32_e32 v35, 31, v34
+	v_lshl_add_u64 v[34:35], v[32:33], 0, v[34:35]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v58, v[34:35], off
+.Ltmp43:
+.LBB0_14:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[0:1]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_or_b32_e32 v18, 0x1c0, v18
+	.loc	1 88 47                         ; e34_1bad9ba2c9a04acd0.py:88:47
+	v_add_u32_e32 v55, v19, v18
+.Ltmp44:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v56, 31, v55
+.Ltmp45:
+	.loc	1 88 82                         ; e34_1bad9ba2c9a04acd0.py:88:82
+	v_cmp_gt_i32_e64 s[0:1], s26, v18
+.Ltmp46:
+	.loc	1 37 22                         ; e34_1bad9ba2c9a04acd0.py:37:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_sdwa v18, v55, v56 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_3
+	v_ashrrev_i32_e32 v18, 8, v18
+	.loc	1 38 22                         ; e34_1bad9ba2c9a04acd0.py:38:22 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_i32_i24_e32 v19, 0x100, v18
+	v_sub_u32_e32 v19, v55, v19
+	.loc	1 38 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v34, 15, v19
+	v_lshrrev_b16_e32 v34, 14, v34
+	v_add_u16_e32 v19, v19, v34
+	.loc	1 49 31 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:31 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v34, 6, v18
+	.loc	1 49 26 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v35, 31, v34
+.Ltmp47:
+	.loc	1 88 72 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:88:72
+	s_and_b64 s[0:1], vcc, s[0:1]
+.Ltmp48:
+	.loc	1 38 28                         ; e34_1bad9ba2c9a04acd0.py:38:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i16_e32 v19, 2, v19
+	.loc	1 49 26                         ; e34_1bad9ba2c9a04acd0.py:49:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshl_add_u64 v[34:35], s[2:3], 0, v[34:35]
+	.loc	1 49 47 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_16
+; %bb.15:
+	.loc	1 49 34                         ; e34_1bad9ba2c9a04acd0.py:49:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v60, v19, 0, 16
+	v_ashrrev_i32_e32 v61, 31, v60
+	v_lshl_add_u64 v[60:61], v[34:35], 0, v[60:61]
+	.loc	1 49 47                         ; e34_1bad9ba2c9a04acd0.py:49:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v57, v[60:61], off
+.LBB0_16:
+	.loc	1 0 47                          ; e34_1bad9ba2c9a04acd0.py:0:47
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v59, 0
+	v_mov_b32_e32 v60, 0
+	.loc	1 50 54 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[4:5]
+	s_cbranch_execz .LBB0_18
+; %bb.17:
+	.loc	1 50 43 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v60, 1, v5
+	v_mov_b32_e32 v61, 9
+	v_lshrrev_b16_sdwa v61, v61, sext(v60) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v61, 63, v61
+	v_add_u16_e32 v61, v60, v61
+	v_and_b32_e32 v61, 0xc0, v61
+	v_sub_u16_e32 v60, v60, v61
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v60, v60, 0, 8
+	v_ashrrev_i32_e32 v61, 31, v60
+	v_lshl_add_u64 v[60:61], v[20:21], 0, v[60:61]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v60, v[60:61], off
+.LBB0_18:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[6:7]
+	s_cbranch_execz .LBB0_20
+; %bb.19:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v59, 1, v7
+	v_mov_b32_e32 v61, 9
+	v_lshrrev_b16_sdwa v61, v61, sext(v59) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v61, 63, v61
+	v_add_u16_e32 v61, v59, v61
+	v_and_b32_e32 v61, 0xc0, v61
+	v_sub_u16_e32 v59, v59, v61
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v62, v59, 0, 8
+	v_ashrrev_i32_e32 v63, 31, v62
+	v_lshl_add_u64 v[62:63], v[22:23], 0, v[62:63]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v59, v[62:63], off
+.LBB0_20:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v61, 0
+	v_mov_b32_e32 v62, 0
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[14:15]
+	s_cbranch_execz .LBB0_22
+; %bb.21:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v62, 1, v9
+	v_mov_b32_e32 v63, 9
+	v_lshrrev_b16_sdwa v63, v63, sext(v62) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v63, 63, v63
+	v_add_u16_e32 v63, v62, v63
+	v_and_b32_e32 v63, 0xc0, v63
+	v_sub_u16_e32 v62, v62, v63
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v62, v62, 0, 8
+	v_ashrrev_i32_e32 v63, 31, v62
+	v_lshl_add_u64 v[62:63], v[24:25], 0, v[62:63]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v62, v[62:63], off
+.LBB0_22:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[18:19]
+	s_cbranch_execz .LBB0_24
+; %bb.23:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v61, 1, v11
+	v_mov_b32_e32 v63, 9
+	v_lshrrev_b16_sdwa v63, v63, sext(v61) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v63, 63, v63
+	v_add_u16_e32 v63, v61, v63
+	v_and_b32_e32 v63, 0xc0, v63
+	v_sub_u16_e32 v61, v61, v63
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v64, v61, 0, 8
+	v_ashrrev_i32_e32 v65, 31, v64
+	v_lshl_add_u64 v[64:65], v[26:27], 0, v[64:65]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v61, v[64:65], off
+.LBB0_24:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v63, 0
+	v_mov_b32_e32 v64, 0
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[20:21]
+	s_cbranch_execz .LBB0_26
+; %bb.25:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v64, 1, v13
+	v_mov_b32_e32 v65, 9
+	v_lshrrev_b16_sdwa v65, v65, sext(v64) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v65, 63, v65
+	v_add_u16_e32 v65, v64, v65
+	v_and_b32_e32 v65, 0xc0, v65
+	v_sub_u16_e32 v64, v64, v65
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v64, v64, 0, 8
+	v_ashrrev_i32_e32 v65, 31, v64
+	v_lshl_add_u64 v[64:65], v[28:29], 0, v[64:65]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v64, v[64:65], off
+.LBB0_26:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[22:23]
+	s_cbranch_execz .LBB0_28
+; %bb.27:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v63, 1, v15
+	v_mov_b32_e32 v65, 9
+	v_lshrrev_b16_sdwa v65, v65, sext(v63) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v65, 63, v65
+	v_add_u16_e32 v65, v63, v65
+	v_and_b32_e32 v65, 0xc0, v65
+	v_sub_u16_e32 v63, v63, v65
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v66, v63, 0, 8
+	v_ashrrev_i32_e32 v67, 31, v66
+	v_lshl_add_u64 v[66:67], v[30:31], 0, v[66:67]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v63, v[66:67], off
+.LBB0_28:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v65, 0
+	v_mov_b32_e32 v66, 0
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[24:25]
+	s_cbranch_execz .LBB0_30
+; %bb.29:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v66, 1, v17
+	v_mov_b32_e32 v67, 9
+	v_lshrrev_b16_sdwa v67, v67, sext(v66) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v67, 63, v67
+	v_add_u16_e32 v67, v66, v67
+	v_and_b32_e32 v67, 0xc0, v67
+	v_sub_u16_e32 v66, v66, v67
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v66, v66, 0, 8
+	v_ashrrev_i32_e32 v67, 31, v66
+	v_lshl_add_u64 v[66:67], v[32:33], 0, v[66:67]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v66, v[66:67], off
+.LBB0_30:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_32
+; %bb.31:
+	.loc	1 50 43                         ; e34_1bad9ba2c9a04acd0.py:50:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v65, 1, v19
+	v_mov_b32_e32 v67, 9
+	v_lshrrev_b16_sdwa v67, v67, sext(v65) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v67, 63, v67
+	v_add_u16_e32 v67, v65, v67
+	v_and_b32_e32 v67, 0xc0, v67
+	v_sub_u16_e32 v65, v65, v67
+	.loc	1 50 34                         ; e34_1bad9ba2c9a04acd0.py:50:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v68, v65, 0, 8
+	v_ashrrev_i32_e32 v69, 31, v68
+	v_lshl_add_u64 v[68:69], v[34:35], 0, v[68:69]
+	.loc	1 50 54                         ; e34_1bad9ba2c9a04acd0.py:50:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v65, v[68:69], off
+.LBB0_32:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v67, 0
+	v_mov_b32_e32 v68, 0
+	.loc	1 51 54 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[4:5]
+	s_cbranch_execz .LBB0_34
+; %bb.33:
+	.loc	1 51 43 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v5
+	v_mov_b32_e32 v68, 9
+	v_lshrrev_b16_sdwa v68, v68, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v68, 63, v68
+	v_add_u16_e32 v68, v5, v68
+	v_and_b32_e32 v68, 0xc0, v68
+	v_sub_u16_e32 v5, v5, v68
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v68, v5, 0, 8
+	v_ashrrev_i32_e32 v69, 31, v68
+	v_lshl_add_u64 v[20:21], v[20:21], 0, v[68:69]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v68, v[20:21], off
+.LBB0_34:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[6:7]
+	s_cbranch_execz .LBB0_36
+; %bb.35:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v7
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v20, v5, 0, 8
+	v_ashrrev_i32_e32 v21, 31, v20
+	v_lshl_add_u64 v[20:21], v[22:23], 0, v[20:21]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v67, v[20:21], off
+.LBB0_36:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v20, 0
+	v_mov_b32_e32 v21, 0
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[14:15]
+	s_cbranch_execz .LBB0_38
+; %bb.37:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v9
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v22, v5, 0, 8
+	v_ashrrev_i32_e32 v23, 31, v22
+	v_lshl_add_u64 v[22:23], v[24:25], 0, v[22:23]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v21, v[22:23], off
+.LBB0_38:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[18:19]
+	s_cbranch_execz .LBB0_40
+; %bb.39:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v11
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v22, v5, 0, 8
+	v_ashrrev_i32_e32 v23, 31, v22
+	v_lshl_add_u64 v[22:23], v[26:27], 0, v[22:23]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v20, v[22:23], off
+.LBB0_40:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v23, 0
+	v_mov_b32_e32 v24, 0
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[20:21]
+	s_cbranch_execz .LBB0_42
+; %bb.41:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v13
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v24, v5, 0, 8
+	v_ashrrev_i32_e32 v25, 31, v24
+	v_lshl_add_u64 v[24:25], v[28:29], 0, v[24:25]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v24, v[24:25], off
+.LBB0_42:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[22:23]
+	s_cbranch_execz .LBB0_44
+; %bb.43:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v15
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v22, v5, 0, 8
+	v_ashrrev_i32_e32 v23, 31, v22
+	v_lshl_add_u64 v[22:23], v[30:31], 0, v[22:23]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v23, v[22:23], off
+.LBB0_44:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v25, 0
+	v_mov_b32_e32 v26, 0
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[24:25]
+	s_cbranch_execz .LBB0_46
+; %bb.45:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v17
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v26, v5, 0, 8
+	v_ashrrev_i32_e32 v27, 31, v26
+	v_lshl_add_u64 v[26:27], v[32:33], 0, v[26:27]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v26, v[26:27], off
+.LBB0_46:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_48
+; %bb.47:
+	.loc	1 51 43                         ; e34_1bad9ba2c9a04acd0.py:51:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u16_e32 v5, 2, v19
+	v_mov_b32_e32 v7, 9
+	v_lshrrev_b16_sdwa v7, v7, sext(v5) dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_and_b32_e32 v7, 63, v7
+	v_add_u16_e32 v7, v5, v7
+	v_and_b32_e32 v7, 0xc0, v7
+	v_sub_u16_e32 v5, v5, v7
+	.loc	1 51 34                         ; e34_1bad9ba2c9a04acd0.py:51:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_i32 v28, v5, 0, 8
+	v_ashrrev_i32_e32 v29, 31, v28
+	v_lshl_add_u64 v[28:29], v[34:35], 0, v[28:29]
+	.loc	1 51 54                         ; e34_1bad9ba2c9a04acd0.py:51:54 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ubyte v25, v[28:29], off
+.LBB0_48:
+	.loc	1 0 54                          ; e34_1bad9ba2c9a04acd0.py:0:54
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v7, 0
+	v_mov_b32_e32 v22, 0
+	.loc	1 59 45 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[4:5]
+	s_cbranch_execz .LBB0_50
+; %bb.49:
+	.loc	1 0 45 is_stmt 0                ; e34_1bad9ba2c9a04acd0.py:0:45
+	v_ashrrev_i32_e32 v5, 31, v4
+	v_lshl_add_u64 v[4:5], v[4:5], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v22, v[4:5], off
+.LBB0_50:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[6:7]
+	s_cbranch_execz .LBB0_52
+; %bb.51:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v7, 31, v6
+	v_lshl_add_u64 v[4:5], v[6:7], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v7, v[4:5], off
+.LBB0_52:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v6, 0
+	v_mov_b32_e32 v9, 0
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[14:15]
+	s_cbranch_execz .LBB0_54
+; %bb.53:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v9, 31, v8
+	v_lshl_add_u64 v[4:5], v[8:9], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v9, v[4:5], off
+.LBB0_54:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[18:19]
+	s_cbranch_execz .LBB0_56
+; %bb.55:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v11, 31, v10
+	v_lshl_add_u64 v[4:5], v[10:11], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v6, v[4:5], off
+.LBB0_56:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v8, 0
+	v_mov_b32_e32 v10, 0
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[20:21]
+	s_cbranch_execz .LBB0_58
+; %bb.57:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v13, 31, v12
+	v_lshl_add_u64 v[4:5], v[12:13], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v10, v[4:5], off
+.LBB0_58:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[22:23]
+	s_cbranch_execz .LBB0_60
+; %bb.59:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v15, 31, v14
+	v_lshl_add_u64 v[4:5], v[14:15], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v8, v[4:5], off
+.LBB0_60:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	v_mov_b32_e32 v11, 0
+	v_mov_b32_e32 v12, 0
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[24:25]
+	s_cbranch_execz .LBB0_62
+; %bb.61:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v17, 31, v16
+	v_lshl_add_u64 v[4:5], v[16:17], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v12, v[4:5], off
+.LBB0_62:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_64
+; %bb.63:
+	.loc	1 59 26                         ; e34_1bad9ba2c9a04acd0.py:59:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_ashrrev_i32_e32 v19, 31, v18
+	v_lshl_add_u64 v[4:5], v[18:19], 1, s[8:9]
+	.loc	1 59 45                         ; e34_1bad9ba2c9a04acd0.py:59:45 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	global_load_ushort v11, v[4:5], off
+.Ltmp49:
+.LBB0_64:
+	.loc	1 0 45                          ; e34_1bad9ba2c9a04acd0.py:0:45
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 84 29 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:84:29
+	v_lshl_or_b32 v4, v0, 1, s16
+	s_movk_i32 s0, 0x1000
+	.loc	1 89 26                         ; e34_1bad9ba2c9a04acd0.py:89:26
+	v_cmp_gt_i32_e64 s[0:1], s0, v4
+	v_mov_b32_e32 v5, 0
+	.loc	1 89 28 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:89:28
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_66
+; %bb.65:
+	.loc	1 0 28                          ; e34_1bad9ba2c9a04acd0.py:0:28
+	v_ashrrev_i32_e32 v5, 31, v4
+	v_lshl_add_u64 v[4:5], v[4:5], 1, s[10:11]
+	.loc	1 89 28                         ; e34_1bad9ba2c9a04acd0.py:89:28
+	global_load_dword v5, v[4:5], off
+.LBB0_66:
+	.loc	1 0 28                          ; e34_1bad9ba2c9a04acd0.py:0:28
+	s_or_b64 exec, exec, s[2:3]
+.Ltmp50:
+	.loc	1 49 53 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	s_waitcnt vmcnt(0)
+	v_and_b32_e32 v15, 0xff, v47
+	.loc	1 52 34                         ; e34_1bad9ba2c9a04acd0.py:52:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mov_b32_e32 v29, 8
+	.loc	1 51 60                         ; e34_1bad9ba2c9a04acd0.py:51:60 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v20, 0xff, v20
+	.loc	1 52 26                         ; e34_1bad9ba2c9a04acd0.py:52:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v15, 16, v15
+	.loc	1 52 34 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:52:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_sdwa v33, v29, v61 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	.loc	1 52 37                         ; e34_1bad9ba2c9a04acd0.py:52:37 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_or3_b32 v15, v33, v15, v20
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshrrev_b32_e32 v20, 30, v36
+	.loc	1 49 53 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v14, 0xff, v48
+	v_and_b32_e32 v17, 0xff, v53
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v20, v3, v20
+	.loc	1 49 53                         ; e34_1bad9ba2c9a04acd0.py:49:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v16, 0xff, v54
+	.loc	1 51 60                         ; e34_1bad9ba2c9a04acd0.py:51:60 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v21, 0xff, v21
+	v_and_b32_e32 v23, 0xff, v23
+	.loc	1 52 26                         ; e34_1bad9ba2c9a04acd0.py:52:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v14, 16, v14
+	v_lshlrev_b32_e32 v17, 16, v17
+	.loc	1 52 34 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:52:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_sdwa v32, v29, v62 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_lshlrev_b32_sdwa v35, v29, v63 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v20, 0x7ffffffc, v20
+	.loc	1 49 53 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v4, 0xff, v41
+	v_and_b32_e32 v18, 0xff, v58
+	v_and_b32_e32 v19, 0xff, v57
+	.loc	1 51 60                         ; e34_1bad9ba2c9a04acd0.py:51:60 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v24, 0xff, v24
+	.loc	1 52 26                         ; e34_1bad9ba2c9a04acd0.py:52:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v16, 16, v16
+	.loc	1 52 34 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:52:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_sdwa v34, v29, v64 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	.loc	1 52 37                         ; e34_1bad9ba2c9a04acd0.py:52:37 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_or3_b32 v14, v32, v14, v21
+	v_or3_b32 v17, v35, v17, v23
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v3, v3, v20
+	v_lshrrev_b32_e32 v20, 30, v38
+	v_lshrrev_b32_e32 v21, 30, v42
+	v_lshrrev_b32_e32 v23, 30, v44
+	.loc	1 49 53 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:49:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v13, 0xff, v40
+	.loc	1 51 60                         ; e34_1bad9ba2c9a04acd0.py:51:60 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v27, 0xff, v68
+	v_and_b32_e32 v26, 0xff, v26
+	v_and_b32_e32 v25, 0xff, v25
+	.loc	1 52 26                         ; e34_1bad9ba2c9a04acd0.py:52:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v4, 16, v4
+	v_lshlrev_b32_e32 v18, 16, v18
+	v_lshlrev_b32_e32 v19, 16, v19
+	.loc	1 52 34 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:52:34 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_sdwa v30, v29, v60 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_lshlrev_b32_sdwa v31, v29, v59 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_lshlrev_b32_sdwa v40, v29, v66 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	v_lshlrev_b32_sdwa v29, v29, v65 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:BYTE_0
+	.loc	1 52 37                         ; e34_1bad9ba2c9a04acd0.py:52:37 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_or3_b32 v16, v34, v16, v24
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v20, v37, v20
+	v_add_u32_e32 v21, v39, v21
+	v_add_u32_e32 v23, v43, v23
+	v_lshrrev_b32_e32 v24, 30, v46
+	.loc	1 52 37                         ; e34_1bad9ba2c9a04acd0.py:52:37 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_or3_b32 v4, v30, v4, v27
+	v_or3_b32 v18, v40, v18, v26
+	v_or3_b32 v19, v29, v19, v25
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v20, 0x7ffffffc, v20
+	v_and_b32_e32 v21, 0x7ffffffc, v21
+	v_and_b32_e32 v23, 0x7ffffffc, v23
+	v_add_u32_e32 v24, v45, v24
+	v_lshrrev_b32_e32 v25, 30, v50
+	v_lshrrev_b32_e32 v26, 30, v52
+	v_lshrrev_b32_e32 v27, 30, v56
+	v_sub_u32_e32 v20, v37, v20
+	v_sub_u32_e32 v21, v39, v21
+	v_sub_u32_e32 v23, v43, v23
+	v_and_b32_e32 v24, 0x7ffffffc, v24
+	v_add_u32_e32 v25, v49, v25
+	v_add_u32_e32 v26, v51, v26
+	v_add_u32_e32 v27, v55, v27
+	.loc	1 51 60 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:51:60 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v28, 0xff, v67
+	.loc	1 52 26                         ; e34_1bad9ba2c9a04acd0.py:52:26 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v13, 16, v13
+	.loc	1 52 53 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v24, v45, v24
+	v_and_b32_e32 v25, 0x7ffffffc, v25
+	v_and_b32_e32 v26, 0x7ffffffc, v26
+	v_and_b32_e32 v27, 0x7ffffffc, v27
+	.loc	1 52 47                         ; e34_1bad9ba2c9a04acd0.py:52:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v3, 1, v3
+	v_lshlrev_b32_e32 v20, 1, v20
+	v_lshlrev_b32_e32 v21, 1, v21
+	v_lshlrev_b32_e32 v23, 1, v23
+	.loc	1 52 37                         ; e34_1bad9ba2c9a04acd0.py:52:37 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_or3_b32 v13, v31, v13, v28
+	.loc	1 52 53                         ; e34_1bad9ba2c9a04acd0.py:52:53 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v25, v49, v25
+	v_sub_u32_e32 v26, v51, v26
+	v_sub_u32_e32 v27, v55, v27
+	.loc	1 52 47                         ; e34_1bad9ba2c9a04acd0.py:52:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v24, 1, v24
+	.loc	1 52 44                         ; e34_1bad9ba2c9a04acd0.py:52:44 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v3, 8, v3
+	v_sub_u32_e32 v20, 8, v20
+	v_sub_u32_e32 v21, 8, v21
+	v_sub_u32_e32 v23, 8, v23
+	.loc	1 52 47                         ; e34_1bad9ba2c9a04acd0.py:52:47 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_lshlrev_b32_e32 v25, 1, v25
+	v_lshlrev_b32_e32 v26, 1, v26
+	v_lshlrev_b32_e32 v27, 1, v27
+	.loc	1 52 44                         ; e34_1bad9ba2c9a04acd0.py:52:44 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v24, 8, v24
+	.loc	1 52 58                         ; e34_1bad9ba2c9a04acd0.py:52:58 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_u32 v3, v4, v3, 16
+	v_bfe_u32 v4, v13, v20, 16
+	v_bfe_u32 v13, v14, v21, 16
+	v_bfe_u32 v14, v15, v23, 16
+	s_mov_b32 s0, 0x5517c72
+	.loc	1 52 44                         ; e34_1bad9ba2c9a04acd0.py:52:44 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_sub_u32_e32 v25, 8, v25
+	v_sub_u32_e32 v26, 8, v26
+	v_sub_u32_e32 v27, 8, v27
+	.loc	1 52 58                         ; e34_1bad9ba2c9a04acd0.py:52:58 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_u32 v15, v16, v24, 16
+	.loc	1 6 14 is_stmt 1                ; e34_1bad9ba2c9a04acd0.py:6:14 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_lo_u32 v14, v14, s0
+	.loc	1 52 58                         ; e34_1bad9ba2c9a04acd0.py:52:58 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_bfe_u32 v16, v17, v25, 16
+	v_bfe_u32 v17, v18, v26, 16
+	v_bfe_u32 v18, v19, v27, 16
+	.loc	1 6 14                          ; e34_1bad9ba2c9a04acd0.py:6:14 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_lo_u32 v4, v4, s0
+	v_mul_lo_u32 v13, v13, s0
+	v_mul_lo_u32 v15, v15, s0
+	.loc	1 6 49 is_stmt 0                ; e34_1bad9ba2c9a04acd0.py:6:49 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v14, 0x3d45aa4, v14
+	.loc	1 6 14                          ; e34_1bad9ba2c9a04acd0.py:6:14 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_lo_u32 v16, v16, s0
+	v_mul_lo_u32 v17, v17, s0
+	v_mul_lo_u32 v18, v18, s0
+	.loc	1 6 49                          ; e34_1bad9ba2c9a04acd0.py:6:49 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v4, 0x3d45aa4, v4
+	v_add_u32_e32 v13, 0x3d45aa4, v13
+	v_add_u32_e32 v15, 0x3d45aa4, v15
+	.loc	1 7 15 is_stmt 1                ; e34_1bad9ba2c9a04acd0.py:7:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v14, 0x8fff8ffe, v14
+	.loc	1 6 49                          ; e34_1bad9ba2c9a04acd0.py:6:49 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v16, 0x3d45aa4, v16
+	v_add_u32_e32 v17, 0x3d45aa4, v17
+	v_add_u32_e32 v18, 0x3d45aa4, v18
+	.loc	1 7 15                          ; e34_1bad9ba2c9a04acd0.py:7:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v4, 0x8fff8ffe, v4
+	v_and_b32_e32 v13, 0x8fff8ffe, v13
+	v_and_b32_e32 v15, 0x8fff8ffe, v15
+	.loc	1 8 15                          ; e34_1bad9ba2c9a04acd0.py:8:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_xor_b32_e32 v14, 0x3b603b60, v14
+	.loc	1 7 15                          ; e34_1bad9ba2c9a04acd0.py:7:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v16, 0x8fff8ffe, v16
+	v_and_b32_e32 v17, 0x8fff8ffe, v17
+	v_and_b32_e32 v18, 0x8fff8ffe, v18
+	.loc	1 8 15                          ; e34_1bad9ba2c9a04acd0.py:8:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_xor_b32_e32 v4, 0x3b603b60, v4
+	v_xor_b32_e32 v13, 0x3b603b60, v13
+	v_xor_b32_e32 v15, 0x3b603b60, v15
+	.loc	1 10 146                        ; e34_1bad9ba2c9a04acd0.py:10:146 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_f16_sdwa v14, v14, v14 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	.loc	1 8 15                          ; e34_1bad9ba2c9a04acd0.py:8:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_xor_b32_e32 v16, 0x3b603b60, v16
+	v_xor_b32_e32 v17, 0x3b603b60, v17
+	v_xor_b32_e32 v18, 0x3b603b60, v18
+	.loc	1 10 146                        ; e34_1bad9ba2c9a04acd0.py:10:146 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_f16_sdwa v4, v4, v4 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	v_add_f16_sdwa v13, v13, v13 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	v_add_f16_sdwa v15, v15, v15 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	.loc	1 60 28                         ; e34_1bad9ba2c9a04acd0.py:60:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_f16_e32 v6, v14, v6
+	.loc	1 10 146                        ; e34_1bad9ba2c9a04acd0.py:10:146 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_f16_sdwa v16, v16, v16 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	v_add_f16_sdwa v17, v17, v17 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	v_add_f16_sdwa v18, v18, v18 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	.loc	1 60 28                         ; e34_1bad9ba2c9a04acd0.py:60:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_f16_e32 v4, v4, v7
+	v_mul_f16_e32 v7, v13, v9
+	v_mul_f16_e32 v9, v15, v10
+	.loc	1 60 43 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v14, v6
+.Ltmp51:
+	.loc	1 89 34 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_lshlrev_b32_e32 v6, 6, v0
+	v_lshlrev_b32_e32 v15, 2, v0
+.Ltmp52:
+	.loc	1 60 28                         ; e34_1bad9ba2c9a04acd0.py:60:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_f16_e32 v8, v16, v8
+	v_mul_f16_e32 v10, v17, v12
+	v_mul_f16_e32 v11, v18, v11
+	.loc	1 60 43 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v13, v7
+.Ltmp53:
+	.loc	1 89 34 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_and_b32_e32 v7, 0x200, v6
+	v_and_b32_e32 v16, 64, v15
+	v_lshrrev_b32_e32 v17, 3, v0
+	v_and_b32_e32 v18, 64, v0
+.Ltmp54:
+	.loc	1 60 43                         ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v12, v4
+.Ltmp55:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_lshlrev_b32_e32 v4, 3, v0
+	v_and_b32_e32 v17, 4, v17
+	v_lshrrev_b32_e32 v19, 5, v18
+	v_add3_u32 v7, 0, v7, v16
+	v_and_b32_e32 v4, 56, v4
+	v_and_b32_e32 v20, 0x80, v0
+	v_add3_u32 v7, v7, v17, v19
+	v_add3_u32 v4, v7, v4, v20
+	ds_write_b16 v4, v5
+	ds_write_b16_d16_hi v4, v5 offset:256
+	v_and_b32_e32 v5, 0x100, v6
+	v_lshlrev_b32_e32 v6, 3, v18
+	v_and_b32_e32 v4, 56, v0
+	v_lshrrev_b32_e32 v7, 1, v20
+	v_add3_u32 v5, 0, v5, v6
+.Ltmp56:
+	.loc	1 6 14                          ; e34_1bad9ba2c9a04acd0.py:6:14 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_lo_u32 v3, v3, s0
+.Ltmp57:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_add3_u32 v4, v5, v7, v4
+.Ltmp58:
+	.loc	1 6 49                          ; e34_1bad9ba2c9a04acd0.py:6:49 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_u32_e32 v3, 0x3d45aa4, v3
+.Ltmp59:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	s_waitcnt lgkmcnt(0)
+	s_barrier
+	ds_read2_b64 v[4:7], v4 offset1:16
+.Ltmp60:
+	.loc	1 7 15                          ; e34_1bad9ba2c9a04acd0.py:7:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_and_b32_e32 v3, 0x8fff8ffe, v3
+	.loc	1 8 15                          ; e34_1bad9ba2c9a04acd0.py:8:15 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_xor_b32_e32 v3, 0x3b603b60, v3
+	.loc	1 10 146                        ; e34_1bad9ba2c9a04acd0.py:10:146 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_add_f16_sdwa v3, v3, v3 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:DWORD src1_sel:WORD_1
+	.loc	1 60 28                         ; e34_1bad9ba2c9a04acd0.py:60:28 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_mul_f16_e32 v3, v3, v22
+	.loc	1 60 43 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v3, v3
+.Ltmp61:
+	.loc	1 89 34 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:89:34
+	s_waitcnt lgkmcnt(0)
+	v_cvt_f32_f16_e32 v16, v4
+	v_cvt_f32_f16_e32 v17, v5
+.Ltmp62:
+	.loc	1 60 43                         ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v10, v10
+.Ltmp63:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_cvt_f32_f16_sdwa v4, v4 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:WORD_1
+	v_cvt_f32_f16_e32 v18, v6
+	v_cvt_f32_f16_sdwa v6, v6 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:WORD_1
+	v_cvt_f32_f16_sdwa v5, v5 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:WORD_1
+.Ltmp64:
+	.loc	1 60 43                         ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v9, v9
+	v_cvt_f32_f16_e32 v8, v8
+.Ltmp65:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_cvt_f32_f16_e32 v19, v7
+	.loc	1 90 17                         ; e34_1bad9ba2c9a04acd0.py:90:17
+	v_mul_f32_e32 v3, v3, v16
+	v_mul_f32_e32 v12, v12, v17
+	v_mul_f32_e32 v4, v13, v4
+	v_mul_f32_e32 v6, v10, v6
+	.loc	1 90 15 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v3, 0, v3
+	v_add_f32_e32 v10, 0, v12
+.Ltmp66:
+	.loc	1 60 43 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:60:43 @[ e34_1bad9ba2c9a04acd0.py:88:90 ]
+	v_cvt_f32_f16_e32 v11, v11
+.Ltmp67:
+	.loc	1 89 34                         ; e34_1bad9ba2c9a04acd0.py:89:34
+	v_cvt_f32_f16_sdwa v7, v7 dst_sel:DWORD dst_unused:UNUSED_PAD src0_sel:WORD_1
+	.loc	1 90 17                         ; e34_1bad9ba2c9a04acd0.py:90:17
+	v_mul_f32_e32 v5, v14, v5
+	.loc	1 90 15 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v4, 0, v4
+.Ltmp68:
+	.file	2 "/root/work/procedural-vector-quantisation/.venv/lib/python3.13/site-packages/triton/language" "standard.py"
+	.loc	2 261 15 is_stmt 1              ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v3, v10
+.Ltmp69:
+	.loc	1 90 17                         ; e34_1bad9ba2c9a04acd0.py:90:17
+	v_mul_f32_e32 v9, v9, v18
+	.loc	1 90 15 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v5, 0, v5
+.Ltmp70:
+	.loc	2 261 15 is_stmt 1              ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v4, v3
+.Ltmp71:
+	.loc	1 90 17                         ; e34_1bad9ba2c9a04acd0.py:90:17
+	v_mul_f32_e32 v8, v8, v19
+	.loc	1 90 15 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v9, 0, v9
+.Ltmp72:
+	.loc	2 261 15 is_stmt 1              ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v5, v3
+.Ltmp73:
+	.loc	1 90 15                         ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v8, 0, v8
+.Ltmp74:
+	.loc	2 261 15                        ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v9, v3
+.Ltmp75:
+	.loc	1 90 17                         ; e34_1bad9ba2c9a04acd0.py:90:17
+	v_mul_f32_e32 v7, v11, v7
+	.loc	1 90 15 is_stmt 0               ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v6, 0, v6
+.Ltmp76:
+	.loc	2 261 15 is_stmt 1              ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v8, v3
+.Ltmp77:
+	.loc	1 90 15                         ; e34_1bad9ba2c9a04acd0.py:90:15
+	v_add_f32_e32 v7, 0, v7
+.Ltmp78:
+	.loc	2 261 15                        ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v6, v3
+	v_add_f32_e32 v3, v7, v3
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_xor_b32_e32 v4, 0x80, v15
+	ds_bpermute_b32 v4, v4, v3
+.Ltmp79:
+	.loc	1 83 42                         ; e34_1bad9ba2c9a04acd0.py:83:42
+	v_and_b32_e32 v5, 60, v0
+.Ltmp80:
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_cmp_eq_u32_e64 s[0:1], 0, v5
+	v_lshlrev_b32_e32 v1, 2, v1
+	s_waitcnt lgkmcnt(0)
+	.loc	2 261 15                        ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v3, v4
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	ds_swizzle_b32 v4, v3 offset:swizzle(SWAP,16)
+	s_barrier
+	s_waitcnt lgkmcnt(0)
+	.loc	2 261 15                        ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v3, v4
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_mov_b32_e32 v4, v3
+	s_nop 1
+	v_mov_b32_dpp v4, v4 row_shr:8 row_mask:0xf bank_mask:0xc
+	s_nop 1
+	v_mov_b32_dpp v4, v3 row_shl:8 row_mask:0xf bank_mask:0x3
+	.loc	2 261 15                        ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v3, v3, v4
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_mov_b32_e32 v4, v3
+	s_nop 1
+	v_mov_b32_dpp v4, v4 row_shr:4 row_mask:0xf bank_mask:0xa
+	s_nop 1
+	v_mov_b32_dpp v4, v3 row_shl:4 row_mask:0xf bank_mask:0x5
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_68
+; %bb.67:
+	.loc	2 0 36 is_stmt 0                ; standard.py:0:36
+	v_lshrrev_b32_e32 v5, 4, v0
+	v_add_f32_e32 v3, v3, v4
+	v_lshlrev_b32_e32 v4, 2, v1
+	v_and_b32_e32 v5, 12, v5
+	v_add3_u32 v4, 0, v4, v5
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	ds_write_b32 v4, v3
+.LBB0_68:
+	.loc	2 0 36                          ; standard.py:0:36
+	s_or_b64 exec, exec, s[2:3]
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_cmp_gt_u32_e64 s[0:1], 16, v0
+	v_lshl_add_u32 v3, v0, 2, 0
+	v_mov_b32_e32 v4, 0
+	s_waitcnt lgkmcnt(0)
+	s_barrier
+	s_and_saveexec_b64 s[2:3], s[0:1]
+; %bb.69:
+	ds_read_b32 v4, v3
+; %bb.70:
+	.loc	2 0 36                          ; standard.py:0:36
+	s_or_b64 exec, exec, s[2:3]
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	s_waitcnt lgkmcnt(0)
+	v_mov_b32_e32 v5, v4
+	v_and_b32_e32 v6, 0xf3, v0
+	v_cmp_eq_u32_e64 s[0:1], 0, v6
+	v_mov_b32_dpp v5, v5 quad_perm:[2,3,0,1] row_mask:0xf bank_mask:0xf
+	.loc	2 261 15 is_stmt 1              ; standard.py:261:15 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_add_f32_e32 v4, v4, v5
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	v_mov_b32_e32 v5, v4
+	s_nop 1
+	v_mov_b32_dpp v5, v5 quad_perm:[1,0,3,2] row_mask:0xf bank_mask:0xf
+	s_and_saveexec_b64 s[2:3], s[0:1]
+; %bb.71:
+	.loc	2 0 36 is_stmt 0                ; standard.py:0:36
+	v_add_f32_e32 v4, v4, v5
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	ds_write_b32 v3, v4
+.Ltmp81:
+; %bb.72:
+	.loc	2 0 36                          ; standard.py:0:36
+	s_or_b64 exec, exec, s[2:3]
+	.loc	1 92 42 is_stmt 1               ; e34_1bad9ba2c9a04acd0.py:92:42
+	v_and_b32_e32 v0, 0xfc, v0
+	v_cmp_eq_u32_e64 s[0:1], 0, v0
+	s_and_b64 s[0:1], s[0:1], vcc
+.Ltmp82:
+	.loc	2 291 36                        ; standard.py:291:36 @[ e34_1bad9ba2c9a04acd0.py:91:23 ]
+	s_waitcnt lgkmcnt(0)
+	s_barrier
+.Ltmp83:
+	.loc	1 92 42                         ; e34_1bad9ba2c9a04acd0.py:92:42
+	s_and_saveexec_b64 s[2:3], s[0:1]
+	s_cbranch_execz .LBB0_74
+; %bb.73:
+	.loc	1 0 42 is_stmt 0                ; e34_1bad9ba2c9a04acd0.py:0:42
+	s_lshl_b32 s0, s17, 12
+	v_lshl_add_u32 v0, v1, 2, 0
+	s_ashr_i32 s1, s0, 31
+	.loc	1 92 42                         ; e34_1bad9ba2c9a04acd0.py:92:42
+	ds_read_b32 v4, v0
+	s_lshl_b64 s[0:1], s[0:1], 2
+	s_add_u32 s0, s12, s0
+	s_addc_u32 s1, s13, s1
+	v_ashrrev_i32_e32 v3, 31, v2
+	v_lshl_add_u64 v[0:1], v[2:3], 2, s[0:1]
+	s_waitcnt lgkmcnt(0)
+	global_store_dword v[0:1], v4, off
+.LBB0_74:
+	.loc	1 92 4                          ; e34_1bad9ba2c9a04acd0.py:92:4
+	s_endpgm
+.Ltmp84:
+	.section	.rodata,"a",@progbits
+	.p2align	6, 0x0
+	.amdhsa_kernel gemv
+		.amdhsa_group_segment_fixed_size 0
+		.amdhsa_private_segment_fixed_size 0
+		.amdhsa_kernarg_size 64
+		.amdhsa_user_sgpr_count 16
+		.amdhsa_user_sgpr_dispatch_ptr 0
+		.amdhsa_user_sgpr_queue_ptr 0
+		.amdhsa_user_sgpr_kernarg_segment_ptr 1
+		.amdhsa_user_sgpr_dispatch_id 0
+		.amdhsa_user_sgpr_kernarg_preload_length 14
+		.amdhsa_user_sgpr_kernarg_preload_offset 0
+		.amdhsa_user_sgpr_private_segment_size 0
+		.amdhsa_uses_dynamic_stack 0
+		.amdhsa_enable_private_segment 0
+		.amdhsa_system_sgpr_workgroup_id_x 1
+		.amdhsa_system_sgpr_workgroup_id_y 1
+		.amdhsa_system_sgpr_workgroup_id_z 0
+		.amdhsa_system_sgpr_workgroup_info 0
+		.amdhsa_system_vgpr_workitem_id 0
+		.amdhsa_next_free_vgpr 70
+		.amdhsa_next_free_sgpr 27
+		.amdhsa_accum_offset 72
+		.amdhsa_reserve_vcc 1
+		.amdhsa_reserve_xnack_mask 1
+		.amdhsa_float_round_mode_32 0
+		.amdhsa_float_round_mode_16_64 0
+		.amdhsa_float_denorm_mode_32 3
+		.amdhsa_float_denorm_mode_16_64 3
+		.amdhsa_dx10_clamp 1
+		.amdhsa_ieee_mode 1
+		.amdhsa_fp16_overflow 0
+		.amdhsa_tg_split 0
+		.amdhsa_exception_fp_ieee_invalid_op 0
+		.amdhsa_exception_fp_denorm_src 0
+		.amdhsa_exception_fp_ieee_div_zero 0
+		.amdhsa_exception_fp_ieee_overflow 0
+		.amdhsa_exception_fp_ieee_underflow 0
+		.amdhsa_exception_fp_ieee_inexact 0
+		.amdhsa_exception_int_div_zero 0
+	.end_amdhsa_kernel
+	.text
+.Lfunc_end0:
+	.size	gemv, .Lfunc_end0-gemv
+	.cfi_endproc
+                                        ; -- End function
+	.set gemv.num_vgpr, 70
+	.set gemv.num_agpr, 0
+	.set gemv.numbered_sgpr, 27
+	.set gemv.private_seg_size, 0
+	.set gemv.uses_vcc, 1
+	.set gemv.uses_flat_scratch, 0
+	.set gemv.has_dyn_sized_stack, 0
+	.set gemv.has_recursion, 0
+	.set gemv.has_indirect_call, 0
+	.section	.AMDGPU.csdata,"",@progbits
+; Kernel info:
+; codeLenInByte = 4584
+; TotalNumSgprs: 33
+; NumVgprs: 70
+; NumAgprs: 0
+; TotalNumVgprs: 70
+; ScratchSize: 0
+; MemoryBound: 0
+; FloatMode: 240
+; IeeeMode: 1
+; LDSByteSize: 0 bytes/workgroup (compile time only)
+; SGPRBlocks: 4
+; VGPRBlocks: 8
+; NumSGPRsForWavesPerEU: 33
+; NumVGPRsForWavesPerEU: 70
+; AccumOffset: 72
+; Occupancy: 7
+; WaveLimiterHint : 0
+; COMPUTE_PGM_RSRC2:SCRATCH_EN: 0
+; COMPUTE_PGM_RSRC2:USER_SGPR: 16
+; COMPUTE_PGM_RSRC2:TRAP_HANDLER: 0
+; COMPUTE_PGM_RSRC2:TGID_X_EN: 1
+; COMPUTE_PGM_RSRC2:TGID_Y_EN: 1
+; COMPUTE_PGM_RSRC2:TGID_Z_EN: 0
+; COMPUTE_PGM_RSRC2:TIDIG_COMP_CNT: 0
+; COMPUTE_PGM_RSRC3_GFX90A:ACCUM_OFFSET: 17
+; COMPUTE_PGM_RSRC3_GFX90A:TG_SPLIT: 0
+	.text
+	.p2alignl 6, 3212836864
+	.fill 256, 4, 3212836864
+	.section	.AMDGPU.gpr_maximums,"",@progbits
+	.set amdgpu.max_num_vgpr, 0
+	.set amdgpu.max_num_agpr, 0
+	.set amdgpu.max_num_sgpr, 0
+	.text
+	.section	.debug_abbrev,"",@progbits
+	.byte	1                               ; Abbreviation Code
+	.byte	17                              ; DW_TAG_compile_unit
+	.byte	1                               ; DW_CHILDREN_yes
+	.byte	37                              ; DW_AT_producer
+	.byte	14                              ; DW_FORM_strp
+	.byte	19                              ; DW_AT_language
+	.byte	5                               ; DW_FORM_data2
+	.byte	3                               ; DW_AT_name
+	.byte	14                              ; DW_FORM_strp
+	.byte	16                              ; DW_AT_stmt_list
+	.byte	23                              ; DW_FORM_sec_offset
+	.byte	27                              ; DW_AT_comp_dir
+	.byte	14                              ; DW_FORM_strp
+	.byte	17                              ; DW_AT_low_pc
+	.byte	1                               ; DW_FORM_addr
+	.byte	18                              ; DW_AT_high_pc
+	.byte	6                               ; DW_FORM_data4
+	.byte	0                               ; EOM(1)
+	.byte	0                               ; EOM(2)
+	.byte	2                               ; Abbreviation Code
+	.byte	46                              ; DW_TAG_subprogram
+	.byte	0                               ; DW_CHILDREN_no
+	.byte	3                               ; DW_AT_name
+	.byte	14                              ; DW_FORM_strp
+	.byte	32                              ; DW_AT_inline
+	.byte	11                              ; DW_FORM_data1
+	.byte	0                               ; EOM(1)
+	.byte	0                               ; EOM(2)
+	.byte	3                               ; Abbreviation Code
+	.byte	46                              ; DW_TAG_subprogram
+	.byte	1                               ; DW_CHILDREN_yes
+	.byte	17                              ; DW_AT_low_pc
+	.byte	1                               ; DW_FORM_addr
+	.byte	18                              ; DW_AT_high_pc
+	.byte	6                               ; DW_FORM_data4
+	.byte	49                              ; DW_AT_abstract_origin
+	.byte	19                              ; DW_FORM_ref4
+	.byte	0                               ; EOM(1)
+	.byte	0                               ; EOM(2)
+	.byte	4                               ; Abbreviation Code
+	.byte	29                              ; DW_TAG_inlined_subroutine
+	.byte	0                               ; DW_CHILDREN_no
+	.byte	49                              ; DW_AT_abstract_origin
+	.byte	19                              ; DW_FORM_ref4
+	.byte	85                              ; DW_AT_ranges
+	.byte	23                              ; DW_FORM_sec_offset
+	.byte	88                              ; DW_AT_call_file
+	.byte	11                              ; DW_FORM_data1
+	.byte	89                              ; DW_AT_call_line
+	.byte	11                              ; DW_FORM_data1
+	.byte	87                              ; DW_AT_call_column
+	.byte	11                              ; DW_FORM_data1
+	.byte	0                               ; EOM(1)
+	.byte	0                               ; EOM(2)
+	.byte	0                               ; EOM(3)
+	.section	.debug_info,"",@progbits
+.Lcu_begin0:
+	.long	.Ldebug_info_end0-.Ldebug_info_start0 ; Length of Unit
+.Ldebug_info_start0:
+	.short	4                               ; DWARF version number
+	.long	.debug_abbrev                   ; Offset Into Abbrev. Section
+	.byte	8                               ; Address Size (in bytes)
+	.byte	1                               ; Abbrev [1] 0xb:0x50 DW_TAG_compile_unit
+	.long	.Linfo_string0                  ; DW_AT_producer
+	.short	2                               ; DW_AT_language
+	.long	.Linfo_string1                  ; DW_AT_name
+	.long	.Lline_table_start0             ; DW_AT_stmt_list
+	.long	.Linfo_string2                  ; DW_AT_comp_dir
+	.quad	.Lfunc_begin0                   ; DW_AT_low_pc
+	.long	.Lfunc_end0-.Lfunc_begin0       ; DW_AT_high_pc
+	.byte	2                               ; Abbrev [2] 0x2a:0x6 DW_TAG_subprogram
+	.long	.Linfo_string3                  ; DW_AT_name
+	.byte	1                               ; DW_AT_inline
+	.byte	3                               ; Abbrev [3] 0x30:0x2a DW_TAG_subprogram
+	.quad	.Lfunc_begin0                   ; DW_AT_low_pc
+	.long	.Lfunc_end0-.Lfunc_begin0       ; DW_AT_high_pc
+	.long	42                              ; DW_AT_abstract_origin
+	.byte	4                               ; Abbrev [4] 0x41:0xc DW_TAG_inlined_subroutine
+	.long	42                              ; DW_AT_abstract_origin
+	.long	.Ldebug_ranges0                 ; DW_AT_ranges
+	.byte	1                               ; DW_AT_call_file
+	.byte	88                              ; DW_AT_call_line
+	.byte	90                              ; DW_AT_call_column
+	.byte	4                               ; Abbrev [4] 0x4d:0xc DW_TAG_inlined_subroutine
+	.long	42                              ; DW_AT_abstract_origin
+	.long	.Ldebug_ranges1                 ; DW_AT_ranges
+	.byte	1                               ; DW_AT_call_file
+	.byte	91                              ; DW_AT_call_line
+	.byte	23                              ; DW_AT_call_column
+	.byte	0                               ; End Of Children Mark
+	.byte	0                               ; End Of Children Mark
+.Ldebug_info_end0:
+	.section	.debug_ranges,"",@progbits
+.Ldebug_ranges0:
+	.quad	.Ltmp2-.Lfunc_begin0
+	.quad	.Ltmp3-.Lfunc_begin0
+	.quad	.Ltmp4-.Lfunc_begin0
+	.quad	.Ltmp5-.Lfunc_begin0
+	.quad	.Ltmp6-.Lfunc_begin0
+	.quad	.Ltmp7-.Lfunc_begin0
+	.quad	.Ltmp8-.Lfunc_begin0
+	.quad	.Ltmp9-.Lfunc_begin0
+	.quad	.Ltmp10-.Lfunc_begin0
+	.quad	.Ltmp11-.Lfunc_begin0
+	.quad	.Ltmp12-.Lfunc_begin0
+	.quad	.Ltmp13-.Lfunc_begin0
+	.quad	.Ltmp14-.Lfunc_begin0
+	.quad	.Ltmp15-.Lfunc_begin0
+	.quad	.Ltmp16-.Lfunc_begin0
+	.quad	.Ltmp17-.Lfunc_begin0
+	.quad	.Ltmp18-.Lfunc_begin0
+	.quad	.Ltmp19-.Lfunc_begin0
+	.quad	.Ltmp20-.Lfunc_begin0
+	.quad	.Ltmp21-.Lfunc_begin0
+	.quad	.Ltmp22-.Lfunc_begin0
+	.quad	.Ltmp23-.Lfunc_begin0
+	.quad	.Ltmp24-.Lfunc_begin0
+	.quad	.Ltmp25-.Lfunc_begin0
+	.quad	.Ltmp26-.Lfunc_begin0
+	.quad	.Ltmp27-.Lfunc_begin0
+	.quad	.Ltmp28-.Lfunc_begin0
+	.quad	.Ltmp29-.Lfunc_begin0
+	.quad	.Ltmp30-.Lfunc_begin0
+	.quad	.Ltmp31-.Lfunc_begin0
+	.quad	.Ltmp32-.Lfunc_begin0
+	.quad	.Ltmp33-.Lfunc_begin0
+	.quad	.Ltmp34-.Lfunc_begin0
+	.quad	.Ltmp35-.Lfunc_begin0
+	.quad	.Ltmp36-.Lfunc_begin0
+	.quad	.Ltmp37-.Lfunc_begin0
+	.quad	.Ltmp38-.Lfunc_begin0
+	.quad	.Ltmp39-.Lfunc_begin0
+	.quad	.Ltmp40-.Lfunc_begin0
+	.quad	.Ltmp41-.Lfunc_begin0
+	.quad	.Ltmp42-.Lfunc_begin0
+	.quad	.Ltmp43-.Lfunc_begin0
+	.quad	.Ltmp44-.Lfunc_begin0
+	.quad	.Ltmp45-.Lfunc_begin0
+	.quad	.Ltmp46-.Lfunc_begin0
+	.quad	.Ltmp47-.Lfunc_begin0
+	.quad	.Ltmp48-.Lfunc_begin0
+	.quad	.Ltmp49-.Lfunc_begin0
+	.quad	.Ltmp50-.Lfunc_begin0
+	.quad	.Ltmp51-.Lfunc_begin0
+	.quad	.Ltmp52-.Lfunc_begin0
+	.quad	.Ltmp53-.Lfunc_begin0
+	.quad	.Ltmp54-.Lfunc_begin0
+	.quad	.Ltmp55-.Lfunc_begin0
+	.quad	.Ltmp56-.Lfunc_begin0
+	.quad	.Ltmp57-.Lfunc_begin0
+	.quad	.Ltmp58-.Lfunc_begin0
+	.quad	.Ltmp59-.Lfunc_begin0
+	.quad	.Ltmp60-.Lfunc_begin0
+	.quad	.Ltmp61-.Lfunc_begin0
+	.quad	.Ltmp62-.Lfunc_begin0
+	.quad	.Ltmp63-.Lfunc_begin0
+	.quad	.Ltmp64-.Lfunc_begin0
+	.quad	.Ltmp65-.Lfunc_begin0
+	.quad	.Ltmp66-.Lfunc_begin0
+	.quad	.Ltmp67-.Lfunc_begin0
+	.quad	0
+	.quad	0
+.Ldebug_ranges1:
+	.quad	.Ltmp68-.Lfunc_begin0
+	.quad	.Ltmp69-.Lfunc_begin0
+	.quad	.Ltmp70-.Lfunc_begin0
+	.quad	.Ltmp71-.Lfunc_begin0
+	.quad	.Ltmp72-.Lfunc_begin0
+	.quad	.Ltmp73-.Lfunc_begin0
+	.quad	.Ltmp74-.Lfunc_begin0
+	.quad	.Ltmp75-.Lfunc_begin0
+	.quad	.Ltmp76-.Lfunc_begin0
+	.quad	.Ltmp77-.Lfunc_begin0
+	.quad	.Ltmp78-.Lfunc_begin0
+	.quad	.Ltmp79-.Lfunc_begin0
+	.quad	.Ltmp80-.Lfunc_begin0
+	.quad	.Ltmp81-.Lfunc_begin0
+	.quad	.Ltmp82-.Lfunc_begin0
+	.quad	.Ltmp83-.Lfunc_begin0
+	.quad	0
+	.quad	0
+	.section	.debug_str,"MS",@progbits,1
+.Linfo_string0:
+	.asciz	"triton"                        ; string offset=0
+.Linfo_string1:
+	.asciz	"e34_1bad9ba2c9a04acd0.py"      ; string offset=7
+.Linfo_string2:
+	.asciz	"/root/work/procedural-vector-quantisation/runs/e32g-35/generated" ; string offset=32
+.Linfo_string3:
+	.asciz	"gemv"                          ; string offset=97
+	.section	".note.GNU-stack","",@progbits
+	.amdgpu_metadata
+---
+amdhsa.kernels:
+  - .agpr_count:     0
+    .args:
+      - .address_space:  global
+        .offset:         0
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         8
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         16
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         24
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         32
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         40
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         48
+        .size:           8
+        .value_kind:     global_buffer
+      - .address_space:  global
+        .offset:         56
+        .size:           8
+        .value_kind:     global_buffer
+    .group_segment_fixed_size: 0
+    .kernarg_segment_align: 8
+    .kernarg_segment_size: 64
+    .max_flat_workgroup_size: 256
+    .name:           gemv
+    .private_segment_fixed_size: 0
+    .sgpr_count:     33
+    .sgpr_spill_count: 0
+    .symbol:         gemv.kd
+    .uses_dynamic_stack: false
+    .vgpr_count:     70
+    .vgpr_spill_count: 0
+    .wavefront_size: 64
+amdhsa.target:   amdgcn-amd-amdhsa--gfx942
+amdhsa.version:
+  - 1
+  - 2
+...
+
+	.end_amdgpu_metadata
+	.section	.debug_line,"",@progbits
+.Lline_table_start0:
