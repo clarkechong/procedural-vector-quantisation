@@ -19,10 +19,17 @@ Reports live in `docs/studies/`; preserved measurements live in matching directo
 | e13–18 · activation and landscape | [interim report](studies/e13-18-activation-landscape.md) | [results](../results/e13-18-activation-landscape/) |
 | e19–21 · QTIP and training maps | [interim report](studies/e19-21-qtip-training.md) | [results](../results/e19-21-qtip-training/) |
 | e22–26 · E-means and ProSparse | [decision report](studies/e22-26-emeans-prosparse.md) | [results](../results/e22-26-emeans-prosparse/) |
+| e27–30 · generator synthesis validation | [report](studies/e27-30-generator-synthesis.md) | [results](../results/e27-30-generator-synthesis/) |
+| e32 · structure and compressibility | [report](studies/e32-structure-compressibility.md) | [results](../results/e32-structure-compressibility/) |
+| e32G–35 · global rate allocation and hardware attribution | [report](studies/e32g-35-global-rate-hardware.md) | [results](../results/e32g-35/) |
 
 ## Current research position
 
-The later [e22–26 screen](studies/e22-26-emeans-prosparse.md) found no useful exact-grouping gain at the tested geometries, so its expensive kernel and training branches were stopped. The [e19–21](studies/e19-21-qtip-training.md) and [e13–18](studies/e13-18-activation-landscape.md) reports remain interim. See each report for its specific completed gates and limits. The [dated status snapshot](archive/status-2026-11-27.md) is retained for historical context.
+The [e32G–35 follow-up](studies/e32g-35-global-rate-hardware.md) finds no qualifying globally amortized codec gain or synthesized-map speed advantage. Locked attention improvements are small; corrected GPU kernels remain slower than the strongest measured dense path despite lower external traffic. The five-seed search pilot supplies no guided-policy benefit. Small Smol map substitution passes its NLL noninferiority check, with full-model/native-pipeline and deployment claims still outside the validated scope.
+
+The [e32 structure study](studies/e32-structure-compressibility.md) does not meet its predeclared criterion for new dependency-structure synthesis. Full down-projection RHT gains have medians of 2.45% on development SmolLM2, 0.68% on held-out SmolLM2 and 0.45% on Llama-2; global-shuffle interactions are negative. A localized attention projection benefits from a known transform, including a small one-layer perplexity improvement against a stronger scale-fitted baseline. This does not establish full-model quantization quality, inference speed or fundamental incompressibility.
+
+The [e27–30 synthesis validation](studies/e27-30-generator-synthesis.md) independently recovered QTIP-quality Gaussian trellis mappings in constant, family and general-program searches, with comparable generator cost in matched GPU kernels. Statistical screening remains unreliable for fine ranking, and fused inference kernels remain slower than dense FP16 multiplication. The earlier [e22–26 screen](studies/e22-26-emeans-prosparse.md) found no useful exact-grouping gain at the tested geometries. The [e19–21](studies/e19-21-qtip-training.md) and [e13–18](studies/e13-18-activation-landscape.md) reports remain interim. See each report for its completed gates and limits. The [dated status snapshot](archive/status-2026-11-27.md) is retained for historical context.
 
 ## Methods
 
