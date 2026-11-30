@@ -1,0 +1,783 @@
+{
+  "results": [
+    {
+      "name": "28a-rank1",
+      "key": "0bb5c5ee0d8559d0",
+      "mse": 0.06873288166116526,
+      "ci95_halfwidth": 0.0002843636980979347,
+      "vectors": 2048,
+      "grammar_ops": 5,
+      "paired_minus_1mad": {
+        "mse": -0.00019889723486221026,
+        "ci95_halfwidth": 9.493984382141877e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "byte-mad",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              3444039486,
+              2710686510
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r2",
+              510.0
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r3",
+              147.800537109375
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28a-rank2",
+      "key": "16340a3606f05f96",
+      "mse": 0.0684826838724317,
+      "ci95_halfwidth": 0.00027810936694592657,
+      "vectors": 2048,
+      "grammar_ops": 5,
+      "paired_minus_1mad": {
+        "mse": -0.00044909502359577686,
+        "ci95_halfwidth": 9.234141965652878e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "byte-mad",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              459321497,
+              1254688270
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r2",
+              510.0
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r3",
+              147.800537109375
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28a-rank3",
+      "key": "a1c783fa6a8b37ef",
+      "mse": 0.06842917198134914,
+      "ci95_halfwidth": 0.00027701670918609347,
+      "vectors": 2048,
+      "grammar_ops": 5,
+      "paired_minus_1mad": {
+        "mse": -0.000502606914678346,
+        "ci95_halfwidth": 9.334854180266259e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "byte-mad",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              1397527175,
+              3861554476
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r2",
+              510.0
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r3",
+              147.800537109375
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28b-rank1",
+      "key": "cfb4df79dbcbe023",
+      "mse": 0.06831000021520847,
+      "ci95_halfwidth": 0.0002829266482800863,
+      "vectors": 2048,
+      "grammar_ops": 7,
+      "paired_minus_1mad": {
+        "mse": -0.0006217786808190143,
+        "ci95_halfwidth": 9.391400840914111e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "float-fields",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              1796677573,
+              4142253993
+            ]
+          },
+          {
+            "code": "AND",
+            "args": [
+              "r0",
+              2415890431
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r1",
+              561063326
+            ]
+          },
+          {
+            "code": "BITCAST_F16X2",
+            "args": [
+              "r2"
+            ]
+          },
+          {
+            "code": "HADD",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r4",
+              -0.0006341785192489624
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r5",
+              12.579536647651237
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28b-rank2",
+      "key": "d0412c7499769e74",
+      "mse": 0.06829600774458139,
+      "ci95_halfwidth": 0.0002690283973107843,
+      "vectors": 2048,
+      "grammar_ops": 7,
+      "paired_minus_1mad": {
+        "mse": -0.0006357711514460944,
+        "ci95_halfwidth": 9.406762903172926e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "xorshift",
+        "ops": [
+          {
+            "code": "SHR",
+            "args": [
+              "s",
+              8
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "s",
+              "r0"
+            ]
+          },
+          {
+            "code": "MAD",
+            "args": [
+              "r1",
+              3100021021,
+              3969609662
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r2"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r4",
+              511.152099609375
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r5",
+              0.00684256816410082
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28b-rank3",
+      "key": "60a2b9e440d14510",
+      "mse": 0.06836701179302936,
+      "ci95_halfwidth": 0.0002551615620672213,
+      "vectors": 2048,
+      "grammar_ops": 7,
+      "paired_minus_1mad": {
+        "mse": -0.0005647671029981242,
+        "ci95_halfwidth": 9.901149333986541e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "float-fields",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              1805066183,
+              3599020724
+            ]
+          },
+          {
+            "code": "AND",
+            "args": [
+              "r0",
+              2414514163
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r1",
+              781919638
+            ]
+          },
+          {
+            "code": "BITCAST_F16X2",
+            "args": [
+              "r2"
+            ]
+          },
+          {
+            "code": "HADD",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r4",
+              -0.0012194514274597168
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r5",
+              13.194281790870058
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28c-rank1",
+      "key": "073789942813f32b",
+      "mse": 0.06902627485741131,
+      "ci95_halfwidth": 0.00028471558949073894,
+      "vectors": 2048,
+      "grammar_ops": 10,
+      "paired_minus_1mad": {
+        "mse": 9.449596138383358e-05,
+        "ci95_halfwidth": 9.585246225990828e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "general-dag",
+        "ops": [
+          {
+            "code": "AND",
+            "args": [
+              "s",
+              4115644643
+            ]
+          },
+          {
+            "code": "OR",
+            "args": [
+              "r0",
+              3397169975
+            ]
+          },
+          {
+            "code": "BFE",
+            "args": [
+              "r1",
+              "r1",
+              805275464
+            ]
+          },
+          {
+            "code": "MAD",
+            "args": [
+              "r1",
+              "s",
+              "r2"
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "NOT",
+            "args": [
+              "r4"
+            ]
+          },
+          {
+            "code": "ROTL",
+            "args": [
+              "r5",
+              2097218
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r6"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r7",
+              4294965239.5625
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r8",
+              0.0016805208292641407
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28c-rank2",
+      "key": "4e079ae86aaca5e2",
+      "mse": 0.06904503237953187,
+      "ci95_halfwidth": 0.0002779016132470468,
+      "vectors": 2048,
+      "grammar_ops": 10,
+      "paired_minus_1mad": {
+        "mse": 0.00011325348350438506,
+        "ci95_halfwidth": 9.427629206388172e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "general-dag",
+        "ops": [
+          {
+            "code": "AND",
+            "args": [
+              "s",
+              3108951399
+            ]
+          },
+          {
+            "code": "OR",
+            "args": [
+              "r0",
+              442897381
+            ]
+          },
+          {
+            "code": "BFE",
+            "args": [
+              "r1",
+              "r1",
+              2132601916
+            ]
+          },
+          {
+            "code": "MAD",
+            "args": [
+              "r1",
+              "s",
+              "r2"
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "NOT",
+            "args": [
+              "r4"
+            ]
+          },
+          {
+            "code": "SHL",
+            "args": [
+              "r5",
+              2153807938
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r6"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r7",
+              4294965243.9375
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r8",
+              0.0016827495178022248
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28c-rank3",
+      "key": "932930c1a8157d18",
+      "mse": 0.0694602830222109,
+      "ci95_halfwidth": 0.0002875644992881823,
+      "vectors": 2048,
+      "grammar_ops": 10,
+      "paired_minus_1mad": {
+        "mse": 0.0005285041261834131,
+        "ci95_halfwidth": 9.5577783335881e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "general-dag",
+        "ops": [
+          {
+            "code": "AND",
+            "args": [
+              "s",
+              2976828033
+            ]
+          },
+          {
+            "code": "OR",
+            "args": [
+              "r0",
+              442868380
+            ]
+          },
+          {
+            "code": "BFE",
+            "args": [
+              "r1",
+              "r1",
+              3480590925
+            ]
+          },
+          {
+            "code": "MAD",
+            "args": [
+              "r1",
+              "s",
+              "r2"
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "NOT",
+            "args": [
+              "r4"
+            ]
+          },
+          {
+            "code": "SHL",
+            "args": [
+              "r5",
+              6553666
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r6"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r7",
+              4294965255.25
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r8",
+              0.001665530243231118
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "qtip-1mad",
+      "key": "f0447e4ece4c44d0",
+      "mse": 0.06893177889602749,
+      "ci95_halfwidth": 0.000284213148839665,
+      "vectors": 2048,
+      "grammar_ops": 5,
+      "paired_minus_1mad": {
+        "mse": 0.0,
+        "ci95_halfwidth": 0.0,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "qtip-1mad",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              34038481,
+              76625530
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r2",
+              510.0
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r3",
+              147.800537109375
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "mul120",
+      "key": "ae6d1f1b44ff5eb8",
+      "mse": 0.10433248099087448,
+      "ci95_halfwidth": 0.0006816014753299811,
+      "vectors": 2048,
+      "grammar_ops": 3,
+      "paired_minus_1mad": {
+        "mse": 0.03540070209484701,
+        "ci95_halfwidth": 0.000461384281102618,
+        "vectors": 2048
+      },
+      "competitive": false,
+      "program": {
+        "label": "mul120",
+        "ops": [
+          {
+            "code": "MUL",
+            "args": [
+              "s",
+              120
+            ]
+          },
+          {
+            "code": "I8TOF",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "FMUL",
+            "args": [
+              "r1",
+              0.01351845176089688
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "qtip-3inst-normalized",
+      "key": "45ee9bdf35271131",
+      "mse": 0.06885067097043944,
+      "ci95_halfwidth": 0.00027768493871602044,
+      "vectors": 2048,
+      "grammar_ops": 6,
+      "paired_minus_1mad": {
+        "mse": -8.110792558804234e-05,
+        "ci95_halfwidth": 9.85151326715226e-05,
+        "vectors": 2048
+      },
+      "competitive": true,
+      "program": {
+        "label": "qtip-3inst-normalized",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              89226354,
+              64248484
+            ]
+          },
+          {
+            "code": "AND",
+            "args": [
+              "r0",
+              2415890431
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r1",
+              996162400
+            ]
+          },
+          {
+            "code": "BITCAST_F16X2",
+            "args": [
+              "r2"
+            ]
+          },
+          {
+            "code": "HADD",
+            "args": [
+              "r3"
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r4",
+              1.2437109244850626
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "elapsed_s": 21.15074929499997,
+  "success_rule": "upper normal 95% CI below 0.070 on independent holdout; no selection on holdout",
+  "hardware_gate": true
+}

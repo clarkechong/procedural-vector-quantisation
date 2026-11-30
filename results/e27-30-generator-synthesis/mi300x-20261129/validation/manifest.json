@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "command": [
+    "/root/work/procedural-vector-quantisation/experiments/synthesis/trellis_benchmark.py",
+    "--out",
+    "results/e27-30-generator-synthesis/mi300x-20261129/validation",
+    "--batch",
+    "128"
+  ],
+  "arguments": {
+    "out": "results/e27-30-generator-synthesis/mi300x-20261129/validation",
+    "qtip_source": "/tmp/qtip-official",
+    "batch": 128
+  },
+  "source_commit": "e0bafcd3efb654a215090113ed42cc38144e8ada",
+  "source_dirty": true,
+  "source_sha256": {
+    "experiments/synthesis/trellis.py": "2b4b6509102d98ea429a68373f313ec351d2b564f6034018f302f1a54f426731",
+    "experiments/synthesis/simplify.py": "fa15a63e08c7fc3d293d006e764e2b8a44bb31d7d69a32d7a7a0cab6443b2f1b",
+    "experiments/synthesis/fixed_seed_audit.py": "3b2c6d17644c9d50f7a2ad0dbfc2b0c837360b366dd00ac6f20cffecfe45b910",
+    "experiments/synthesis/search.py": "079908cce0ff64dacdfd73e12735ad56a696c0a56a60378b3081f2ab338205df",
+    "experiments/synthesis/computational.py": "82454f0339b21e88eb49348b2baa296ee58d71c0cc422afdb7a9aa46c7d775e3",
+    "experiments/synthesis/trellis_analysis.py": "cd64ae7d3c13546f0c64a97a85c9cffaa4de20b95dd6f59a572a2b5c81c1a8cc",
+    "experiments/synthesis/weighted_trellis.py": "1a9d03e74bdc102e226e09e3ac4ecbf6bec5d5b30cc0bfee81d8abe0df63c092",
+    "experiments/synthesis/bf16_guided.py": "45b27117ea1320a77187a8b3253f068b0ae85e17ffb836490c24964af3cb84d7",
+    "experiments/synthesis/trellis_experiment.py": "88ad21dbe0976e8a559af6336d13050de2c260a17becb692b2addaefaa3e84ee",
+    "experiments/synthesis/followup.py": "7d2dec8d65969e4f7a8669419cc92f4262f4807c596cd77e404caf088d1e2545",
+    "experiments/synthesis/grammar.py": "039ed5530ae7e5b3436b0073cf562925d80d7ce4f24cf6aee0e3924bfc9eccbd",
+    "experiments/synthesis/plot_trellis.py": "428e7c5697043c2059069d5c7d3a4adff08c39a783dfe13005d26282d454df62",
+    "experiments/synthesis/__init__.py": "7a99e64e679572a0ec8ff033bf51d015e255e54a581a0717b24afb3bf0b86da4",
+    "experiments/synthesis/report.py": "fd1358d28e0c4f0b40c98e1ddc891f369e78c9949ce2b55d1264875bc8dc991e",
+    "experiments/synthesis/guided.py": "0c5d15786726973b492dec73743213e9a27a11fd84f4b2b7efd01f7bccf60454",
+    "experiments/synthesis/miniature.py": "2bb80c44a72b94d68282638144e48c13ebac5536035c1462176993d2f885a251",
+    "experiments/synthesis/trellis_benchmark.py": "cd1eba487dccd74526c89675c9608f64bbd09cfd810d7707d256f3d66b2769dc",
+    "experiments/synthesis/analyze_followup.py": "069891285b1cf30cc9749bc951ea43c3d648d333ffc29f745d9e6bc7ee95895c",
+    "experiments/reference/qtip/batched_trellis.py": "f21f906500279f99ea57a82cdb2fc10bf6ddc24eacbc8e2a4ea613175a517301"
+  },
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "torch": "2.9.1+rocm6.4",
+  "gpu": "_CudaDeviceProperties(name='AMD Radeon Graphics', major=9, minor=4, gcnArchName='gfx942:sramecc+:xnack-', total_memory=196288MB, multi_processor_count=304, uuid=63623636-3833-6534-6661-306137653532, pci_bus_id=131, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB)",
+  "upstream_commit": "e90c6688c8dfae326a3a81b5eb032db7c6680ec0",
+  "seeds": {
+    "reference": 20261127,
+    "short": 270281,
+    "selection": 270282,
+    "holdout": 270283,
+    "search_a": 280100,
+    "search_b": 280200,
+    "search_c": 280300,
+    "audit": 290001
+  },
+  "benchmark": {
+    "distribution": "IID standard Gaussian",
+    "length": 256,
+    "state_bits": 16,
+    "stride": 2,
+    "payload_bits": 512,
+    "boundary": "QTIP two-pass midpoint tail-biting",
+    "input_cast": "FP16 before FP32 path costs",
+    "scoring": "MSE against original FP32 input",
+    "vector_scale": "none"
+  },
+  "artifact_sha256": {
+    "grammar-validation.json": "93c988556c76d5de6a499087909a689067be671a711248caeede0534d2a24da1",
+    "reference-paths.npz": "edcd20b681d471e454b2e0849ea71dc0de0d4d26bfe63825046508d5286ffb1f",
+    "reference-summary.json": "389c175341d247fb01da764ca2d4979953ad7113e5fbffcd10a938e12f08dc60",
+    "reference-vectors.csv": "b6281289922261a03e7ed89fbc62bf14d0ae6cff4d84c500698074689df2b6f0"
+  },
+  "elapsed_s": 1.4948227240000733
+}

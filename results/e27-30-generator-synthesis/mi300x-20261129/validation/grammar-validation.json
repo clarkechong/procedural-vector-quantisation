@@ -1,0 +1,243 @@
+{
+  "upstream_source_sha256": "a299ae97d2ccc80a142095c3c16ed619b435b68736fd52702ab396bc37218531",
+  "parity": {
+    "qtip-1mad": {
+      "equal_states": 65536,
+      "output_sha256": "ad576609c75b73bdf51f9d934c24aa514e155891cb5166d3befe6951a696d10d",
+      "grammar_ops": 5,
+      "program": {
+        "label": "qtip-1mad",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              34038481,
+              76625530
+            ]
+          },
+          {
+            "code": "BYTESUM",
+            "args": [
+              "r0"
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          },
+          {
+            "code": "FSUB",
+            "args": [
+              "r2",
+              510.0
+            ]
+          },
+          {
+            "code": "FDIV",
+            "args": [
+              "r3",
+              147.800537109375
+            ]
+          }
+        ]
+      }
+    },
+    "qtip-3inst": {
+      "equal_states": 65536,
+      "output_sha256": "0540d77c8b460a6a2c9c8441594e2810736c34745a6783488787ce1c03b927ec",
+      "grammar_ops": 5,
+      "program": {
+        "label": "qtip-3inst",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              89226354,
+              64248484
+            ]
+          },
+          {
+            "code": "AND",
+            "args": [
+              "r0",
+              2415890431
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r1",
+              996162400
+            ]
+          },
+          {
+            "code": "BITCAST_F16X2",
+            "args": [
+              "r2"
+            ]
+          },
+          {
+            "code": "HADD",
+            "args": [
+              "r3"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "recovery": {
+    "arithmetic": {
+      "passed": true,
+      "enumerated": 3,
+      "example_matches": 1,
+      "exact_matches": 1,
+      "domain_states": 65536,
+      "method": "template enumeration and example-derived literal fitting",
+      "planted": {
+        "label": "planted-arithmetic",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              7,
+              13
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r0"
+            ]
+          }
+        ]
+      },
+      "recovered": {
+        "label": "",
+        "ops": [
+          {
+            "code": "MAD",
+            "args": [
+              "s",
+              7,
+              13
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r0"
+            ]
+          }
+        ]
+      }
+    },
+    "boolean": {
+      "passed": true,
+      "enumerated": 96,
+      "example_matches": 2,
+      "exact_matches": 2,
+      "domain_states": 65536,
+      "method": "template enumeration and example-derived literal fitting",
+      "planted": {
+        "label": "planted-boolean",
+        "ops": [
+          {
+            "code": "ROTL",
+            "args": [
+              "s",
+              7
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r0",
+              42435
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          }
+        ]
+      },
+      "recovered": {
+        "label": "",
+        "ops": [
+          {
+            "code": "SHL",
+            "args": [
+              "s",
+              7
+            ]
+          },
+          {
+            "code": "XOR",
+            "args": [
+              "r0",
+              42435
+            ]
+          },
+          {
+            "code": "UTOF",
+            "args": [
+              "r1"
+            ]
+          }
+        ]
+      }
+    },
+    "mul120": {
+      "passed": true,
+      "enumerated": 256,
+      "example_matches": 1,
+      "exact_matches": 1,
+      "domain_states": 65536,
+      "method": "template enumeration and example-derived literal fitting",
+      "planted": {
+        "label": "planted-mul120",
+        "ops": [
+          {
+            "code": "MUL",
+            "args": [
+              "s",
+              120
+            ]
+          },
+          {
+            "code": "I8TOF",
+            "args": [
+              "r0"
+            ]
+          }
+        ]
+      },
+      "recovered": {
+        "label": "",
+        "ops": [
+          {
+            "code": "MUL",
+            "args": [
+              "s",
+              120
+            ]
+          },
+          {
+            "code": "I8TOF",
+            "args": [
+              "r0"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

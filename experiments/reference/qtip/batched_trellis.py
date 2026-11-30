@@ -23,11 +23,11 @@ def viterbi(rows, mapping, overlap=None, state_bits=16, stride=2):
     batch, length = rows.shape
     states = 1 << state_bits
     groups = states >> stride
-    if mapping.numel() != states:
-        raise ValueError("codebook size mismatch")
+    if mapping.shape not in ((states,), (batch, states)):
+        raise ValueError("mapping must have shape [states] or [batch, states]")
     target = rows.to(torch.float16).float()
     values = mapping.float()
-    cost = (values[None] - target[:, 0, None]).square()
+    cost = (values - target[:, 0, None]).square()
     device = rows.device
     if overlap is not None:
         allowed = (overlap.long() << stride)[:, None] + torch.arange(1 << stride, device=device)
@@ -42,7 +42,7 @@ def viterbi(rows, mapping, overlap=None, state_bits=16, stride=2):
         best_cost, choice = predecessors.min(dim=1)
         history[position - 1] = choice.to(torch.uint8)
         cost = best_cost.repeat_interleave(1 << stride, dim=1)
-        cost += (values[None] - target[:, position, None]).square()
+        cost += (values - target[:, position, None]).square()
     if overlap is not None:
         allowed = overlap.long()[:, None] + (torch.arange(1 << stride, device=device) * groups)[None]
         mask = torch.full_like(cost, torch.inf)
@@ -72,7 +72,9 @@ def quantize(rows, mapping, state_bits=16, stride=2):
         raise AssertionError("invalid path transition")
     if not bool(torch.all((path[:, 0] >> stride) == (path[:, -1] & lowmask))):
         raise AssertionError("path does not close")
-    return mapping[path.long()], path
+    decoded = (mapping[path.long()] if mapping.ndim == 1 else
+               mapping.gather(1, path.long()))
+    return decoded, path
 
 
 def run(args):

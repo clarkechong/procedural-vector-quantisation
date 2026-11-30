@@ -1,0 +1,41 @@
+{
+  "gpu_tests": {
+    "run": 61,
+    "passed": 60,
+    "skipped": 1,
+    "skipped_reason": "unrelated SmoothQuant upstream checkout absent",
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 QTIP_SOURCE=/tmp/qtip-official .venv/bin/python -m unittest discover -s tests",
+    "source_sha256": {
+      "tests/test_trellis.py": "b6120c4290263a6dc0eb3c8c70e944277eb2c7437c8026942d12ad04639657c1",
+      "tests/test_codebooks.py": "d93f6a153624efbfefaa0c9005e9b3dd006610059264e6b574464ed3652e2644",
+      "tests/test_computational_synthesis.py": "8ab1e6e46b2af9d5431e50700c62cb19222a1a082ccd3db92accd5a3b31c06e6",
+      "tests/test_followup.py": "7cbc1bd89a19d70ef48b52fe6fa9746730c0b7fb6a1923811720232d8c2d55db",
+      "tests/test_weighted_trellis.py": "ee74ffdec9a1e6f6be13017762864cb6ea9f3fcc4fdbf463590b888b96aabd8d",
+      "tests/test_synthesis.py": "48be580ad7f2e00db53244a863e0d2ac3f24aac697939d7010fa72c7cf4f479f",
+      "tests/test_training_oracle.py": "5d9653b1c0158fa63d20f4bf5a77a169454480f6f489c2a0e06d42630aed3720",
+      "tests/test_miniature.py": "511e4abfbf5eff1692b5ae05b5769434f33328560971220408bc4d074a87c4aa",
+      "tests/test_grouping_screen.py": "3f951fcd73d922e162fc614393c4503bc585f71f3efb78a3cafddf3fda4264ed",
+      "tests/test_reference_parity.py": "38691b4ee1edb8c36ac6b0b1af97572b548ffd4991157bfe92f1c238204ebc28",
+      "tests/test_experiment.py": "5f9840cc7a949150c07775900bc186ef626e321c8940fdad59ac849c9a0826af",
+      "tests/test_activation_scaling.py": "8343fa06d1dc2704344cdf2515fa7f27d2adcb538182297257d5b5c9a7f1499e",
+      "tests/test_experiments_13_18.py": "8ef3f4cc2cbd22595c20019ea4d81acb31de8caba9c8d872bbe687b1bbddd765",
+      "tests/test_seedlm.py": "b69a32f08ec42541f4a22205740e9424f12912e07539ab2bb6959bab5a1136a0",
+      "tests/test_indexed_generator.py": "ec73d6540b6d342006ef884698d8314f09ff6159187b83e2c5cdf780730e8b23",
+      "tests/test_int_controls.py": "8e5399678725944881084dd0b8da42e0d1c666f8c0439820a43864c6e0eb8673",
+      "tests/test_qtip_batched_trellis.py": "88e6579f71545bed562c9fe87127eb07b929db9c67f5c3d032617072296259f5",
+      "tests/test_scalar_model.py": "fa69242fb4de36e78548fff725b69032e222f6408f354eda4216517963ddd17c",
+      "tests/test_low_rate_training.py": "453ed014c8d2eed31380450ba1682bd1108b74f5f24793fd71647bd7b4043ac1",
+      "tests/test_gpu_generator.py": "1c4400adf7a1ac208e5fc646eab4fc075abf53c517d2b5c9dc352145278d5735",
+      "tests/test_surrogate.py": "db62850c2d7bb66c12c2868785b24ea041eb6ea1eba80c0303ba2a61c304b545",
+      "tests/test_evaluator_contract.py": "d417167c16aa25d94c98f76c243bd16a5f6cb8a9117d0eaefe59b6389a89f565"
+    }
+  },
+  "all_compiled_variants_quality_upper_bound_below_threshold": true,
+  "compiled_variants": 19,
+  "local_links_checked": [
+    "docs/studies/e27-30-generator-synthesis.md",
+    "docs/index.md"
+  ],
+  "git_diff_check": "passed",
+  "payload_roundtrips": true
+}
