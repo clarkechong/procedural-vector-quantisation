@@ -1,0 +1,37 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+test_canonical_bytes_padding_and_truncation (tests.test_structure_compression.StructureCompressionTest.test_canonical_bytes_padding_and_truncation) ... ok
+test_clean_process_has_no_encoder_or_target (tests.test_structure_compression.StructureCompressionTest.test_clean_process_has_no_encoder_or_target) ... ok
+test_coordinate_controls_and_transforms (tests.test_structure_compression.StructureCompressionTest.test_coordinate_controls_and_transforms) ... FAIL
+test_exact_rank_and_copy_fixtures (tests.test_structure_compression.StructureCompressionTest.test_exact_rank_and_copy_fixtures) ... ok
+test_gf16_exact_pairwise_independence (tests.test_structure_compression.StructureCompressionTest.test_gf16_exact_pairwise_independence) ... ok
+test_gpu_all_strides_payload_and_predictor (tests.test_structure_compression.StructureCompressionTest.test_gpu_all_strides_payload_and_predictor) ... /root/work/procedural-vector-quantisation/experiments/structure/codecs.py:152: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:206.)
+  map_t = torch.from_numpy(mapping).to(device)
+ok
+test_identity_preserves_half_and_bfloat_signed_zero (tests.test_structure_compression.StructureCompressionTest.test_identity_preserves_half_and_bfloat_signed_zero) ... ok
+test_known_gaussian_covariance_and_waterfill (tests.test_structure_compression.StructureCompressionTest.test_known_gaussian_covariance_and_waterfill) ... FAIL
+test_output_metric_and_transpose_convention (tests.test_structure_compression.StructureCompressionTest.test_output_metric_and_transpose_convention) ... ok
+test_scalar_boundary_shapes_constants_and_nonfinite (tests.test_structure_compression.StructureCompressionTest.test_scalar_boundary_shapes_constants_and_nonfinite) ... ok
+test_tiny_open_and_circular_oracles (tests.test_structure_compression.StructureCompressionTest.test_tiny_open_and_circular_oracles) ... ok
+
+======================================================================
+FAIL: test_coordinate_controls_and_transforms (tests.test_structure_compression.StructureCompressionTest.test_coordinate_controls_and_transforms)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/work/procedural-vector-quantisation/tests/test_structure_compression.py", line 69, in test_coordinate_controls_and_transforms
+    self.assertEqual(float(np.sum(y.astype(np.float64)**2)), energy)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 286121.4720059568 != np.float64(286121.47200595686)
+
+======================================================================
+FAIL: test_known_gaussian_covariance_and_waterfill (tests.test_structure_compression.StructureCompressionTest.test_known_gaussian_covariance_and_waterfill)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/root/work/procedural-vector-quantisation/tests/test_structure_compression.py", line 131, in test_known_gaussian_covariance_and_waterfill
+    self.assertLess(abs(float(np.var(z))-1), .015)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.9946533162793905 != 1 within 2 places (0.005346683720609535 difference)
+
+----------------------------------------------------------------------
+Ran 11 tests in 9.262s
+
+FAILED (failures=2)

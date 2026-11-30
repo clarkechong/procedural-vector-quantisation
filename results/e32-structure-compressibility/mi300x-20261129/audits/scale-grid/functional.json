@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "codec": "dense",
+      "nll": 3.03710220844545,
+      "perplexity": 20.844751885790664,
+      "scored_tokens": 4088
+    },
+    {
+      "codec": "wide-trellis-e28b",
+      "weight_nmse": 0.08010910983803789,
+      "total_bpw": 2.0730372299382718,
+      "heldout_output_nmse": 0.03378618757674832,
+      "output_sse": 213.99628062993918,
+      "output_energy": 6333.839239595402,
+      "trace_sse": 213.99628062993924,
+      "nll": 3.0546719724651417,
+      "perplexity": 21.214225535333718,
+      "scored_tokens": 4088
+    },
+    {
+      "codec": "wide-rht16-trellis",
+      "weight_nmse": 0.07201054867579745,
+      "total_bpw": 2.0651765046296298,
+      "heldout_output_nmse": 0.015088348843475813,
+      "output_sse": 95.56717596551101,
+      "output_energy": 6333.839239595402,
+      "trace_sse": 95.56717596551103,
+      "nll": 3.047825404575893,
+      "perplexity": 21.069476980820426,
+      "scored_tokens": 4088
+    }
+  ],
+  "context": 512,
+  "tokens": 4096,
+  "activation_split": "validation tokens1024:2048; fixed dense inputs",
+  "source": "SmolLM2 layer0 attention o_proj",
+  "scope": "post-freeze development robustness; baseline chosen using weight MSE only; no confirmation or NLL tuning",
+  "limitation": "one-layer replacement, no full-model compression or inference-speed claim"
+}

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "frozen_before_real_weight_scoring": true,
+  "compression_controls": [
+    "global",
+    "within-row",
+    "within-column",
+    "common-rows-columns",
+    "tiles",
+    "signs",
+    "iid-matched",
+    "hetero-matched",
+    "covariance-matched"
+  ],
+  "all_nine_control_families_receive_all_codecs": true,
+  "encoder": "exactly validated fused steps of QTIP two-pass Viterbi",
+  "batch": 512,
+  "reference_unchanged": true,
+  "byte_identity_checks": [
+    {
+      "source": "iid",
+      "byte_identical": true,
+      "bytes": 17007
+    },
+    {
+      "source": "ar-0.9",
+      "byte_identical": true,
+      "bytes": 17007
+    },
+    {
+      "source": "subspace-4",
+      "byte_identical": true,
+      "bytes": 17007
+    },
+    {
+      "source": "rank-2",
+      "byte_identical": true,
+      "bytes": 17007
+    },
+    {
+      "source": "gf16",
+      "byte_identical": true,
+      "bytes": 17007
+    },
+    {
+      "source": "tilecopy",
+      "byte_identical": true,
+      "bytes": 17007
+    }
+  ],
+  "matmul_precision": "highest",
+  "source_sha256": {
+    "experiments/structure/sources.py": "832fa9eb73bf507bac9a4d67942d17a8fbc4c093c5ffd8820a58b162145c8f4c",
+    "experiments/structure/verify.py": "60bcc4d5cec3e101fb69170d0613c13d3c9b2cd3ad17734b3b938e9f249cda91",
+    "experiments/structure/diagnostics.py": "bd0adc8032b310a44dce7e348e663760f1acd6b59eea5a7b9c66e6e2cfff00a8",
+    "experiments/structure/fixture_controls.py": "f9e9de8df7ad2a03c5db5e3f69f54db442a01764971edb0dc23f239d741688e1",
+    "experiments/structure/encoding_probe.py": "4dca8097250a9b89364a35aeca0f3c56929e1869a832e91abb20f6f9bfe32e73",
+    "experiments/structure/codecs.py": "a0b82dd4e15f06099bfeb382ca359393e35912d9c27ed103167fa466b3a88f7b",
+    "experiments/structure/reference_audit.py": "0c48e65ba38150f95fecde1390ec072bd8e9ea4e55595755e00a21985c5471fd",
+    "experiments/structure/fast_trellis.py": "4d72ef33ceed6d130b315176199f11ec2cbde25a1afc9eddd8fe3f1d00f9b0ed",
+    "experiments/structure/analyze.py": "5ad96fda727f2d888053c300fca4af87b8248a11cd83401f847792536bba61c9",
+    "experiments/structure/__init__.py": "78ceb4f5b329b4d6965271fccae0b91f2055bc9491ff4443d0ed8711d16af2cd",
+    "experiments/structure/audit_fast_encoder.py": "f080968b31baa9e5d8aecdefe418d689a905b186da5107c4ff77eda2970a17bc",
+    "experiments/structure/study.py": "3d74687c899b7e679d1a1c5e66a7131040f3cdee70e6f0c705379a336eec8ef2",
+    "experiments/structure/functional.py": "2ce3744d47caea59de181ee83c64911dbf949b8a578f8455833aeabf21c2fa16",
+    "experiments/structure/decoder.py": "36791cdcacdfaa6258216d78e9cbdfdabc648d106b136649ed067575595d130d"
+  }
+}

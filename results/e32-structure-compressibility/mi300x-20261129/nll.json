@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "matrix": "smollm2-l00-o-proj",
+  "dtype": "float16",
+  "sequence": 512,
+  "tokens": 4096,
+  "attention_mask": "all valid; no padding",
+  "label_count": 4088,
+  "bos": false,
+  "windows": "8 disjoint512-token windows; last token has no next target",
+  "text": "WikiText2 test; separate from activation calibration, previously exposed in earlier experiments",
+  "data_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "results": [
+    {
+      "codec": "dense",
+      "nll": 3.03710220844545,
+      "perplexity": 20.844751885790664,
+      "scored_tokens": 4088,
+      "seconds": 0.2051906480010075
+    },
+    {
+      "codec": "trellis-3inst-raw",
+      "nll": 3.0904552959882583,
+      "perplexity": 21.987086329408168,
+      "scored_tokens": 4088,
+      "seconds": 0.19934476600064954,
+      "projection_total_bpw": 2.0653211805555554
+    },
+    {
+      "codec": "rht16-trellis",
+      "nll": 3.0474489215768714,
+      "perplexity": 21.06154617393953,
+      "scored_tokens": 4088,
+      "seconds": 0.19779516200105718,
+      "projection_total_bpw": 2.0651765046296298
+    }
+  ],
+  "limitation": "one-layer replacement only; not full-model compression, full native QTIP, or inference timing"
+}

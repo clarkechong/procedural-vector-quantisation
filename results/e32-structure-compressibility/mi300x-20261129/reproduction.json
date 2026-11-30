@@ -1,0 +1,252 @@
+{
+  "scope": "Equivalent reproducible phase invocations for a fresh output directory; manual phase order included revisions and overlapping region/full jobs. This is not a historical shell transcript. Original freeze argv remains in frozen-manifest.json. Retained logs include failed validation attempts.",
+  "cwd": "/root/work/procedural-vector-quantisation",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "2",
+    "MPLCONFIGDIR": "/tmp/mpl-e32",
+    "QTIP_SOURCE": "/tmp/qtip-official"
+  },
+  "gpu_execution": "ROCm devices visible outside the workspace sandbox; Python executable and repository unchanged",
+  "dependencies": [
+    "data/smollm2-135m.safetensors",
+    "data/llama-2-7b-hf",
+    "/tmp/qtip-official",
+    "results/e27-30-generator-synthesis/mi300x-20261129-corrected-screen"
+  ],
+  "entrypoint": [
+    ".venv/bin/python",
+    "-m",
+    "experiments.structure.run_all",
+    "--out",
+    "results/e32-structure-compressibility/replication-run"
+  ],
+  "phases": [
+    {
+      "label": "freeze",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "freeze",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "fixtures",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "fixtures",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "reference-audit",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.reference_audit",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "counterfactual-power",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.fixture_controls",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "mathematical-audits",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.mathematical_audits",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "original-encoder-throughput",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.encoding_probe",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "fast-encoder-audit",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.audit_fast_encoder",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "pilot",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "pilot",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "supplement",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.supplement",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "selection",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "select",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "confirmation",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "confirmation",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "full-projections",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "full",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "functional",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.functional",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "scale-robustness",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.scale_robustness",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "scale-functional",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.scale_robustness",
+        "--functional",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "geometry-audit",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.geometry_audit",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "analysis",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.analyze",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "diagnostic-plots",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.diagnostic_plots",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "archive",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.reporting.pack_structure_artifacts",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "clean-decoder",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.study",
+        "verify",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    },
+    {
+      "label": "finalize",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "experiments.structure.finalize",
+        "--out",
+        "results/e32-structure-compressibility/replication-run"
+      ]
+    }
+  ],
+  "repository_tests": [
+    ".venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests"
+  ]
+}

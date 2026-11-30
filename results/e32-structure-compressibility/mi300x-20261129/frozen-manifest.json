@@ -1,0 +1,3210 @@
+{
+  "status": "frozen-before-real-weight-scoring",
+  "utc": "2026-11-29T11:41:41.987339+00:00",
+  "command": [
+    "/root/work/procedural-vector-quantisation/experiments/structure/study.py",
+    "freeze",
+    "--out",
+    "results/e32-structure-compressibility/mi300x-20261129"
+  ],
+  "source_commit": "e0bafcd3efb654a215090113ed42cc38144e8ada",
+  "source_dirty": true,
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "torch": "2.9.1+rocm6.4",
+  "hip": "6.4.43484-123eb5128",
+  "gpu": "_CudaDeviceProperties(name='AMD Radeon Graphics', major=9, minor=4, gcnArchName='gfx942:sramecc+:xnack-', total_memory=196288MB, multi_processor_count=304, uuid=63623636-3833-6534-6661-306137653532, pci_bus_id=131, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB)",
+  "models": {
+    "smollm2": {
+      "path": "data/smollm2-135m.safetensors",
+      "revision": "d6a5589c239236d22370e2126bbe23d4843c47d9",
+      "revision_evidence": "docs/archive/overview-2026-11-27.md; checkpoint sha checked against previous environment",
+      "actual_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tensor_count": 272
+    },
+    "llama2": {
+      "path": "data/llama-2-7b-hf",
+      "revision": "01c7f73d771dfac7d292323805ebc428287df4f9",
+      "revision_evidence": "data/llama-2-7b-hf/.cache/huggingface/download/model-00001-of-00002.safetensors.metadata",
+      "actual_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "tensor_count": 323
+    }
+  },
+  "files": {
+    "data/smollm2-135m.safetensors": {
+      "bytes": 269060552,
+      "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+    },
+    "data/llama-2-7b-hf/model-00001-of-00002.safetensors": {
+      "bytes": 9976578928,
+      "sha256": "4ec71fd53e99766de38f24753b30c9e8942630e9e576a1ba27b0ec531e87be41"
+    },
+    "data/llama-2-7b-hf/model-00002-of-00002.safetensors": {
+      "bytes": 3500297344,
+      "sha256": "41780b5dac322ac35598737e99208d90bdc632a1ba3389ebedbb46a1d8385a7f"
+    }
+  },
+  "matrices": [
+    {
+      "id": "smollm2-l00-gate-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "gate_proj",
+      "split": "development",
+      "tensor": "model.layers.0.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "b3257bec2c20bcfef046fcd8dfe99cac5a1f70822bd83ca683de0d1e6933120c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-up-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "up_proj",
+      "split": "development",
+      "tensor": "model.layers.0.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "d713739db7950d6c3dfe8d82f036591fc3667a7d1a5f688264221dd253fc814f",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-down-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "split": "development",
+      "tensor": "model.layers.0.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "cd82c901faa31baba56e78a44a7defc4cb8295084678bad85a3919860b560e74",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-q-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "q_proj",
+      "split": "development",
+      "tensor": "model.layers.0.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "93c3ba528349d3e08acdfc1e4ee9258e9153b710710f8f61b10cd0ced8f05df2",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-k-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "k_proj",
+      "split": "development",
+      "tensor": "model.layers.0.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "9dd79ea68372ca5faea2d0bdad3415776ab1f1773d74c7c66c6bef174eb191aa",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-v-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "v_proj",
+      "split": "development",
+      "tensor": "model.layers.0.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "7a967488ba6d16c81dd46b82f9760fa2fdca5bb4b4c2e90be4c7eca47cb4b2af",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l00-o-proj",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "o_proj",
+      "split": "development",
+      "tensor": "model.layers.0.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "155c85bd8169e937cf6642f5e155fd90a648f0c31a707a03b9102c0f623216f9",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-gate-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "gate_proj",
+      "split": "development",
+      "tensor": "model.layers.15.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "e791f0d34b2b58f0352e9636c2eb3c7fd4cf0de37d53cec1d383328ff6d0a2d7",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-up-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "up_proj",
+      "split": "development",
+      "tensor": "model.layers.15.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "491ffe9e229579b6f6d23d36c6fa45f615b9173428fe049db09fc1bae77e3999",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-down-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "down_proj",
+      "split": "development",
+      "tensor": "model.layers.15.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "a24d5af3ca8776833d6b142b2e84f451e0ea916f9b4fc5c742ee0a74fbea705b",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-q-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "q_proj",
+      "split": "development",
+      "tensor": "model.layers.15.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "96b5e969321d09bad5acf08889311fbea51fe12e1294d24c90ac45724811cd3c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-k-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "k_proj",
+      "split": "development",
+      "tensor": "model.layers.15.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "7027f8d31eb938568194ea5ecb6c06dab0ab0f3d24862593182e0b759cee6f0b",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-v-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "v_proj",
+      "split": "development",
+      "tensor": "model.layers.15.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "915c1bbb2437bfd3d4f76ddc09c2af5f9af3d6235246d98b9a1673a32d28d06e",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l15-o-proj",
+      "model": "smollm2",
+      "layer": 15,
+      "projection": "o_proj",
+      "split": "development",
+      "tensor": "model.layers.15.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "0b4d95a736c3b328f9dfda5b38c61cf4bbc584fc3d45a004a980e5258af5431d",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-gate-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "gate_proj",
+      "split": "development",
+      "tensor": "model.layers.29.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "9a87adf6363fb089c8ec1560a8b3c8d0f1f626f49eb140aa62781cb37915642c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-up-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "up_proj",
+      "split": "development",
+      "tensor": "model.layers.29.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "2bb8e915d6b18a066ec463032d7d469c00fe984ebed63f87139a0666803ef04d",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-down-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "down_proj",
+      "split": "development",
+      "tensor": "model.layers.29.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "0717578a87721ed5a7a0d838e8c0bfc05572e466a598973bb917b9d4bb9f6356",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-q-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "q_proj",
+      "split": "development",
+      "tensor": "model.layers.29.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "a6457c2adf57abdcc29e94a9c46468aba2c33317568275c49f30f82dcadc2899",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-k-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "k_proj",
+      "split": "development",
+      "tensor": "model.layers.29.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "b45a432222a70fdab10a818087c448e849eb63fc1f8cadcc4afebfc427852278",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-v-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "v_proj",
+      "split": "development",
+      "tensor": "model.layers.29.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "57a21739b17bb6b8bfa906d0e24ab1250037505b7b70784eb5de0d11867c0a4d",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l29-o-proj",
+      "model": "smollm2",
+      "layer": 29,
+      "projection": "o_proj",
+      "split": "development",
+      "tensor": "model.layers.29.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "664df328f6b87131d364746a91f21fd9ecbbf436fc8832b9ed16245674fc9e1b",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-gate-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "gate_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "cd3a2787514ca0b7eadcff64e47eab7ecf176333b361b9de18e0fc8266715768",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-up-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "up_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "57dcc46816e7e9b0fd3d26051b7e1b3e98cb80e31dae131c085978c41f6a68e0",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-down-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "down_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "68d854c12e95445ea094c6b26603a9682204481cfa70d0243883ae7558d184f2",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-q-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "q_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "5467c8b0037d1a02d35180f621112928d6168b6e51b97c5a695b869aff0fc609",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-k-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "k_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "b81742b78add4494e198833f474774f4dc78dee9f5dde92aaf83d3309bb8de12",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-v-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "v_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "e9fd74420e866597ed27fd67c103b42f53e0c82951f37d51faf5d2688d3260cb",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l05-o-proj",
+      "model": "smollm2",
+      "layer": 5,
+      "projection": "o_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.5.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "f9ff30792250417cf19d877369754ee9ca108ef96b9a75f0b31d80144eb3ee29",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-gate-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "gate_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "a0b0669b9b2c1dba978986f2eb639e2735a0ed933be9ad97a6e1315f70529a6b",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-up-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "up_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "c0b34dd26ef8782740629207228265d6968d08634e6ba5c0924f2c4758369288",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-down-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "down_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "3d4140e8400a0821f7aa6213da9722f6c91e50c3655d6c58494f1b2aad1e2e48",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-q-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "q_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "7045cba2ffc5bf000cb8dbd1f0a59ed9da3898561ee636cd20b4aca55ee58d6c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-k-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "k_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "3680ce0905e819b99f9c6996688dfb611fb2cd1a8c83e738155ba1393d137e9b",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-v-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "v_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "0d9eb5d9c5d04ae0f8363443c82ddd739e8cf8062432a8a44cb0d43f84e310bf",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l10-o-proj",
+      "model": "smollm2",
+      "layer": 10,
+      "projection": "o_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.10.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "24a7b475f421486ee4284d3ed75990f3d57bc81dd1e8155d65e559ce89ce8023",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-gate-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "gate_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "4b3535cb70b6a05fea8b046a6fddf08306ef45257aee533273c7f3005deebb13",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-up-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "up_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "bfbd25c0c32ed99d298d4a3d29010b518eff770095bcb60b1d06c93d8db4d6db",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-down-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "down_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "ac5e3e17c857f66648c8b4f5032a1a681c7b53923718c3028b2deb17c1b82e7f",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-q-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "q_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "3e560bba19a7ed472a8310d5baa5a5b0fae0573b62813c712d661623671c40ac",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-k-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "k_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "28c35534d927d901fa7e8e1679bbfcf87d8d6fbe68320ba128fea6cd47d83166",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-v-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "v_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "84aaad85ae457c7da2bd67b1810411381d0309bfba10c8faa66ad9159b01b667",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l20-o-proj",
+      "model": "smollm2",
+      "layer": 20,
+      "projection": "o_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.20.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "820090572e32d07324f8fce6cad7294c178d336ec55408be2bd1e12f27b12417",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-gate-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "gate_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.mlp.gate_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "12142196a9701ef5bd1d7754ec4462264560679c3cbd1fce0a8a7a632e1d4d83",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-up-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "up_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.mlp.up_proj.weight",
+      "shape": [
+        1536,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "aa56662d9f2822203dc90fb2c7056b9fdfc980d62698c58b411ac8afb7769e74",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          1408,
+          1536
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 1376,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-down-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "down_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "f84f46061cede5109f9d715f14ff1df6beef1524f41f4953dd82a0ac99ff9d37",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-q-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "q_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.self_attn.q_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "dd59108fd67ea1e6553fd44fd22a3bc59e06fd06bdee889ae4e81bba4b3cd0fc",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-k-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "k_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.self_attn.k_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "56fcc1c3347b0cdc7af52aa0a509f4cf71b37b6a2988b083af6bd2828ca4bc2d",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-v-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "v_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.self_attn.v_proj.weight",
+      "shape": [
+        192,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "de095983daefc524ad6e45817813850edf3e4d7202239d576719333c46541c19",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          64,
+          192
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 32,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l25-o-proj",
+      "model": "smollm2",
+      "layer": 25,
+      "projection": "o_proj",
+      "split": "heldout-development",
+      "tensor": "model.layers.25.self_attn.o_proj.weight",
+      "shape": [
+        576,
+        576
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "7b1b3a36c67461990db27756aa3afb8f02b6882dada32eb9f7bcec09412d5f55",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          32,
+          544
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "smollm2-l11-down-proj",
+      "model": "smollm2",
+      "layer": 11,
+      "projection": "down_proj",
+      "split": "exposed-stress",
+      "tensor": "model.layers.11.mlp.down_proj.weight",
+      "shape": [
+        576,
+        1536
+      ],
+      "source_dtype": "BF16",
+      "tensor_raw_sha256": "58957ee94486bb9d53ea07a0faa83c89863a13f891aab1d5f8e11a34edf93d63",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "test": {
+        "rows": [
+          448,
+          576
+        ],
+        "columns": [
+          512,
+          1024
+        ]
+      },
+      "guard_rows": 416,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-gate-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "gate_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.mlp.gate_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "2091d0562b78d9f06bf63d2ab17831213fa8f118d54e5f5a268d4e5d3ea39ffa",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-up-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "up_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.mlp.up_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "fcda8be193ccc7d9f7b22b74de5acd7ce956ac539b6392a3726581278a6c0dbd",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-down-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "down_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.mlp.down_proj.weight",
+      "shape": [
+        4096,
+        11008
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "e4947aeff927373516b91bac55e0358cc2611b34d2dd14b1725d3457e5e9ea4e",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-q-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "q_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.self_attn.q_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "7b99fe86499767ef7646b58c3869a9320239a59f4702312135e01353b0811a71",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-k-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "k_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.self_attn.k_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "ae28ef000ffde1f4699cdde62f23ba73cc786460ec012c1cddaa5de5d8049cc7",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-v-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "v_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.self_attn.v_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "df88b75bb551582cab0bb8dbb115bbf5581f2990e510e9043c32fcdc18b347ed",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l01-o-proj",
+      "model": "llama2",
+      "layer": 1,
+      "projection": "o_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.1.self_attn.o_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "8391cd28030a3493e62b16bc7a900ed9783cceb8316d74bc6911e87ae1b22271",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-gate-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "gate_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.mlp.gate_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "96d68e2bfda923fc5bacf59fa6587c5ce8ddedb054a3fef2cc6d25cfb1454c83",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-up-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "up_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.mlp.up_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "a3d8111afd867076ae31309182aaacf26ca0806a7856cb047b1319f63a212de1",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-down-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "down_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.mlp.down_proj.weight",
+      "shape": [
+        4096,
+        11008
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "604e53df98eed4fa691f7372c7ab66693621f4db4c14ee7017913178af7c20d4",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-q-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "q_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.self_attn.q_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "f6d26e252a7156f8ccc635eee2bf03aff0d75ade9401758bdbd79e2181b13040",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-k-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "k_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.self_attn.k_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "0babf81970ebfb0fdf659ea1e2a4808e259134595fbdc65aa4330572092e916a",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-v-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "v_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.self_attn.v_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "cfceaf4888ae5ef99d9f9c7dd091322883301400915a6427dcbc410889d11604",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l16-o-proj",
+      "model": "llama2",
+      "layer": 16,
+      "projection": "o_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.16.self_attn.o_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "fdc4372086a1868b34fc7ca5076e0807d0e399f656e8d750d291592790c151f7",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-gate-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "gate_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.mlp.gate_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "392aac7b2ce2c164532ed9441c21e3bb633bb601bddee6d273e7539481bdeb2c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-up-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "up_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.mlp.up_proj.weight",
+      "shape": [
+        11008,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "910ba31bc426c5e54bb60daf39d8e8ed3dec2d303f32075975314ece86457255",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          10880,
+          11008
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 10848,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-down-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.mlp.down_proj.weight",
+      "shape": [
+        4096,
+        11008
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "d40ed70150e679cc1d4f9f01fc30f04f2a6c059b36d2583a3e8ad838f3279697",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          5248,
+          5760
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-q-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "q_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.self_attn.q_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "8d8f89c24c889ee99d41e8ee765f3933de56c6d7e8080ab327566443ac1e0a1c",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-k-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "k_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.self_attn.k_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "7df029a5bd2d8bc4a51f709a2ede84a8807348d8ba3d42ed684fe37fcf40c194",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-v-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "v_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.self_attn.v_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "8e1e79a9095bb3692749a3137bdf71308dcbdea601f5d45758db193a6ecaf6b6",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    },
+    {
+      "id": "llama2-l30-o-proj",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "o_proj",
+      "split": "external-model-confirmation",
+      "tensor": "model.layers.30.self_attn.o_proj.weight",
+      "shape": [
+        4096,
+        4096
+      ],
+      "source_dtype": "F16",
+      "tensor_raw_sha256": "7d7656415148b0abe5c1595042a030bff68a80d62e5bf813c720c00aba4ab5e6",
+      "train": {
+        "rows": [
+          0,
+          32
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "test": {
+        "rows": [
+          3968,
+          4096
+        ],
+        "columns": [
+          1792,
+          2304
+        ]
+      },
+      "guard_rows": 3936,
+      "pilot_shape": [
+        128,
+        512
+      ],
+      "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+    }
+  ],
+  "frozen_maps": {
+    "1mad": "1mad",
+    "3inst-normalized": "3inst-normalized",
+    "3inst-raw": "3inst-raw",
+    "e28a": {
+      "label": "byte-mad",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            3524752967,
+            3694995333
+          ]
+        },
+        {
+          "code": "BYTESUM",
+          "args": [
+            "r0"
+          ]
+        },
+        {
+          "code": "UTOF",
+          "args": [
+            "r1"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r2",
+            510.0
+          ]
+        },
+        {
+          "code": "FDIV",
+          "args": [
+            "r3",
+            147.800537109375
+          ]
+        }
+      ]
+    },
+    "e28b": {
+      "label": "float-fields",
+      "ops": [
+        {
+          "code": "MAD",
+          "args": [
+            "s",
+            2741443579,
+            324001885
+          ]
+        },
+        {
+          "code": "AND",
+          "args": [
+            "r0",
+            2414579700
+          ]
+        },
+        {
+          "code": "XOR",
+          "args": [
+            "r1",
+            719203459
+          ]
+        },
+        {
+          "code": "BITCAST_F16X2",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "HADD",
+          "args": [
+            "r3"
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r4",
+            0.00016660615801811218
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r5",
+            13.010785908999052
+          ]
+        }
+      ]
+    },
+    "e28c": {
+      "label": "general-dag",
+      "ops": [
+        {
+          "code": "SUB",
+          "args": [
+            "s",
+            1580707412
+          ]
+        },
+        {
+          "code": "MUL",
+          "args": [
+            "r0",
+            382949769
+          ]
+        },
+        {
+          "code": "BYTESUM",
+          "args": [
+            "r1"
+          ]
+        },
+        {
+          "code": "F16LO",
+          "args": [
+            "r2"
+          ]
+        },
+        {
+          "code": "FDIV",
+          "args": [
+            "r3",
+            -0.7421875
+          ]
+        },
+        {
+          "code": "FSUB",
+          "args": [
+            "r4",
+            -4.076663601215724e-05
+          ]
+        },
+        {
+          "code": "FMUL",
+          "args": [
+            "r5",
+            85323.86768162524
+          ]
+        }
+      ]
+    }
+  },
+  "coordinate_order": {
+    "matrix": "W[output row,input column]",
+    "scalar": "r*columns+c",
+    "trellis": "consecutive 256 scalars of C-order flattening; may cross a row boundary",
+    "transforms": "bilateral 16x16 coordinate tiles; no matrix transpose or implicit padding",
+    "prediction": "previous reconstructed 256-scalar tile; resets every 1/4/16/64 tiles"
+  },
+  "precision": {
+    "source": "exact BF16/FP16 -> FP32 representation without value change",
+    "path_targets": "normalized FP16",
+    "decoded": "FP16 for all operational codecs",
+    "scoring": "FP64 against original values"
+  },
+  "control_seeds": [
+    320101,
+    320102,
+    320103
+  ],
+  "synthetic_seeds": [
+    320000,
+    320001,
+    320002,
+    320003,
+    320004
+  ],
+  "diagnostic_controls": [
+    "global",
+    "within-row",
+    "within-column",
+    "common-rows-columns",
+    "tiles",
+    "signs",
+    "iid-matched",
+    "hetero-matched",
+    "covariance-matched"
+  ],
+  "compression_controls": [
+    "global",
+    "within-row",
+    "common-rows-columns",
+    "tiles"
+  ],
+  "pilot": {
+    "dev_matrices": 21,
+    "region": "last128 rows, centered512 columns (shape checked); first32 rows train, >=32 guard rows",
+    "full_projection_ids": [
+      "smollm2-l00-gate-proj",
+      "smollm2-l00-up-proj",
+      "smollm2-l00-down-proj",
+      "smollm2-l00-q-proj",
+      "smollm2-l00-k-proj",
+      "smollm2-l00-v-proj",
+      "smollm2-l00-o-proj",
+      "smollm2-l15-down-proj",
+      "smollm2-l29-down-proj",
+      "smollm2-l05-down-proj",
+      "smollm2-l10-down-proj",
+      "smollm2-l20-down-proj",
+      "smollm2-l25-down-proj",
+      "llama2-l01-down-proj",
+      "llama2-l16-down-proj",
+      "llama2-l30-down-proj"
+    ],
+    "gpu_hour_cap": 4,
+    "cpu_core_hour_cap": 8,
+    "count_shared_artifacts": "standalone: full dictionary/basis/program included in every stream; no uncharged shared cost"
+  },
+  "rates": {
+    "primary_cap": 2.1,
+    "supporting_caps": [
+      1.1,
+      2.1,
+      3.1,
+      4.1
+    ],
+    "diagnostic_payload": [
+      0.5,
+      1,
+      2,
+      3,
+      4
+    ],
+    "unsupported": "0.5 payload trellis; d8/K65536 VQ deferred by bounded budget",
+    "pairwise_match_tolerance": 0.02,
+    "structural_mixed_rate_target": 2.08
+  },
+  "primary_criterion": {
+    "family": "FFN down_proj",
+    "relative_gain": 0.1,
+    "layers_at_least": 3,
+    "required": "positive relevant-shuffle interaction; direction consistent on heldout SmolLM2 and external Llama2; complete full-projection streams; matched rates <=0.02bpw"
+  },
+  "scope": {
+    "experiment32": "execute",
+    "experiment31": "numerical reliability gate only; no new search campaign",
+    "experiment33": "not authorized by this request; conditional future work",
+    "experiment34": "not part of this request"
+  },
+  "source_sha256": {
+    "experiments/structure/__init__.py": "78ceb4f5b329b4d6965271fccae0b91f2055bc9491ff4443d0ed8711d16af2cd",
+    "experiments/structure/codecs.py": "8c5e2a483ce996948eaf5b8ee7bb4ba8b6216230ef1325bd0875eb2aa64ac2be",
+    "experiments/structure/decoder.py": "25c354bb31a4ae7adb98cbbcd44090a0625fafc677b3467f7d483fef96b38371",
+    "experiments/structure/diagnostics.py": "bd0adc8032b310a44dce7e348e663760f1acd6b59eea5a7b9c66e6e2cfff00a8",
+    "experiments/structure/sources.py": "e4aa67c85a388e91e52716b8a6868ef5a1115c9b9a2404b293b9f005a4b87b62",
+    "experiments/structure/study.py": "e6f0b1054cebd06f354962394220c1d6df505a76277f248c4898e2ec4a7d77e8",
+    "experiments/structure/verify.py": "94ca75975affcadb8ea77f9044123c51195458a52d2c66f17871a63e75388bba"
+  }
+}

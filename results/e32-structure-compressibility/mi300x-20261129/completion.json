@@ -1,0 +1,472 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-11-29T14:10:23.878769+00:00",
+  "experiment": 32,
+  "counts": {
+    "pilot": {
+      "matrices": 21,
+      "codec_evaluations": 25872,
+      "source_contexts": 588
+    },
+    "confirmation": {
+      "matrices": 50,
+      "codec_evaluations": 18200,
+      "source_contexts": 1400
+    },
+    "full": {
+      "matrices": 16,
+      "codec_evaluations": 460,
+      "source_contexts": 46
+    },
+    "supplement": {
+      "matrices": 21,
+      "codec_evaluations": 3528,
+      "source_contexts": 588
+    }
+  },
+  "primary_decision": {
+    "status": "DOES-NOT-PASS",
+    "qualifying_families": [],
+    "panel_counts": {
+      "pilot": 21,
+      "confirmation": 50,
+      "full": 16
+    },
+    "question": ">=10% matched-rate operational gain, positive relevant shuffle interaction, full down projections, dev/heldout/external consistency",
+    "comparisons": [
+      {
+        "phase": "full",
+        "model": "llama2",
+        "split": "external-model-confirmation",
+        "projection": "down_proj",
+        "challenger": "dct16-trellis",
+        "all_at_cap": {
+          "count": 3,
+          "layers": [
+            1,
+            16,
+            30
+          ],
+          "mean": 0.001699645574632855,
+          "median": 0.004102658281008388,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.004292388963998564,
+            0.005288667406888742
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 3,
+          "layers": [
+            1,
+            16,
+            30
+          ],
+          "mean": 0.001699645574632855,
+          "median": 0.004102658281008388,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.004292388963998564,
+            0.005288667406888742
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 3057.101143900153,
+        "pooled_challenger_sse": 3051.8707476220898,
+        "pooled_original_energy": 44687.259265205015,
+        "pooled_baseline_nmse": 0.06841102350352718,
+        "pooled_challenger_nmse": 0.06829397904020437,
+        "matched_mean_global_interaction": -0.000292503156929691,
+        "passes_gain": false,
+        "passes_interaction": false
+      },
+      {
+        "phase": "full",
+        "model": "llama2",
+        "split": "external-model-confirmation",
+        "projection": "down_proj",
+        "challenger": "rht16-trellis",
+        "all_at_cap": {
+          "count": 3,
+          "layers": [
+            1,
+            16,
+            30
+          ],
+          "mean": 0.002076263161537863,
+          "median": 0.004538512531244133,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.004180957089179204,
+            0.005871234042548659
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 3,
+          "layers": [
+            1,
+            16,
+            30
+          ],
+          "mean": 0.002076263161537863,
+          "median": 0.004538512531244133,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.004180957089179204,
+            0.005871234042548659
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 3057.101143900153,
+        "pooled_challenger_sse": 3050.710428200854,
+        "pooled_original_energy": 44687.259265205015,
+        "pooled_baseline_nmse": 0.06841102350352718,
+        "pooled_challenger_nmse": 0.06826801371048143,
+        "matched_mean_global_interaction": -0.0002918598010081742,
+        "passes_gain": false,
+        "passes_interaction": false
+      },
+      {
+        "phase": "full",
+        "model": "smollm2",
+        "split": "development",
+        "projection": "down_proj",
+        "challenger": "dct16-trellis",
+        "all_at_cap": {
+          "count": 3,
+          "layers": [
+            0,
+            15,
+            29
+          ],
+          "mean": 0.021509439738567237,
+          "median": 0.02266150850336588,
+          "layer_cluster_bootstrap_mean_ci95": [
+            0.009240120849715587,
+            0.03262668986262023
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 3,
+          "layers": [
+            0,
+            15,
+            29
+          ],
+          "mean": 0.021509439738567237,
+          "median": 0.02266150850336588,
+          "layer_cluster_bootstrap_mean_ci95": [
+            0.009240120849715587,
+            0.03262668986262023
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 6432.451809492505,
+        "pooled_challenger_sse": 6295.764301145342,
+        "pooled_original_energy": 92138.66968308983,
+        "pooled_baseline_nmse": 0.06981272718194075,
+        "pooled_challenger_nmse": 0.06832922944079364,
+        "matched_mean_global_interaction": -0.003968483982154636,
+        "passes_gain": false,
+        "passes_interaction": false
+      },
+      {
+        "phase": "full",
+        "model": "smollm2",
+        "split": "development",
+        "projection": "down_proj",
+        "challenger": "rht16-trellis",
+        "all_at_cap": {
+          "count": 3,
+          "layers": [
+            0,
+            15,
+            29
+          ],
+          "mean": 0.021817257508723552,
+          "median": 0.024471278682188766,
+          "layer_cluster_bootstrap_mean_ci95": [
+            0.00844873648886495,
+            0.032531757355116944
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 3,
+          "layers": [
+            0,
+            15,
+            29
+          ],
+          "mean": 0.021817257508723552,
+          "median": 0.024471278682188766,
+          "layer_cluster_bootstrap_mean_ci95": [
+            0.00844873648886495,
+            0.032531757355116944
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 6432.451809492505,
+        "pooled_challenger_sse": 6294.032459838569,
+        "pooled_original_energy": 92138.66968308983,
+        "pooled_baseline_nmse": 0.06981272718194075,
+        "pooled_challenger_nmse": 0.06831043340962964,
+        "matched_mean_global_interaction": -0.004004781426642484,
+        "passes_gain": false,
+        "passes_interaction": false
+      },
+      {
+        "phase": "full",
+        "model": "smollm2",
+        "split": "heldout-development",
+        "projection": "down_proj",
+        "challenger": "dct16-trellis",
+        "all_at_cap": {
+          "count": 4,
+          "layers": [
+            5,
+            10,
+            20,
+            25
+          ],
+          "mean": 0.00807534085192999,
+          "median": 0.006612311412390372,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.0008872966023220424,
+            0.017037978306182026
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 4,
+          "layers": [
+            5,
+            10,
+            20,
+            25
+          ],
+          "mean": 0.00807534085192999,
+          "median": 0.006612311412390372,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.0008872966023220424,
+            0.017037978306182026
+          ],
+          "positive": 2,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 9056.453087032285,
+        "pooled_challenger_sse": 8982.593891265262,
+        "pooled_original_energy": 131570.79254473443,
+        "pooled_baseline_nmse": 0.06883330952006743,
+        "pooled_challenger_nmse": 0.06827194484073017,
+        "matched_mean_global_interaction": -0.0009252488014972668,
+        "passes_gain": false,
+        "passes_interaction": false
+      },
+      {
+        "phase": "full",
+        "model": "smollm2",
+        "split": "heldout-development",
+        "projection": "down_proj",
+        "challenger": "rht16-trellis",
+        "all_at_cap": {
+          "count": 4,
+          "layers": [
+            5,
+            10,
+            20,
+            25
+          ],
+          "mean": 0.0082219536234776,
+          "median": 0.0068378714241391575,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.0010872109832519156,
+            0.017531118230207112
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "matched": {
+          "count": 4,
+          "layers": [
+            5,
+            10,
+            20,
+            25
+          ],
+          "mean": 0.0082219536234776,
+          "median": 0.0068378714241391575,
+          "layer_cluster_bootstrap_mean_ci95": [
+            -0.0010872109832519156,
+            0.017531118230207112
+          ],
+          "positive": 3,
+          "caveat": "descriptive few-layer bootstrap; not population-level significance"
+        },
+        "pooled_baseline_sse": 9056.453087032285,
+        "pooled_challenger_sse": 8981.398033969852,
+        "pooled_original_energy": 131570.79254473443,
+        "pooled_baseline_nmse": 0.06883330952006743,
+        "pooled_challenger_nmse": 0.06826285576197431,
+        "matched_mean_global_interaction": -0.0009483527583531009,
+        "passes_gain": false,
+        "passes_interaction": false
+      }
+    ],
+    "scope": "bounded tested codec/geometry families; no incompressibility claim; H3 not measured"
+  },
+  "functional_status": "PASS",
+  "nll": {
+    "status": "PASS",
+    "matrix": "smollm2-l00-o-proj",
+    "dtype": "float16",
+    "sequence": 512,
+    "tokens": 4096,
+    "attention_mask": "all valid; no padding",
+    "label_count": 4088,
+    "bos": false,
+    "windows": "8 disjoint512-token windows; last token has no next target",
+    "text": "WikiText2 test; separate from activation calibration, previously exposed in earlier experiments",
+    "data_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "results": [
+      {
+        "codec": "dense",
+        "nll": 3.03710220844545,
+        "perplexity": 20.844751885790664,
+        "scored_tokens": 4088,
+        "seconds": 0.2051906480010075
+      },
+      {
+        "codec": "trellis-3inst-raw",
+        "nll": 3.0904552959882583,
+        "perplexity": 21.987086329408168,
+        "scored_tokens": 4088,
+        "seconds": 0.19934476600064954,
+        "projection_total_bpw": 2.0653211805555554
+      },
+      {
+        "codec": "rht16-trellis",
+        "nll": 3.0474489215768714,
+        "perplexity": 21.06154617393953,
+        "scored_tokens": 4088,
+        "seconds": 0.19779516200105718,
+        "projection_total_bpw": 2.0651765046296298
+      }
+    ],
+    "limitation": "one-layer replacement only; not full-model compression, full native QTIP, or inference timing"
+  },
+  "source_sha256": {
+    "experiments/evaluation/seedlm_model.py": "65240836a66f930acf12a4ef220a8c3c222826b269a06fc383fb2fae900a6a54",
+    "experiments/hardware/computational_frontier.py": "57fda4b46e9f29958f862e9f048b3e53fa7d06fce352cd9b0e3f70282d1b6d1a",
+    "experiments/manifests/weights.py": "4ad4ce6b0a89c36c7e9b01997d92ee8a5ff5efaea896ae77001ad2a0509f3582",
+    "experiments/reference/qtip/batched_trellis.py": "f21f906500279f99ea57a82cdb2fc10bf6ddc24eacbc8e2a4ea613175a517301",
+    "experiments/reference/qtip/codebooks.py": "ec6ba7b6bf496e3bc73ff5d863012fd3c9b69d7fced5599f1ebbb0656e5ed031",
+    "experiments/reference/qtip/tailbite.py": "a2a45e8fff09a6d7709a194f8be71fdabe36a1d3053b50ba6f03ed6a76811ade",
+    "experiments/reporting/pack_structure_artifacts.py": "6da71c71336ce9e1a554ee275c7ee9455efebb2b93eb5da34b893d1204b6d9be",
+    "experiments/structure/__init__.py": "78ceb4f5b329b4d6965271fccae0b91f2055bc9491ff4443d0ed8711d16af2cd",
+    "experiments/structure/analyze.py": "b048cc104ea81c41fc5261e458956f960edfd82a30c1441cecf7420ba692cd79",
+    "experiments/structure/audit_fast_encoder.py": "f080968b31baa9e5d8aecdefe418d689a905b186da5107c4ff77eda2970a17bc",
+    "experiments/structure/codecs.py": "a0b82dd4e15f06099bfeb382ca359393e35912d9c27ed103167fa466b3a88f7b",
+    "experiments/structure/decoder.py": "28b32373a28c645bbc10b124d74314b8a1b4a472af8c8064862c8a940128b629",
+    "experiments/structure/diagnostic_plots.py": "70767c4b30e54f4e5fd73f19df1c085a73a853e637fa94af05f5cc5dc43d6232",
+    "experiments/structure/diagnostics.py": "bd0adc8032b310a44dce7e348e663760f1acd6b59eea5a7b9c66e6e2cfff00a8",
+    "experiments/structure/encoding_probe.py": "4dca8097250a9b89364a35aeca0f3c56929e1869a832e91abb20f6f9bfe32e73",
+    "experiments/structure/fast_trellis.py": "4d72ef33ceed6d130b315176199f11ec2cbde25a1afc9eddd8fe3f1d00f9b0ed",
+    "experiments/structure/finalize.py": "6bfe4f4ce0a34356a9891f923baf418a95c6c96778b589e0dc469d302048e69a",
+    "experiments/structure/fixture_controls.py": "f9e9de8df7ad2a03c5db5e3f69f54db442a01764971edb0dc23f239d741688e1",
+    "experiments/structure/functional.py": "418c933375dd06d6cc8c3e4c42d564e2b77446fd8538854ee3bc1bba4f6c2cd5",
+    "experiments/structure/geometry_audit.py": "9ad2357b7e6ae544ac38f4deeaf96c7691188e1648b0688fc0a02f955efe46bb",
+    "experiments/structure/mathematical_audits.py": "7f9c710f4921c3dc625b1414cf3b4fc1faa019080fa93ecd414361494beb1bc9",
+    "experiments/structure/reference_audit.py": "0c48e65ba38150f95fecde1390ec072bd8e9ea4e55595755e00a21985c5471fd",
+    "experiments/structure/run_all.py": "56d0a8100d22f5aa378475734cadf6a28b7724db0c559eabbb070a8e5a2f2140",
+    "experiments/structure/scale_robustness.py": "bbd1def0c8bb2e030c0d32e9233afa5d435bfa54e54d1c132a34cfe564504cc1",
+    "experiments/structure/sources.py": "832fa9eb73bf507bac9a4d67942d17a8fbc4c093c5ffd8820a58b162145c8f4c",
+    "experiments/structure/storage.py": "eef7e7adce2491b80f4ec7cb6ddbaeca9c4e97c06f3e26056c5e1f1839ccf7af",
+    "experiments/structure/study.py": "31faf47639101b471a5c4c7b4fa0fb7a537d10f23224552a4ad28d8c56744bde",
+    "experiments/structure/supplement.py": "a12edf4506d27aa9dd442f558f6e3d5ddafcacc8a70cd660e62242a34796a6aa",
+    "experiments/structure/timing_metadata.py": "bff449715d99c92e409ce1fb6680a5bbcfa70b277db2746ccca07b92f9ecf283",
+    "experiments/structure/verify.py": "546f9a2a114af82c7e7cb9a199e67e28d82296f8ad97e98b5769603050fd7f3e",
+    "experiments/synthesis/computational.py": "82454f0339b21e88eb49348b2baa296ee58d71c0cc422afdb7a9aa46c7d775e3",
+    "experiments/synthesis/trellis_benchmark.py": "b43d5e4ad467a75f90e9331f20b4c364873e05615bce6e23573925b2b5f652c9"
+  },
+  "test_source_sha256": {
+    "tests/test_activation_scaling.py": "8343fa06d1dc2704344cdf2515fa7f27d2adcb538182297257d5b5c9a7f1499e",
+    "tests/test_codebooks.py": "d93f6a153624efbfefaa0c9005e9b3dd006610059264e6b574464ed3652e2644",
+    "tests/test_computational_synthesis.py": "8ab1e6e46b2af9d5431e50700c62cb19222a1a082ccd3db92accd5a3b31c06e6",
+    "tests/test_evaluator_contract.py": "d417167c16aa25d94c98f76c243bd16a5f6cb8a9117d0eaefe59b6389a89f565",
+    "tests/test_experiment.py": "5f9840cc7a949150c07775900bc186ef626e321c8940fdad59ac849c9a0826af",
+    "tests/test_experiments_13_18.py": "8ef3f4cc2cbd22595c20019ea4d81acb31de8caba9c8d872bbe687b1bbddd765",
+    "tests/test_followup.py": "7cbc1bd89a19d70ef48b52fe6fa9746730c0b7fb6a1923811720232d8c2d55db",
+    "tests/test_gpu_generator.py": "1c4400adf7a1ac208e5fc646eab4fc075abf53c517d2b5c9dc352145278d5735",
+    "tests/test_grouping_screen.py": "3f951fcd73d922e162fc614393c4503bc585f71f3efb78a3cafddf3fda4264ed",
+    "tests/test_indexed_generator.py": "ec73d6540b6d342006ef884698d8314f09ff6159187b83e2c5cdf780730e8b23",
+    "tests/test_int_controls.py": "8e5399678725944881084dd0b8da42e0d1c666f8c0439820a43864c6e0eb8673",
+    "tests/test_low_rate_training.py": "453ed014c8d2eed31380450ba1682bd1108b74f5f24793fd71647bd7b4043ac1",
+    "tests/test_miniature.py": "511e4abfbf5eff1692b5ae05b5769434f33328560971220408bc4d074a87c4aa",
+    "tests/test_qtip_batched_trellis.py": "88e6579f71545bed562c9fe87127eb07b929db9c67f5c3d032617072296259f5",
+    "tests/test_reference_parity.py": "38691b4ee1edb8c36ac6b0b1af97572b548ffd4991157bfe92f1c238204ebc28",
+    "tests/test_scalar_model.py": "fa69242fb4de36e78548fff725b69032e222f6408f354eda4216517963ddd17c",
+    "tests/test_seedlm.py": "b69a32f08ec42541f4a22205740e9424f12912e07539ab2bb6959bab5a1136a0",
+    "tests/test_structure_compression.py": "084bdd16016c4ddf4970a467c1176fa5944b14febf1ff53e900a72716caa7225",
+    "tests/test_surrogate.py": "db62850c2d7bb66c12c2868785b24ea041eb6ea1eba80c0303ba2a61c304b545",
+    "tests/test_synthesis.py": "48be580ad7f2e00db53244a863e0d2ac3f24aac697939d7010fa72c7cf4f479f",
+    "tests/test_training_oracle.py": "5d9653b1c0158fa63d20f4bf5a77a169454480f6f489c2a0e06d42630aed3720",
+    "tests/test_trellis.py": "b6120c4290263a6dc0eb3c8c70e944277eb2c7437c8026942d12ad04639657c1",
+    "tests/test_weighted_trellis.py": "ee74ffdec9a1e6f6be13017762864cb6ea9f3fcc4fdbf463590b888b96aabd8d"
+  },
+  "tests": {
+    "ran": 76,
+    "skipped": 1,
+    "seconds": 4.537,
+    "log_sha256": "4a6cbf7dc51829a2e5216df9f15a80287c0202139a57faff8029e1109cac7408",
+    "passed": 75
+  },
+  "tests_sha256": "084bdd16016c4ddf4970a467c1176fa5944b14febf1ff53e900a72716caa7225",
+  "software": {
+    "python": "3.13.18",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.9.1+rocm6.4",
+    "hip": "6.4.43484-123eb5128",
+    "triton": "3.5.1",
+    "packages": {
+      "transformers": "5.24.1",
+      "tokenizers": "0.23.3",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.11.2",
+      "safetensors": "0.8.0"
+    },
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "2"
+    }
+  },
+  "not_run": {
+    "further_dependency_synthesis": "not launched; requires predeclared operational criterion",
+    "full_model_quantization": "outside this geometry study",
+    "hardware_attribution": "experiment34 not run; no inference-speed claim",
+    "multi_seed_generator_search": "experiment31 numerical gate only; policy comparison not run",
+    "half_bit_payload": "unsupported",
+    "d8_k65536_vq": "deferred by bounded codec budget"
+  },
+  "post_freeze_development_scale_audit": {
+    "status": "PASS",
+    "baseline": "wide-trellis-e28b",
+    "baseline_nmse": 0.08010910983803789,
+    "baseline_bpw": 2.0730372299382718,
+    "rht_nmse": 0.07201054867579745,
+    "rht_bpw": 2.0651765046296298,
+    "rht_relative_gain": 0.10109413496934186,
+    "rate_matched": true,
+    "scope": "development-only sensitivity; original frozen primary results retained"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "tests": "all structure and synthesis numerical tests passed on GPU",
+  "gaussian_mean": {
+    "1mad": 0.0687622742380356,
+    "3inst-normalized": 0.06881516740619428,
+    "3inst-raw": 0.07447274137160123,
+    "e28a": 0.06858690050996956,
+    "e28b": 0.06826944164656742,
+    "e28c": 0.06838098667531375
+  },
+  "positive_controls": {
+    "hetero": {
+      "baseline": "scalar-global",
+      "challenger": "scalar-group256",
+      "relative_gains": [
+        0.33075026281417175,
+        0.3300855097122116,
+        0.3307747710603743,
+        0.3335215295312837,
+        0.32849599657334755
+      ],
+      "passed": true,
+      "comparison": "sensitivity gate; exact total rates in raw measurements; not all oracle baselines are rate-matched"
+    },
+    "ar-0.9": {
+      "baseline": "trellis-1mad",
+      "challenger": "klt-allocated",
+      "relative_gains": [
+        0.64734029747541,
+        0.6393971461244164,
+        0.6336674996467508,
+        0.64155366215717,
+        0.6548932252152326
+      ],
+      "passed": true,
+      "comparison": "sensitivity gate; exact total rates in raw measurements; not all oracle baselines are rate-matched"
+    },
+    "rank-2": {
+      "baseline": "trellis-1mad",
+      "challenger": "lowrank",
+      "relative_gains": [
+        0.9999999321294016,
+        0.9999999485509133,
+        0.9999999664348928,
+        0.9999999554078167,
+        0.9999999725536516
+      ],
+      "passed": true,
+      "comparison": "sensitivity gate; exact total rates in raw measurements; not all oracle baselines are rate-matched"
+    },
+    "gf16": {
+      "baseline": "trellis-1mad",
+      "challenger": "gf-oracle",
+      "relative_gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "passed": true,
+      "comparison": "sensitivity gate; exact total rates in raw measurements; not all oracle baselines are rate-matched"
+    },
+    "tilecopy": {
+      "baseline": "trellis-1mad",
+      "challenger": "predict-reset4",
+      "relative_gains": [
+        0.19161244761874488,
+        0.18233097000455645,
+        0.18840595490233158,
+        0.1824724335148081,
+        0.18487746212322131
+      ],
+      "passed": true,
+      "comparison": "sensitivity gate; exact total rates in raw measurements; not all oracle baselines are rate-matched"
+    }
+  },
+  "caveat": "no independent generator author; source and decoder modules separate and known cases exhaustively verified"
+}

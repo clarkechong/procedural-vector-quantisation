@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "batch": 128,
+      "times_seconds": [
+        3.405870425000103,
+        3.427135793999696
+      ],
+      "median_tiles_per_second": 1198.886659464965,
+      "peak_gpu_allocated_bytes": 736629760,
+      "exact_path_parity": true
+    },
+    {
+      "batch": 512,
+      "times_seconds": [
+        2.892883537000671,
+        2.8190216229995713
+      ],
+      "median_tiles_per_second": 1434.1974823685016,
+      "peak_gpu_allocated_bytes": 2920566784,
+      "exact_path_parity": true
+    },
+    {
+      "batch": 2048,
+      "times_seconds": [
+        3.1197735790010483,
+        2.841050394999911
+      ],
+      "median_tiles_per_second": 1374.3066454789898,
+      "peak_gpu_allocated_bytes": 11656314880,
+      "exact_path_parity": true
+    },
+    {
+      "batch": 4096,
+      "times_seconds": [
+        3.336281664998751,
+        2.835465259000557
+      ],
+      "median_tiles_per_second": 1327.3389367514058,
+      "peak_gpu_allocated_bytes": 23308173312,
+      "exact_path_parity": true
+    }
+  ],
+  "target_seed": 320088,
+  "vectors": 4096,
+  "implementation": "unchanged validated torch two-pass QTIP encoder",
+  "claim": "offline encoding throughput only; does not measure GPU saturation or inference"
+}

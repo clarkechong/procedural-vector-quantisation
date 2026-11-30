@@ -1,0 +1,210 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "map": "1mad",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "1mad",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "1mad",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "1mad",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-normalized",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-normalized",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-normalized",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-normalized",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-raw",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-raw",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-raw",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "3inst-raw",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28a",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28a",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28a",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28a",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28b",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28b",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28b",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28b",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28c",
+      "stride": 1,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28c",
+      "stride": 2,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28c",
+      "stride": 3,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    },
+    {
+      "map": "e28c",
+      "stride": 4,
+      "vectors": 17,
+      "exact_gpu_paths": 17,
+      "cpu_exact_paths": 1
+    }
+  ],
+  "timings": [
+    {
+      "batch": 128,
+      "seconds": [
+        0.3147576659994229,
+        0.3160437129990896
+      ],
+      "tiles_per_second": 12986.655186147456,
+      "exact_paths": 4096
+    },
+    {
+      "batch": 512,
+      "seconds": [
+        0.2902010230009182,
+        0.2905315560001327
+      ],
+      "tiles_per_second": 14106.320699437074,
+      "exact_paths": 4096
+    },
+    {
+      "batch": 2048,
+      "seconds": [
+        0.33268137799859687,
+        0.33317958199950226
+      ],
+      "tiles_per_second": 12302.86875509774,
+      "exact_paths": 4096
+    }
+  ],
+  "implementation": "same two-pass midpoint trellis; fused state transition/error updates; FP16 targets, FP32 cost; FMA disabled",
+  "source_sha256": "4d72ef33ceed6d130b315176199f11ec2cbde25a1afc9eddd8fe3f1d00f9b0ed",
+  "seeds": [
+    320087
+  ],
+  "cpu_path_checks": 24,
+  "gpu_small_path_checks": 408,
+  "claim": "offline encoder acceleration only; no inference or GPU-saturation claim"
+}

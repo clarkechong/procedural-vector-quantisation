@@ -1,0 +1,771 @@
+{
+  "status": "complete",
+  "selection_sha256": "c6c71e8ff7cddea46dc5197347fc92874181f9c288ee45b2ebaad62eab916047",
+  "item": {
+    "id": "llama2-l30-down-proj",
+    "model": "llama2",
+    "layer": 30,
+    "projection": "down_proj",
+    "split": "external-model-confirmation",
+    "tensor": "model.layers.30.mlp.down_proj.weight",
+    "shape": [
+      4096,
+      11008
+    ],
+    "source_dtype": "F16",
+    "tensor_raw_sha256": "d40ed70150e679cc1d4f9f01fc30f04f2a6c059b36d2583a3e8ad838f3279697",
+    "train": {
+      "rows": [
+        0,
+        32
+      ],
+      "columns": [
+        5248,
+        5760
+      ]
+    },
+    "test": {
+      "rows": [
+        3968,
+        4096
+      ],
+      "columns": [
+        5248,
+        5760
+      ]
+    },
+    "guard_rows": 3936,
+    "pilot_shape": [
+      128,
+      512
+    ],
+    "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+  },
+  "source": "global",
+  "seed": 320103,
+  "results": [
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-1mad",
+      "sse": 1110.6031160890448,
+      "energy": 15931.898437254968,
+      "nmse": 0.06970940220733665,
+      "mse": 2.4631480640345834e-05,
+      "centered_variance_nmse": 0.069709402521609,
+      "max_abs_error": 1.00439453125,
+      "p99_abs_error": 0.01264190673828125,
+      "row_nmse_median": 0.06884018793422712,
+      "row_nmse_p95": 0.07244953689949016,
+      "total_bytes": 11624568,
+      "total_bpw": 2.0625212913335758,
+      "bytes_by_category": {
+        "header": 120,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "1mad",
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 39.97322263500246,
+      "decode_seconds": 0.7281751100017573,
+      "decode_and_score_seconds": 2.166994909002824,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-1mad.bin",
+      "sha256": "e894cdf7fccea2dee3ad4e68d1c5fbedea0a442bb28db9b1a3e36141590415c8",
+      "decoded_sha256": "c1cd49a87332e69b420f4cc2f0997c44bd6470ef22ff736928ff90ab5cc369e0",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-3inst-normalized",
+      "sse": 1107.852542318651,
+      "energy": 15931.898437254968,
+      "nmse": 0.06953675650656055,
+      "mse": 2.45704771156899e-05,
+      "centered_variance_nmse": 0.06953675682005454,
+      "max_abs_error": 1.01220703125,
+      "p99_abs_error": 0.012603759765625,
+      "row_nmse_median": 0.06865561204432222,
+      "row_nmse_p95": 0.07224009345696863,
+      "total_bytes": 11624580,
+      "total_bpw": 2.062523420466933,
+      "bytes_by_category": {
+        "header": 132,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-normalized",
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.12359702200047,
+      "decode_seconds": 0.7901282480015652,
+      "decode_and_score_seconds": 2.523403409999446,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-3inst-normalized.bin",
+      "sha256": "5392c84c483c93743c02cb6c707492a7982392e78484890525007010001ec908",
+      "decoded_sha256": "03d8ef33fd9b8be848c36ff291b313c8890e74bad16e3c378f04324939329e13",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-3inst-raw",
+      "sse": 1134.3565191891103,
+      "energy": 15931.898437254968,
+      "nmse": 0.07120033583295661,
+      "mse": 2.5158294837177857e-05,
+      "centered_variance_nmse": 0.07120033615395055,
+      "max_abs_error": 0.94091796875,
+      "p99_abs_error": 0.0126953125,
+      "row_nmse_median": 0.07046022888699806,
+      "row_nmse_p95": 0.07340781889902143,
+      "total_bytes": 11624573,
+      "total_bpw": 2.0625221784724745,
+      "bytes_by_category": {
+        "header": 125,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-raw",
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.03212215799795,
+      "decode_seconds": 0.817923319998954,
+      "decode_and_score_seconds": 2.3528328359971056,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-3inst-raw.bin",
+      "sha256": "e217463bfdbde41e87714f22546e003a71b9af183a086d80bd821811542874b8",
+      "decoded_sha256": "39c7036b235a01514ab494194242b5757c0ea5602b40d21a56ea755124618156",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28a",
+      "sse": 1106.678822996361,
+      "energy": 15931.898437254968,
+      "nmse": 0.06946308547941256,
+      "mse": 2.454444581400763e-05,
+      "centered_variance_nmse": 0.06946308579257442,
+      "max_abs_error": 1.003173828125,
+      "p99_abs_error": 0.01263427734375,
+      "row_nmse_median": 0.06861293642228664,
+      "row_nmse_p95": 0.07196481118218419,
+      "total_bytes": 11624786,
+      "total_bpw": 2.062559970589571,
+      "bytes_by_category": {
+        "header": 338,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "byte-mad",
+          "ops": [
+            {
+              "args": [
+                "s",
+                3524752967,
+                3694995333
+              ],
+              "code": "MAD"
+            },
+            {
+              "args": [
+                "r0"
+              ],
+              "code": "BYTESUM"
+            },
+            {
+              "args": [
+                "r1"
+              ],
+              "code": "UTOF"
+            },
+            {
+              "args": [
+                "r2",
+                510.0
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r3",
+                147.800537109375
+              ],
+              "code": "FDIV"
+            }
+          ]
+        },
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.3437563960033,
+      "decode_seconds": 0.7718522460017994,
+      "decode_and_score_seconds": 2.253161396998621,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-e28a.bin",
+      "sha256": "9c7eddd6edf7e783e18b3fd6211c194b0e40fb2cf2152c5e1400fc7d891d4a32",
+      "decoded_sha256": "aacf67b0a725a79f71d39625c620ab379e8372617d9f912c28c3cad7b8e3fa70",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28b",
+      "sse": 1098.902887654404,
+      "energy": 15931.898437254968,
+      "nmse": 0.0689750121105933,
+      "mse": 2.4371987446062042e-05,
+      "centered_variance_nmse": 0.06897501242155478,
+      "max_abs_error": 1.010498046875,
+      "p99_abs_error": 0.0125579833984375,
+      "row_nmse_median": 0.06810762477200161,
+      "row_nmse_p95": 0.0716589935401008,
+      "total_bytes": 11624893,
+      "total_bpw": 2.0625789553620093,
+      "bytes_by_category": {
+        "header": 445,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "float-fields",
+          "ops": [
+            {
+              "args": [
+                "s",
+                2741443579,
+                324001885
+              ],
+              "code": "MAD"
+            },
+            {
+              "args": [
+                "r0",
+                2414579700
+              ],
+              "code": "AND"
+            },
+            {
+              "args": [
+                "r1",
+                719203459
+              ],
+              "code": "XOR"
+            },
+            {
+              "args": [
+                "r2"
+              ],
+              "code": "BITCAST_F16X2"
+            },
+            {
+              "args": [
+                "r3"
+              ],
+              "code": "HADD"
+            },
+            {
+              "args": [
+                "r4",
+                0.00016660615801811218
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r5",
+                13.010785908999052
+              ],
+              "code": "FMUL"
+            }
+          ]
+        },
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.108271744000376,
+      "decode_seconds": 0.7771899719991779,
+      "decode_and_score_seconds": 2.3178753550018882,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-e28b.bin",
+      "sha256": "f29337a76dc14d016b6fce67f7aa3b1eab67df6ce6196bac527c9e17b94ff970",
+      "decoded_sha256": "157631acf95193b10b2047cd5f396b862aedfb1a9f8c4f27a667d41e96736510",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28c",
+      "sse": 1104.507852874925,
+      "energy": 15931.898437254968,
+      "nmse": 0.06932681985294085,
+      "mse": 2.4496297012926258e-05,
+      "centered_variance_nmse": 0.06932682016548838,
+      "max_abs_error": 0.993896484375,
+      "p99_abs_error": 0.012603759765625,
+      "row_nmse_median": 0.0684701292624166,
+      "row_nmse_p95": 0.07192475853701644,
+      "total_bytes": 11624877,
+      "total_bpw": 2.062576116517533,
+      "bytes_by_category": {
+        "header": 429,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "general-dag",
+          "ops": [
+            {
+              "args": [
+                "s",
+                1580707412
+              ],
+              "code": "SUB"
+            },
+            {
+              "args": [
+                "r0",
+                382949769
+              ],
+              "code": "MUL"
+            },
+            {
+              "args": [
+                "r1"
+              ],
+              "code": "BYTESUM"
+            },
+            {
+              "args": [
+                "r2"
+              ],
+              "code": "F16LO"
+            },
+            {
+              "args": [
+                "r3",
+                -0.7421875
+              ],
+              "code": "FDIV"
+            },
+            {
+              "args": [
+                "r4",
+                -4.076663601215724e-05
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r5",
+                85323.86768162524
+              ],
+              "code": "FMUL"
+            }
+          ]
+        },
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.202102680999815,
+      "decode_seconds": 0.7839719590010645,
+      "decode_and_score_seconds": 2.302330483998958,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-trellis-e28c.bin",
+      "sha256": "60ef142af23a0f1bb340b946c218795f2c523a71893db4b465e56f70617c035a",
+      "decoded_sha256": "595d787ca08301ada80ebbd26f98b92af7bfc99e0e1e6d6a1e9ef43076def520",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "scalar-fitted-b2-g256",
+      "sse": 1934.812060854285,
+      "energy": 15931.898437254968,
+      "nmse": 0.12144265596935659,
+      "mse": 4.291117603511111e-05,
+      "centered_variance_nmse": 0.12144265651685904,
+      "max_abs_error": 1.200927734375,
+      "p99_abs_error": 0.0202789306640625,
+      "row_nmse_median": 0.12039210397007989,
+      "row_nmse_p95": 0.12697205202993062,
+      "total_bytes": 11624607,
+      "total_bpw": 2.062528211016988,
+      "bytes_by_category": {
+        "header": 151,
+        "dictionary": 8,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 256,
+        "learned": true,
+        "shape": [
+          4096,
+          11008
+        ],
+        "symmetric": false
+      },
+      "encode_seconds": 10.335664674999862,
+      "decode_seconds": 0.6182121249985357,
+      "decode_and_score_seconds": 2.027045768998505,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-scalar-fitted-b2-g256.bin",
+      "sha256": "faf1910e5fb3b6c1b7439b90df4bebdf185b90b349440ec77155d8d80861c219",
+      "decoded_sha256": "ea4cbd83e461f9c189fe80023095ecd1bd1b370be3483111675a773d052035e2",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 79691776,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "vq-adapted",
+      "sse": 1637.6831888439667,
+      "energy": 15931.898437254968,
+      "nmse": 0.10279272086083772,
+      "mse": 3.6321311525832034e-05,
+      "centered_variance_nmse": 0.10279272132426027,
+      "max_abs_error": 1.246612548828125,
+      "p99_abs_error": 0.01641845703125,
+      "row_nmse_median": 0.10180586931151897,
+      "row_nmse_p95": 0.10661327530054902,
+      "total_bytes": 11274323,
+      "total_bpw": 2.0003780985987465,
+      "bytes_by_category": {
+        "header": 83,
+        "dictionary": 2048,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "vq",
+        "d": 4,
+        "k": 256,
+        "shape": [
+          4096,
+          11008
+        ]
+      },
+      "encode_seconds": 0.8582137479970697,
+      "decode_seconds": 0.4873837849991105,
+      "decode_and_score_seconds": 1.935597895997489,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-vq-adapted.bin",
+      "sha256": "3fc5b12b361c9b7fddda79ee362b4a43d19cdbe5f995617c618013d9bb0d0c9e",
+      "decoded_sha256": "730362610307d19c7723c145fc7f58c0bec9101a11716c09393f99cec41a31fd",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 147067904,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "rht16-trellis",
+      "sse": 1087.2724068201317,
+      "energy": 15931.898437254968,
+      "nmse": 0.06824499987256173,
+      "mse": 2.4114041147013192e-05,
+      "centered_variance_nmse": 0.06824500018023208,
+      "max_abs_error": 0.5,
+      "p99_abs_error": 0.0126495361328125,
+      "row_nmse_median": 0.06823382923192833,
+      "row_nmse_p95": 0.0703998496301333,
+      "total_bytes": 11624567,
+      "total_bpw": 2.0625211139057957,
+      "bytes_by_category": {
+        "header": 119,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "rht16",
+        "map": "1mad",
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.358657587999915,
+      "decode_seconds": 0.9395839349999733,
+      "decode_and_score_seconds": 2.43592557699958,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-rht16-trellis.bin",
+      "sha256": "90b514791bf88ce32402305826c8818646d3dfa5106294727c20875e71135b98",
+      "decoded_sha256": "8b3b583b870dca92ec1ad4b49d6f21eacadc7b3570c89514b731235e80ce9561",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "llama2-l30-down-proj",
+      "source": "global",
+      "seed": 320103,
+      "split": "external-model-confirmation",
+      "model": "llama2",
+      "layer": 30,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "dct16-trellis",
+      "sse": 1087.8196119756274,
+      "energy": 15931.898437254968,
+      "nmse": 0.0682793463854805,
+      "mse": 2.4126177321492294e-05,
+      "centered_variance_nmse": 0.0682793466933057,
+      "max_abs_error": 0.53564453125,
+      "p99_abs_error": 0.0126495361328125,
+      "row_nmse_median": 0.06824192385487073,
+      "row_nmse_p95": 0.07039523906342317,
+      "total_bytes": 11624567,
+      "total_bpw": 2.0625211139057957,
+      "bytes_by_category": {
+        "header": 119,
+        "scale": 352256,
+        "payload": 11272192
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "dct16",
+        "map": "1mad",
+        "shape": [
+          4096,
+          11008
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 40.424562095999136,
+      "decode_seconds": 0.9979645460007305,
+      "decode_and_score_seconds": 2.521437698000227,
+      "decode_timing_version": 2,
+      "input_shape": [
+        4096,
+        11008
+      ],
+      "elements": 45088768,
+      "stream": "streams/llama2-l30-down-proj-full/global-320103-dct16-trellis.bin",
+      "sha256": "8d0ccc5f97b70b7e63f3c0ecedb686a8151c980d30ce10a7e10059e3e369c2a6",
+      "decoded_sha256": "c35efe43b47c90b88c94fd9b9874b906246a686628a2ebff83c95c83c408933e",
+      "decoder_numeric_buffer_estimate_bytes": 2885943296,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    }
+  ]
+}

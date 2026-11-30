@@ -1,0 +1,771 @@
+{
+  "status": "complete",
+  "selection_sha256": "c6c71e8ff7cddea46dc5197347fc92874181f9c288ee45b2ebaad62eab916047",
+  "item": {
+    "id": "smollm2-l00-down-proj",
+    "model": "smollm2",
+    "layer": 0,
+    "projection": "down_proj",
+    "split": "development",
+    "tensor": "model.layers.0.mlp.down_proj.weight",
+    "shape": [
+      576,
+      1536
+    ],
+    "source_dtype": "BF16",
+    "tensor_raw_sha256": "cd82c901faa31baba56e78a44a7defc4cb8295084678bad85a3919860b560e74",
+    "train": {
+      "rows": [
+        0,
+        32
+      ],
+      "columns": [
+        512,
+        1024
+      ]
+    },
+    "test": {
+      "rows": [
+        448,
+        576
+      ],
+      "columns": [
+        512,
+        1024
+      ]
+    },
+    "guard_rows": 416,
+    "pilot_shape": [
+      128,
+      512
+    ],
+    "previously_exposed": "all public checkpoints; dev layers and layer11 have explicit prior exposure; other layers are new experiment confirmation, not blind research"
+  },
+  "source": "global",
+  "seed": 320102,
+  "results": [
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-1mad",
+      "sse": 2583.515430910341,
+      "energy": 32764.34870384513,
+      "nmse": 0.07885142031244305,
+      "mse": 0.0029200975555536803,
+      "centered_variance_nmse": 0.07885145894230992,
+      "max_abs_error": 1.93212890625,
+      "p99_abs_error": 0.138916015625,
+      "row_nmse_median": 0.07656630929040784,
+      "row_nmse_p95": 0.09154531398730592,
+      "total_bytes": 228210,
+      "total_bpw": 2.0635308159722223,
+      "bytes_by_category": {
+        "header": 114,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "1mad",
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4361145549992216,
+      "decode_seconds": 0.009215792999384576,
+      "decode_and_score_seconds": 0.019061294000493945,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-1mad.bin",
+      "sha256": "e26f939adeb793db2469e4ac819d576446126b14bcea989e6f0b06614816de5b",
+      "decoded_sha256": "3cd64a1093429353a3065157521d4524f5d7c4b0030cb9a39e30aa5eff2a800c",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-3inst-normalized",
+      "sse": 2525.993334514361,
+      "energy": 32764.34870384513,
+      "nmse": 0.07709578961409104,
+      "mse": 0.0028550814418248616,
+      "centered_variance_nmse": 0.07709582738386206,
+      "max_abs_error": 1.9375,
+      "p99_abs_error": 0.13623046875,
+      "row_nmse_median": 0.07502458807674171,
+      "row_nmse_p95": 0.08951691099458838,
+      "total_bytes": 228222,
+      "total_bpw": 2.0636393229166665,
+      "bytes_by_category": {
+        "header": 126,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-normalized",
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.417578863000017,
+      "decode_seconds": 0.01031508699998085,
+      "decode_and_score_seconds": 0.027626461000181735,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-3inst-normalized.bin",
+      "sha256": "dd313cfce80a41f3c96b873aefdb316c104e427815105a8b1eff166b82e5f7a9",
+      "decoded_sha256": "2cd7aeae9b3d465b046a5d9370da4232542ac2013445c7232d718d8071215d3f",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-3inst-raw",
+      "sse": 2510.2696160244227,
+      "energy": 32764.34870384513,
+      "nmse": 0.07661588633165245,
+      "mse": 0.0028373092267347804,
+      "centered_variance_nmse": 0.07661592386631545,
+      "max_abs_error": 1.7197265625,
+      "p99_abs_error": 0.136474609375,
+      "row_nmse_median": 0.0749849395165205,
+      "row_nmse_p95": 0.08695674229034611,
+      "total_bytes": 228215,
+      "total_bpw": 2.063576027199074,
+      "bytes_by_category": {
+        "header": 119,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": "3inst-raw",
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4115787339997041,
+      "decode_seconds": 0.009529585000564111,
+      "decode_and_score_seconds": 0.027761793000536272,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-3inst-raw.bin",
+      "sha256": "68b0219802f0c2763aa357cf0b242e2ff4ec843c8a20a105dee07f42d0cae7a7",
+      "decoded_sha256": "580f1c27c8d8bdfd13377492b7112186a43723b0114ae00e14ed760fb42d7568",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28a",
+      "sse": 2572.3499579938857,
+      "energy": 32764.34870384513,
+      "nmse": 0.07851063914760503,
+      "mse": 0.0029074774373303285,
+      "centered_variance_nmse": 0.07851067761052082,
+      "max_abs_error": 1.93994140625,
+      "p99_abs_error": 0.138671875,
+      "row_nmse_median": 0.07649697779278217,
+      "row_nmse_p95": 0.0910626266580919,
+      "total_bytes": 228428,
+      "total_bpw": 2.065502025462963,
+      "bytes_by_category": {
+        "header": 332,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "byte-mad",
+          "ops": [
+            {
+              "args": [
+                "s",
+                3524752967,
+                3694995333
+              ],
+              "code": "MAD"
+            },
+            {
+              "args": [
+                "r0"
+              ],
+              "code": "BYTESUM"
+            },
+            {
+              "args": [
+                "r1"
+              ],
+              "code": "UTOF"
+            },
+            {
+              "args": [
+                "r2",
+                510.0
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r3",
+                147.800537109375
+              ],
+              "code": "FDIV"
+            }
+          ]
+        },
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4327169930002128,
+      "decode_seconds": 0.009167231000901666,
+      "decode_and_score_seconds": 0.0236243529998319,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-e28a.bin",
+      "sha256": "c43a593d102a836c8426868179002afe5748c4621d38a4bf79914165fb393c36",
+      "decoded_sha256": "67795c958bdb9e9a7034a57d89675b738796f16807d48f30c3369b14d3225053",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28b",
+      "sse": 2502.3342683964156,
+      "energy": 32764.34870384513,
+      "nmse": 0.07637369175303486,
+      "mse": 0.0028283400566908273,
+      "centered_variance_nmse": 0.07637372916904504,
+      "max_abs_error": 1.93603515625,
+      "p99_abs_error": 0.13580322265625,
+      "row_nmse_median": 0.07421600481462388,
+      "row_nmse_p95": 0.08853355735307164,
+      "total_bytes": 228535,
+      "total_bpw": 2.0664695457175926,
+      "bytes_by_category": {
+        "header": 439,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "float-fields",
+          "ops": [
+            {
+              "args": [
+                "s",
+                2741443579,
+                324001885
+              ],
+              "code": "MAD"
+            },
+            {
+              "args": [
+                "r0",
+                2414579700
+              ],
+              "code": "AND"
+            },
+            {
+              "args": [
+                "r1",
+                719203459
+              ],
+              "code": "XOR"
+            },
+            {
+              "args": [
+                "r2"
+              ],
+              "code": "BITCAST_F16X2"
+            },
+            {
+              "args": [
+                "r3"
+              ],
+              "code": "HADD"
+            },
+            {
+              "args": [
+                "r4",
+                0.00016660615801811218
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r5",
+                13.010785908999052
+              ],
+              "code": "FMUL"
+            }
+          ]
+        },
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4342175310011953,
+      "decode_seconds": 0.009398710999448667,
+      "decode_and_score_seconds": 0.023098792000382673,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-e28b.bin",
+      "sha256": "b5f8bb0779221377a1f43eb512f9324c0f11ad096e2050dbfed4534be7c00e1e",
+      "decoded_sha256": "3f6ba3178df5d0ae88b967970ce42fa434e079430a16ebf30eb0e7dc674d8b08",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "trellis-e28c",
+      "sse": 2563.4554986192006,
+      "energy": 32764.34870384513,
+      "nmse": 0.07823917153947152,
+      "mse": 0.002897424201817492,
+      "centered_variance_nmse": 0.07823920986939341,
+      "max_abs_error": 1.90283203125,
+      "p99_abs_error": 0.138427734375,
+      "row_nmse_median": 0.076113695545817,
+      "row_nmse_p95": 0.09057200610178259,
+      "total_bytes": 228519,
+      "total_bpw": 2.0663248697916665,
+      "bytes_by_category": {
+        "header": 423,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "native",
+        "map": {
+          "label": "general-dag",
+          "ops": [
+            {
+              "args": [
+                "s",
+                1580707412
+              ],
+              "code": "SUB"
+            },
+            {
+              "args": [
+                "r0",
+                382949769
+              ],
+              "code": "MUL"
+            },
+            {
+              "args": [
+                "r1"
+              ],
+              "code": "BYTESUM"
+            },
+            {
+              "args": [
+                "r2"
+              ],
+              "code": "F16LO"
+            },
+            {
+              "args": [
+                "r3",
+                -0.7421875
+              ],
+              "code": "FDIV"
+            },
+            {
+              "args": [
+                "r4",
+                -4.076663601215724e-05
+              ],
+              "code": "FSUB"
+            },
+            {
+              "args": [
+                "r5",
+                85323.86768162524
+              ],
+              "code": "FMUL"
+            }
+          ]
+        },
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4214979199987283,
+      "decode_seconds": 0.009323939999376307,
+      "decode_and_score_seconds": 0.025145927000266965,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-trellis-e28c.bin",
+      "sha256": "b6d7ee4aeb3b810a7f154620780fe8d609d7b9baaecff6a524f6b1010cf6a9c7",
+      "decoded_sha256": "37b7bce76987e931ef1e58cdcc3f52f144a2ba620c028f7a8420ea1e591c2d6b",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "scalar-fitted-b2-g256",
+      "sse": 5391.706380379817,
+      "energy": 32764.34870384513,
+      "nmse": 0.16456015741729246,
+      "mse": 0.006094141507048224,
+      "centered_variance_nmse": 0.16456023803647407,
+      "max_abs_error": 2.413818359375,
+      "p99_abs_error": 0.26513671875,
+      "row_nmse_median": 0.16185467221190952,
+      "row_nmse_p95": 0.18997130909585722,
+      "total_bytes": 228249,
+      "total_bpw": 2.0638834635416665,
+      "bytes_by_category": {
+        "header": 145,
+        "dictionary": 8,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "bits": 2,
+        "codec": "scalar",
+        "geometry": "native",
+        "group": 256,
+        "learned": true,
+        "shape": [
+          576,
+          1536
+        ],
+        "symmetric": false
+      },
+      "encode_seconds": 0.08814365599937446,
+      "decode_seconds": 0.007253158999446896,
+      "decode_and_score_seconds": 0.022365925999110914,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-scalar-fitted-b2-g256.bin",
+      "sha256": "6f652082064b74291b5f6952c9294aec82fd44b523e5313cf543e8a7bd136c96",
+      "decoded_sha256": "50413efd7c9d4b1456cde321931961e3451798849f95a334b5f7720c2c491ace",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 79691776,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "vq-adapted",
+      "sse": 3544.869934650237,
+      "energy": 32764.34870384513,
+      "nmse": 0.10819290096965124,
+      "mse": 0.004006697969394528,
+      "centered_variance_nmse": 0.10819295397411641,
+      "max_abs_error": 1.7802734375,
+      "p99_abs_error": 0.18701171875,
+      "row_nmse_median": 0.10745966379593319,
+      "row_nmse_p95": 0.11714718093258106,
+      "total_bytes": 223311,
+      "total_bpw": 2.0192328559027777,
+      "bytes_by_category": {
+        "header": 79,
+        "dictionary": 2048,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "vq",
+        "d": 4,
+        "k": 256,
+        "shape": [
+          576,
+          1536
+        ]
+      },
+      "encode_seconds": 0.04444078099913895,
+      "decode_seconds": 0.007143019000068307,
+      "decode_and_score_seconds": 0.024385692000578274,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-vq-adapted.bin",
+      "sha256": "2060faf5b301fa35e69e4e77850285b0753256c35dbdac1d0b585caffa2a9dc5",
+      "decoded_sha256": "d229a999020d8180b6621965b5e815e648f50f176a63392f9c8b5d62293b0aa4",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 147067904,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "rht16-trellis",
+      "sse": 2236.7592331103424,
+      "energy": 32764.34870384513,
+      "nmse": 0.06826808166792105,
+      "mse": 0.002528165727528147,
+      "centered_variance_nmse": 0.06826811511293568,
+      "max_abs_error": 0.3056640625,
+      "p99_abs_error": 0.12982177734375,
+      "row_nmse_median": 0.0681819760378301,
+      "row_nmse_p95": 0.0751143423944602,
+      "total_bytes": 228209,
+      "total_bpw": 2.0635217737268516,
+      "bytes_by_category": {
+        "header": 113,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "rht16",
+        "map": "1mad",
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.4360734060010145,
+      "decode_seconds": 0.010143202000108431,
+      "decode_and_score_seconds": 0.022345236999171902,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-rht16-trellis.bin",
+      "sha256": "fb336c74bbc9177882a7a947bdf387a7e4ab93e61bb64f45058f217c441c90bc",
+      "decoded_sha256": "e363897f8440851eb2278afe83a98d5545df3cd75ca00c4485291d9cc7928dbd",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    },
+    {
+      "matrix": "smollm2-l00-down-proj",
+      "source": "global",
+      "seed": 320102,
+      "split": "development",
+      "model": "smollm2",
+      "layer": 0,
+      "projection": "down_proj",
+      "coverage": "full",
+      "codec": "dct16-trellis",
+      "sse": 2242.227586562335,
+      "energy": 32764.34870384513,
+      "nmse": 0.0684349811690044,
+      "mse": 0.0025343465017387506,
+      "centered_variance_nmse": 0.06843501469578428,
+      "max_abs_error": 0.31640625,
+      "p99_abs_error": 0.1300048828125,
+      "row_nmse_median": 0.06843418404663831,
+      "row_nmse_p95": 0.07491919481158393,
+      "total_bytes": 228209,
+      "total_bpw": 2.0635217737268516,
+      "bytes_by_category": {
+        "header": 113,
+        "scale": 6912,
+        "payload": 221184
+      },
+      "metadata": {
+        "codec": "trellis",
+        "geometry": "dct16",
+        "map": "1mad",
+        "shape": [
+          576,
+          1536
+        ],
+        "stride": 2
+      },
+      "encode_seconds": 1.455339198000729,
+      "decode_seconds": 0.013053574999503326,
+      "decode_and_score_seconds": 0.032253224999294616,
+      "decode_timing_version": 2,
+      "input_shape": [
+        576,
+        1536
+      ],
+      "elements": 884736,
+      "stream": "streams/smollm2-l00-down-proj-full/global-320102-dct16-trellis.bin",
+      "sha256": "a1e6953e5bd5fa3ba5e77081c0fcef11f487b1e1a0a94d5a0684d9c6fcc1b04e",
+      "decoded_sha256": "a7e89868d071e831199365c7dc2b6cd09ffa9777d05da554d4b243b5ec2fa9e1",
+      "decoder_numeric_buffer_estimate_bytes": 56885248,
+      "decoder_memory_estimate": "loose numeric-buffer estimate; interpreter memory separately measured by clean decoder process",
+      "encode_peak_gpu_allocated_bytes": 2523664384,
+      "feasible_caps": [
+        2.1,
+        3.1,
+        4.1
+      ],
+      "adaptation": "matrix-adapted; complete parameter/stream costs charged"
+    }
+  ]
+}

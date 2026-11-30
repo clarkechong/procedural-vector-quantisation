@@ -1,0 +1,299 @@
+{
+  "status": "DOES-NOT-PASS",
+  "qualifying_families": [],
+  "panel_counts": {
+    "pilot": 21,
+    "confirmation": 50,
+    "full": 16
+  },
+  "question": ">=10% matched-rate operational gain, positive relevant shuffle interaction, full down projections, dev/heldout/external consistency",
+  "comparisons": [
+    {
+      "phase": "full",
+      "model": "llama2",
+      "split": "external-model-confirmation",
+      "projection": "down_proj",
+      "challenger": "dct16-trellis",
+      "all_at_cap": {
+        "count": 3,
+        "layers": [
+          1,
+          16,
+          30
+        ],
+        "mean": 0.001699645574632855,
+        "median": 0.004102658281008388,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.004292388963998564,
+          0.005288667406888742
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 3,
+        "layers": [
+          1,
+          16,
+          30
+        ],
+        "mean": 0.001699645574632855,
+        "median": 0.004102658281008388,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.004292388963998564,
+          0.005288667406888742
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 3057.101143900153,
+      "pooled_challenger_sse": 3051.8707476220898,
+      "pooled_original_energy": 44687.259265205015,
+      "pooled_baseline_nmse": 0.06841102350352718,
+      "pooled_challenger_nmse": 0.06829397904020437,
+      "matched_mean_global_interaction": -0.000292503156929691,
+      "passes_gain": false,
+      "passes_interaction": false
+    },
+    {
+      "phase": "full",
+      "model": "llama2",
+      "split": "external-model-confirmation",
+      "projection": "down_proj",
+      "challenger": "rht16-trellis",
+      "all_at_cap": {
+        "count": 3,
+        "layers": [
+          1,
+          16,
+          30
+        ],
+        "mean": 0.002076263161537863,
+        "median": 0.004538512531244133,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.004180957089179204,
+          0.005871234042548659
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 3,
+        "layers": [
+          1,
+          16,
+          30
+        ],
+        "mean": 0.002076263161537863,
+        "median": 0.004538512531244133,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.004180957089179204,
+          0.005871234042548659
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 3057.101143900153,
+      "pooled_challenger_sse": 3050.710428200854,
+      "pooled_original_energy": 44687.259265205015,
+      "pooled_baseline_nmse": 0.06841102350352718,
+      "pooled_challenger_nmse": 0.06826801371048143,
+      "matched_mean_global_interaction": -0.0002918598010081742,
+      "passes_gain": false,
+      "passes_interaction": false
+    },
+    {
+      "phase": "full",
+      "model": "smollm2",
+      "split": "development",
+      "projection": "down_proj",
+      "challenger": "dct16-trellis",
+      "all_at_cap": {
+        "count": 3,
+        "layers": [
+          0,
+          15,
+          29
+        ],
+        "mean": 0.021509439738567237,
+        "median": 0.02266150850336588,
+        "layer_cluster_bootstrap_mean_ci95": [
+          0.009240120849715587,
+          0.03262668986262023
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 3,
+        "layers": [
+          0,
+          15,
+          29
+        ],
+        "mean": 0.021509439738567237,
+        "median": 0.02266150850336588,
+        "layer_cluster_bootstrap_mean_ci95": [
+          0.009240120849715587,
+          0.03262668986262023
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 6432.451809492505,
+      "pooled_challenger_sse": 6295.764301145342,
+      "pooled_original_energy": 92138.66968308983,
+      "pooled_baseline_nmse": 0.06981272718194075,
+      "pooled_challenger_nmse": 0.06832922944079364,
+      "matched_mean_global_interaction": -0.003968483982154636,
+      "passes_gain": false,
+      "passes_interaction": false
+    },
+    {
+      "phase": "full",
+      "model": "smollm2",
+      "split": "development",
+      "projection": "down_proj",
+      "challenger": "rht16-trellis",
+      "all_at_cap": {
+        "count": 3,
+        "layers": [
+          0,
+          15,
+          29
+        ],
+        "mean": 0.021817257508723552,
+        "median": 0.024471278682188766,
+        "layer_cluster_bootstrap_mean_ci95": [
+          0.00844873648886495,
+          0.032531757355116944
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 3,
+        "layers": [
+          0,
+          15,
+          29
+        ],
+        "mean": 0.021817257508723552,
+        "median": 0.024471278682188766,
+        "layer_cluster_bootstrap_mean_ci95": [
+          0.00844873648886495,
+          0.032531757355116944
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 6432.451809492505,
+      "pooled_challenger_sse": 6294.032459838569,
+      "pooled_original_energy": 92138.66968308983,
+      "pooled_baseline_nmse": 0.06981272718194075,
+      "pooled_challenger_nmse": 0.06831043340962964,
+      "matched_mean_global_interaction": -0.004004781426642484,
+      "passes_gain": false,
+      "passes_interaction": false
+    },
+    {
+      "phase": "full",
+      "model": "smollm2",
+      "split": "heldout-development",
+      "projection": "down_proj",
+      "challenger": "dct16-trellis",
+      "all_at_cap": {
+        "count": 4,
+        "layers": [
+          5,
+          10,
+          20,
+          25
+        ],
+        "mean": 0.00807534085192999,
+        "median": 0.006612311412390372,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.0008872966023220424,
+          0.017037978306182026
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 4,
+        "layers": [
+          5,
+          10,
+          20,
+          25
+        ],
+        "mean": 0.00807534085192999,
+        "median": 0.006612311412390372,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.0008872966023220424,
+          0.017037978306182026
+        ],
+        "positive": 2,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 9056.453087032285,
+      "pooled_challenger_sse": 8982.593891265262,
+      "pooled_original_energy": 131570.79254473443,
+      "pooled_baseline_nmse": 0.06883330952006743,
+      "pooled_challenger_nmse": 0.06827194484073017,
+      "matched_mean_global_interaction": -0.0009252488014972668,
+      "passes_gain": false,
+      "passes_interaction": false
+    },
+    {
+      "phase": "full",
+      "model": "smollm2",
+      "split": "heldout-development",
+      "projection": "down_proj",
+      "challenger": "rht16-trellis",
+      "all_at_cap": {
+        "count": 4,
+        "layers": [
+          5,
+          10,
+          20,
+          25
+        ],
+        "mean": 0.0082219536234776,
+        "median": 0.0068378714241391575,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.0010872109832519156,
+          0.017531118230207112
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "matched": {
+        "count": 4,
+        "layers": [
+          5,
+          10,
+          20,
+          25
+        ],
+        "mean": 0.0082219536234776,
+        "median": 0.0068378714241391575,
+        "layer_cluster_bootstrap_mean_ci95": [
+          -0.0010872109832519156,
+          0.017531118230207112
+        ],
+        "positive": 3,
+        "caveat": "descriptive few-layer bootstrap; not population-level significance"
+      },
+      "pooled_baseline_sse": 9056.453087032285,
+      "pooled_challenger_sse": 8981.398033969852,
+      "pooled_original_energy": 131570.79254473443,
+      "pooled_baseline_nmse": 0.06883330952006743,
+      "pooled_challenger_nmse": 0.06826285576197431,
+      "matched_mean_global_interaction": -0.0009483527583531009,
+      "passes_gain": false,
+      "passes_interaction": false
+    }
+  ],
+  "scope": "bounded tested codec/geometry families; no incompressibility claim; H3 not measured"
+}

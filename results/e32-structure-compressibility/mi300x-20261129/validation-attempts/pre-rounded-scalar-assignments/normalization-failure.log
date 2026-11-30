@@ -1,0 +1,16 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/work/procedural-vector-quantisation/experiments/structure/study.py", line 526, in <module>
+    main()
+    ~~~~^^
+  File "/root/work/procedural-vector-quantisation/experiments/structure/study.py", line 517, in main
+    operations[args.stage](args.out)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/structure/study.py", line 214, in fixtures
+    errors, elapsed, paths = evaluate(np.stack([state_map(spec) for spec in mapping_specs.values()]), target, 128, paths=True)
+                                                ~~~~~~~~~^^^^^^
+  File "/root/work/procedural-vector-quantisation/experiments/structure/decoder.py", line 96, in state_map
+    values /= np.float32(np.sqrt(np.mean(values.astype(np.float64)**2)))
+ValueError: output array is read-only
